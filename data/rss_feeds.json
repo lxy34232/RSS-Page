@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-15T05:13:30.841160",
+  "lastUpdated": "2026-11-22T05:32:19.540404",
   "daysFilter": 180,
   "groups": [
     {
@@ -9,6 +9,18 @@
           "name": "工信部政策解读",
           "url": "rsshub://gov/miit/zcjd",
           "entries": [
+            {
+              "title": "《以标准提升引领轻工业优化升级实施方案》一图读懂",
+              "link": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_800f8ff259cc49f199b56a3cf36bdd92.html",
+              "pubDate": "2026-11-16T06:46:00",
+              "description": ""
+            },
+            {
+              "title": "工业和信息化部消费品工业司负责同志就《以标准提升引领轻工业优化升级实施方案》开展解读",
+              "link": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_da692a4c71b5487a8dc9a590409f68a4.html",
+              "pubDate": "2026-11-16T06:43:00",
+              "description": "近日，工业和信息化部、市场监管总局联合印发《以标准提升引领轻工业优化升级实施方案》（以下简称《实施方案》）。为便于各有关部门、行业协会、轻工企业更好贯彻落实《实施方案》，工业和信息化部消费品工业司负责同志就有关内容解读如下：一、《实施方案》出台的背景是什么？党中央、国务院高度重视标准化工作，作出系列工作部署。党的二十届三中全会指出“以国家标准提升引领传统产业优化升级，支持企业用数智技术、绿色技术改造提升传统产业‌”，《中共中央关于制定国民经济和社会发展第十五个五年规划的建议》明确要求“增强质量技术基础能力，强化标准引领、提升国际化水平，加强品牌建设”，为我国轻工业标准化工作指明了方向。近..."
+            },
             {
               "title": "《关于加强智能体终端设备进网管理的通知》政策解读",
               "link": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_7ebf90533ca74af78542c70d3adaabb9.html",
@@ -140,18 +152,6 @@
               "link": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_954913df184c405397e44552764a6017.html",
               "pubDate": "2026-09-03T08:43:00",
               "description": "近日，工业和信息化部会同国家发展改革委、科技部、财政部、人力资源社会保障部、商务部、中国人民银行、市场监管总局、金融监管总局、中国证监会共十部门联合印发《促进中小企业发展“十五五”规划》（工信部联规函〔2026〕290号，以下简称《规划》）。日前，工业和信息化部中小企业局负责同志就《规划》有关情况进行了解读。问：请介绍一下《规划》出台的背景？答：中小企业是经济活力与韧性的重要源泉。习近平总书记强调，要为中小企业发展营造良好环境，加大对中小企业支持力度，着力在推动企业创新上下功夫，激发涌现更多专精特新中小企业。“十四五”时期，我国中小企业发展综合实力显著提高，规模以上中小企业营业收入、资产..."
-            },
-            {
-              "title": "一图读懂强制性国家标准GB 1589—2026《汽车、挂车及汽车列车外廓尺寸、轴荷及质量限值》",
-              "link": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_33c08c037fd54a5a8aa69a9b1014c799.html",
-              "pubDate": "2026-09-01T11:38:00",
-              "description": ""
-            },
-            {
-              "title": "一图读懂《安全应急装备产业发展“十五五”规划》",
-              "link": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_95b96352cf194dc684d4ea2a51630608.html",
-              "pubDate": "2026-08-13T00:45:00",
-              "description": ""
             }
           ]
         },
@@ -159,6 +159,18 @@
           "name": "发改委发展改革板块",
           "url": "rsshub://gov/ndrc/fggz",
           "entries": [
+            {
+              "title": "对口支援新疆省市有关重点领域典型经验做法（四）",
+              "link": "https://www.ndrc.gov.cn/fggz/dqzx/dkzyyhz/202611/t20261118_1408920.html",
+              "pubDate": "2026-11-18T00:13:49",
+              "description": "【编者按】按照党中央决策部署，国家发展改革委加强推进对口支援工作，商21个援疆省市科学谋划、认真落实“十五五”援疆任务，各项工作开局良好、起步有力，取得积极成效。今年以来，各援疆省市统筹“硬投资”与“软建设”、有形支援与无形支援、“输血”与“造血”，助力援疆成果更好惠及新疆各族群众，促进新疆社会稳定和高质量发展。为加强工作交流推广，我们组织各援疆省市梳理总结了各民族交往交流交融、保障和改善民生、科技和人才交流合作3个重点领域有关经验做法，现刊发如下，供大家学习借鉴。（一）浙江省 浙江省深入学习贯彻习近平总书记关于新疆工作的重要论述，完整准确全面贯彻新时代党的治疆方略，锚定铸牢中华民族共同..."
+            },
+            {
+              "title": "本周“发展改革热点，我知道”（11月9日至11月13日）",
+              "link": "https://www.ndrc.gov.cn/fggz/202611/t20261116_1408857.html",
+              "pubDate": "2026-11-16T02:21:30",
+              "description": "国家发展改革委举行奋进“十五五”系列新闻发布会 介绍增进民生福祉有关情况 11月10日，国家发展改革委举行奋进“十五五”系列新闻发布会，介绍增进民生福祉有关情况。国家发展改革委政策研究室副主任、委新闻发言人李超主持发布会，地区振兴司副司长冯垚、社会发展司副司长黄玮茹、价格司副司长张璐琴出席发布会，重点就革命老区建设、教育资源布局、一老一小服务体系建设、医疗服务优化、弱势群体保障、银发经济发展、重要民生商品保供稳价、公共服务价格政策等方面问题，回应媒体关切。 国家发展改革委奋进“十五五”系列新闻发布会 介绍共建“一带一路”有关情况 11月11日，国家发展改革委举行奋进“十五五”系列新闻发布..."
+            },
             {
               "title": "对口支援新疆省市有关重点领域典型经验做法（三）",
               "link": "https://www.ndrc.gov.cn/fggz/dqzx/dkzyyhz/202611/t20261110_1408714.html",
@@ -296,18 +308,6 @@
               "link": "https://www.ndrc.gov.cn/fggz/fzzlgh/gjjzxgh/202609/t20260928_1407873.html",
               "pubDate": "2026-09-28T07:56:02",
               "description": "体育总局关于印发《体育强国建设“十五五”规划》的通知体发字〔2026〕1号各省、自治区、直辖市人民政府，新疆生产建设兵团，国务院有关部委、有关直属机构：《体育强国建设“十五五”规划》已经国务院同意，现印发给你们，请认真贯彻实施。体育总局2026年7月8日（本文有删减）"
-            },
-            {
-              "title": "残疾人保障和发展“十五五”规划",
-              "link": "https://www.ndrc.gov.cn/fggz/fzzlgh/gjjzxgh/202609/t20260928_1407872.html",
-              "pubDate": "2026-09-28T07:52:30",
-              "description": "国务院残疾人工作委员会关于印发《残疾人保障和发展“十五五”规划》的通知 残工委发〔2026〕4号各省、自治区、直辖市人民政府，国务院各部委、各直属机构：经国务院同意，现将《残疾人保障和发展“十五五”规划》印发给你们，请认真贯彻执行。国务院残疾人工作委员会2026年7月1日残疾人保障和发展“十五五”规划残疾人是推进中国式现代化的重要力量，也是需要格外关心、格外关注的特殊困难群体。为深入贯彻落实党中央、国务院决策部署，提升残疾人保障和发展能力，根据《中华人民共和国残疾人保障法》和《中华人民共和国国民经济和社会发展第十五个五年规划纲要》，制定本规划。一、总体要求坚持以习近平新时代中国特色社会主..."
-            },
-            {
-              "title": "疾病预防控制“十五五”规划",
-              "link": "https://www.ndrc.gov.cn/fggz/fzzlgh/gjjzxgh/202609/t20260928_1407871.html",
-              "pubDate": "2026-09-28T07:49:40",
-              "description": "关于印发《疾病预防控制 “十五五”规划》的通知国疾控规财发〔2026〕17号 各省、自治区、直辖市人民政府，新疆生产建设兵团，国务院各部委、各直属机构：《疾病预防控制“十五五”规划》已经国务院批复同意（国函〔2026〕69号），现印发给你们，请按照国务院批复精神，认真组织实施。 国家疾控局国家发展改革委财政部农业农村部国家卫生健康委海关总署国家中医药局2026年7月21日 （本文有删减） 疾病预防控制“十五五”规划为推动疾控事业高质量发展，根据《中华人民共和国国民经济和社会发展第十五个五年规划纲要》《“健康中国2030”规划纲要》，制定本规划。一、总体要求坚持以习近平新时代中国特色社会主..."
             }
           ]
         }
@@ -320,6 +320,18 @@
           "name": "麦肯锡洞见",
           "url": "rsshub://mckinsey/cn",
           "entries": [
+            {
+              "title": "破局2035：财富与资管行业的六大机遇与五项必答题",
+              "link": "https://www.mckinsey.com.cn/%e7%a0%b4%e5%b1%802035%ef%bc%9a%e8%b4%a2%e5%af%8c%e4%b8%8e%e8%b5%84%e7%ae%a1%e8%a1%8c%e4%b8%9a%e7%9a%84%e5%85%ad%e5%a4%a7%e6%9c%ba%e9%81%87%e4%b8%8e%e4%ba%94%e9%a1%b9%e5%bf%85%e7%ad%94%e9%a2%98/",
+              "pubDate": "2026-11-17T16:00:00",
+              "description": "客户变了，技术变了，信任的建立方式也变了。当财富代际转移、AI技术演进与长期财富需求交汇，中国财富与资产管理行业正在迎来一次深层次的价值重塑。 2026年10月29日，“麦肯锡2026中国财富管理和资产管理论坛”在上海举行。本次论坛以“畅想2035，财富和资管行业的未来”为主题， 围绕财富管理长期趋势、全球行业实践、养老金融、人工智能在财富管理中的规模化应用、以及全球和中国资产管理行业新格局等议题展开交流。 站在未来十年的时间尺度上，财富与资产管理行业正在经历一系列结构性变化。正如麦肯锡全球资深董事合伙人、中国区金融机构咨询业务负责人周宁人指出，未来十年，AI、财富代际转移与信任模式的三..."
+            },
+            {
+              "title": "麦肯锡《2026全球能源展望》：五大情景，推演未来25年全球能源发展新格局",
+              "link": "https://www.mckinsey.com.cn/%e9%ba%a6%e8%82%af%e9%94%a1%e3%80%8a2026%e5%85%a8%e7%90%83%e8%83%bd%e6%ba%90%e5%b1%95%e6%9c%9b%e3%80%8b%ef%bc%9a%e4%ba%94%e5%a4%a7%e6%83%85%e6%99%af%ef%bc%8c%e6%8e%a8%e6%bc%94%e6%9c%aa%e6%9d%a525/",
+              "pubDate": "2026-11-12T16:00:00",
+              "description": "过去几年，全球能源市场并不平静。地缘冲突、供应链波动、AI快速崛起等影响接踵而至，但全球能源需求依然持续增长。在动荡与增长并存之下，全球能源系统的未来正变得更加复杂。 自2015年起，麦肯锡连续11年发布《全球能源展望》报告（Global Energy Perspective），以系统评估全球能源系统至2050年的演变路径。此项研究的核心模型覆盖全球140多个国家、77个细分需求和76种能源品类，是全球最具深度的能源系统分析之一。 本年度报告对方法论作出重大调整：将分析框架转向“经济性—供应安全—脱碳”三者并重，并辅以全新的情景推演，以反映当前能源系统空前复杂与不确定的局面。本文将围绕该..."
+            },
             {
               "title": "麦肯锡叶海谈韧性增长｜从候选名单到默认选项：塑造体验式品牌",
               "link": "https://www.mckinsey.com.cn/%e9%ba%a6%e8%82%af%e9%94%a1%e5%8f%b6%e6%b5%b7%e8%b0%88%e9%9f%a7%e6%80%a7%e5%a2%9e%e9%95%bf%ef%bd%9c%e4%bb%8e%e5%80%99%e9%80%89%e5%90%8d%e5%8d%95%e5%88%b0%e9%bb%98%e8%ae%a4%e9%80%89%e9%a1%b9%ef%bc%9a/",
@@ -451,18 +463,6 @@
               "link": "https://www.mckinsey.com.cn/%e6%a2%85%e7%89%b9%e5%8b%92%e6%89%98%e5%88%a9%e5%a4%9a%e4%b8%ad%e5%9b%bd%e5%8c%bapo%e6%80%bb%e8%a3%81%e5%94%90%e8%89%af%ef%bc%9a%e8%b5%8b%e8%83%bd%e4%b8%ad%e5%9b%bd%ef%bc%8c%e5%b0%b1%e6%98%af%e5%bd%b1/",
               "pubDate": "2026-08-18T16:00:00",
               "description": "凭借“客户至上”的卓越实践，梅特勒托利多常州工厂被世界经济论坛认证为全球首批两家“客户至上（Customer Centric）灯塔工厂”之一，标志着其在 “客户导向”维度实现深度突破。常州工厂也是梅特勒托利多全球唯一一家 “灯塔工厂”。 世界经济论坛列出了这座工厂的关键成果：累计部署49项工业4.0前沿应用案例，多项创新举措成效显著 ——准时交付率超过98%，交付周期缩短22%，客户净推荐值（NPS）达到 84.9，实现客户满意度与忠诚度的双重提升。这些成果使得该工厂能够承接各类复杂和多样的客户需求，提供完全定制化的解决方案。 本次访谈中，梅特勒托利多中国区产品与运营总裁（PO Pres..."
-            },
-            {
-              "title": "企业战略的关键盲点：竞争优势流失",
-              "link": "https://www.mckinsey.com.cn/%e4%bc%81%e4%b8%9a%e6%88%98%e7%95%a5%e7%9a%84%e5%85%b3%e9%94%ae%e7%9b%b2%e7%82%b9%ef%bc%9a%e7%ab%9e%e4%ba%89%e4%bc%98%e5%8a%bf%e6%b5%81%e5%a4%b1/",
-              "pubDate": "2026-08-16T16:00:00",
-              "description": "企业常因错判自身“护城河”的广度和持久性而利润受损。遵循以下五条法则，可将领先同行的优势充分放大。 你真的清楚企业自身竞争优势吗？你确定？ 竞争优势作为企业战略分析中最重要的一环，受误解也最深。它不仅是企业命门之所在，更是客户为何选择你、你的产品能否卖出溢价的原因。真正的竞争优势由独特而难以复制的资产和运营模式构成，能够使一家企业逐渐建立持久的价值，并获得超额回报。 我们的分析表明，如今许多企业引以为傲的护城河，根基已经松动。我们设计了一个行业层面的指标“变迁率（Shuffle Rate）”，用以衡量企业市场地位的升降，进而洞察其竞争优势的转变。这个指标衡量了市场领先者和落后者地位变化的..."
-            },
-            {
-              "title": "奢侈品行业迎来新纪元：深度解码中国市场",
-              "link": "https://www.mckinsey.com.cn/%e5%a5%a2%e4%be%88%e5%93%81%e8%a1%8c%e4%b8%9a%e8%bf%8e%e6%9d%a5%e6%96%b0%e7%ba%aa%e5%85%83%ef%bc%9a%e6%b7%b1%e5%ba%a6%e8%a7%a3%e7%a0%81%e4%b8%ad%e5%9b%bd%e5%b8%82%e5%9c%ba/",
-              "pubDate": "2026-08-11T16:00:00",
-              "description": "近日，时装商业评论（BoF）联合麦肯锡公司推出了一份特别报告，为全球奢侈品行业的格局变迁提供了数据驱动的关键洞见。随着后疫情时代的剧烈起伏渐渐远去，奢侈品行业正步入温和增长的“新常态”，这份联合研究报告揭示出一个深刻变化：奢侈品牌赖以生存的竞争法则，正在被彻底重写。 该研究针对2000名奢侈品消费者开展了一次全面的独家问卷调查，旨在透视当今高端消费者不断演化的向往与期许。特别要指出的是，本研究仅聚焦于行业中的两大核心增长引擎：美国和中国市场，通过对比这两大市场在消费行为、支出意愿和品牌感知上的差异，报告揭示出一个显著的分歧：如今，“专属感”和“向往度”在两大市场中的定义已截然不同——对于..."
             }
           ]
         },
@@ -476,64 +476,64 @@
           "url": "rsshub://mittrchina/hot",
           "entries": [
             {
-              "title": "Fable 5.2登场：解出两道黑洞物理难题，30小时完成费马大定理形式化",
-              "link": "https://www.mittrchina.com/news/detail/17222",
-              "pubDate": "2026-11-10T03:21:31",
-              "description": "当地时间 11 月 9 日，Anthropic 发布 Claude Fable 5.2 与 Claude Mythos 5.2。两者沿用此前“同一底座、两套防护”的格局：Fable 5.2 面向所有付费用户和开发者开放，内置网络安全与生物学安全分类器；Mythos 5.2 放宽这两个领域的限制，只通过生命科学和网络安全两项审核计划提供给经过审查的机构。距离上一代 5.1 发布刚过去两个多月，新模型输出速度最多提升 30%，Fable 的价格也从每百万输入、输出 Token 10 美元和 50 美元降至 8 美元和 40 美元；另有一档快速模式，生成速度最高提升 2.5 倍，价格翻倍。据彭..."
+              "title": "全球PCB供应告急，AI数据中心抢占产能，其它产业遇断供风险",
+              "link": "https://www.mittrchina.com/news/detail/17272",
+              "pubDate": "2026-11-21T11:02:24",
+              "description": "当许多人的目光都盯着昂贵的 AI 芯片时，当前影响全球科技产业供应链的，其实还有芯片底下那块最不起眼的“绿板子”。近日，全球电子协会发出警告，称当前全球正面临一场堪比 2021 年芯片危机的印刷电路板（PCB，Printed Circuit Board）大短缺。随着 AI 服务器成为供应链里的需求大户，电路板层数从传统电脑的 12 层暴增到 40 到 60 层以上，科技企业提前锁定了产能，把汽车、医疗以及国防工业都挤到了队伍末尾。更为棘手的是，就算中国和东南亚在过去三年各投入至少 100 亿美元新建工厂，却依旧受制于上游特种玻璃纤维布和铜箔的供应短缺；而在几十年前把制造业外包出去的欧美国..."
             },
             {
-              "title": "AI科学家的最后一关：破解数学之后，能把实验做好吗？",
-              "link": "https://www.mittrchina.com/news/detail/17220",
-              "pubDate": "2026-11-09T11:15:12",
-              "description": "11 月 6 日，OpenAI 发布了一套面向实验室日常工作的评测基准 BioBasicsBench。它和一家做酶设计的生物技术公司 Ligo 合作，从真实实验中整理出 100 项任务，将凝胶电泳图、菌落平板、显微镜图像和仪器读数交给 AI，考察它能否读懂数据、发现错误，以及判断现有证据是否足以支持结论。在 “xhigh” 设置下，也就是允许模型为每项任务投入更多推理的条件下，OpenAI 最强模型 GPT-6 Astra 平均获得了 66.7% 的可用分数，而 GPT-5.6 Sol 的得分为 43.8%。不过，OpenAI 同时指出，分数提高，并不意味着模型已经能够在实验室里作出可靠..."
+              "title": "硅谷科技巨头押错政治赌注？远见者神话正在破灭",
+              "link": "https://www.mittrchina.com/news/detail/17253",
+              "pubDate": "2026-11-16T08:56:02",
+              "description": "（来源：麻省理工科技评论）硅谷的科技领袖向来以能够预见未来自居。无论是 OpenAI 首席执行官萨姆·奥尔特曼（Sam Altman），还是 SpaceX 掌门人埃隆·马斯克（Elon Musk），都凭借这种形象建立起自己的事业。长远眼光也是科技行业推崇的品质。2016 年，Meta 创始人马克·扎克伯格（Mark Zuckerberg）曾为 Facebook 制定十年发展路线图；谷歌也曾在上市前告诉投资者，公司并不在意短期业绩。然而，就在美国中期选举前五周，这些科技领袖却齐聚白宫，与特朗普总统合影，并公开支持他的“超级智能”（Super Intelligence）议程。即便按照如今宽松..."
             },
             {
-              "title": "机器人记忆出错怎么办？MIT让它学会自我纠错，补充两个视角，九成问题得到解决",
-              "link": "https://www.mittrchina.com/news/detail/17217",
-              "pubDate": "2026-11-09T08:26:00",
-              "description": "机器人在路上行走时，看到屋顶上有一个灰色物体。由于距离较远、画面不够清晰，它最初没能准确描述这个物体，随后又将它认成了一只松鼠。但随着机器人继续移动，摄像头从新的角度拍下了这个物体，系统最终发现，它其实是一根烟囱。那么，在获得更多信息后，机器人能不能像人一样，回头修正之前的判断？近日，麻省理工学院的研究人员介绍了一套新的机器人记忆系统 UQ-DAAAM，试图解决这个问题。它能够检查记忆中哪些物体描述可能不可靠，再从已有画面中寻找更清晰的视角，补充信息并更新记忆。在测试中，对于被标记为不确定的物体，系统最多补充两个观察视角，就使 92.3% 的物体描述的不确定性降到了设定阈值以下。在一项时..."
+              "title": "英伟达真能追踪芯片防走私？行业组织公开质疑",
+              "link": "https://www.mittrchina.com/news/detail/17252",
+              "pubDate": "2026-11-16T08:54:29",
+              "description": "（来源：麻省理工科技评论）伊利诺伊州众议员比尔·福斯特（Bill Foster）周四在接受《麻省理工科技评论》采访时表示，英伟达（Nvidia）的代表曾告诉他，从技术上讲，实施《芯片安全法案》（Chip Security Act）所要求的反走私措施是可行的。与此同时，一个行业组织却声称，这些措施“可能不具备可行性”。福斯特是民主党人，也是美国众议院科学、空间与技术委员会的成员。他是《芯片安全法案》的共同发起人之一。该法案拟引入地理位置追踪要求，以核实先进 AI 芯片的实际位置，防止这些芯片被走私至中国。目前，美国参议院正在考虑将三项芯片安全法案纳入《国防授权法案》（National De..."
             },
             {
-              "title": "新法案来了：美国能源基础设施或迎来变局",
-              "link": "https://www.mittrchina.com/news/detail/17215",
-              "pubDate": "2026-11-09T05:50:16",
-              "description": "（来源：麻省理工科技评论）一项旨在削减繁文缛节的大规模立法，可能加快美国能源基础设施的建设步伐。本周意义重大的中期选举刚刚落下帷幕，参议院就准备于 11 月 9 日对《两党美国可负担性与就业法案》（Bipartisan American Affordability and Jobs Act，简称 BAAJA）进行投票。该法案可能最终推动美国改革能源项目审批过程中缓慢而复杂的程序，这也是所谓“许可审批改革”（permitting reform）的一部分。多年来，美国两党人士一直在推动此类改革。关键问题在于，这项改革究竟会减少美国能源行业的温室气体排放，还是让排放量进一步上升。美国联邦许可审..."
+              "title": "梳头生发不是梦了？科学家研发新型“生发梳”，雄脱小鼠28天几乎长满毛发",
+              "link": "https://www.mittrchina.com/news/detail/17249",
+              "pubDate": "2026-11-15T11:53:00",
+              "description": "本文是专业学术论文解读，不做医疗建议。每天早上梳头时，掉落在梳齿上的头发，或许是很多人不愿面对的“战利品”。为了留住头发，人们尝试过涂抹生发药水、口服药物，也有人选择植发。如今，一支研究团队提出了一个新的想法：能不能把治疗脱发的过程，直接放进梳头这件日常小事里？近日，北京航空航天大学、香港城市大学等机构的研究人员开发出一款梳子形状的生物电子装置，并给它取名为 Detangle。有意思的是，Detangle 的字面意思就是“去除缠结”，此外，这一名称也让人联想到迪士尼动画电影《魔发奇缘》（Tangled）。这把梳子的特别之处藏在梳齿里：它能够在接触皮肤时产生电刺激，同时释放预先装载的治疗性..."
             },
             {
-              "title": "切除睾丸能延长寿命？小鼠实验揭示睾丸与寿命的隐秘关联",
-              "link": "https://www.mittrchina.com/news/detail/17212",
-              "pubDate": "2026-11-08T12:42:40",
-              "description": "本文是专业学术论文解读，不做医疗建议。切除睾丸就能延长寿命？最近，一项来自美国高校的最新预印本论文在小鼠实验里发现，无论在小鼠青春期前、青春期后，还是它们步入相当于人类 30 岁的中年阶段进行切除睾丸，都能有效地延长寿命。这一结果打破了科学界此前认为越早切除效果越好的假设，也让一些业内专家感到意外。不过，这依旧是小鼠身上的实验，人类能否可以通过某种手段复刻这种益处，眼下还没有定论。这项成果由美国得克萨斯大学圣安东尼奥分校的健康科学中心团队完成。在生物学里，雌性比雄性寿命更长是一个广泛存在的现象。在美国，女性平均寿命比男性多出数年。男性要面临更高的癌症和心脏病风险，就算排除了意外事故等外在..."
+              "title": "新国大吴昌盛：AI时代的传感技术也要有“温度”",
+              "link": "https://www.mittrchina.com/news/detail/17248",
+              "pubDate": "2026-11-15T11:44:23",
+              "description": "从博士期间探索面向可持续发展的能源技术，到博士后期间被临床中婴儿娇嫩的皮肤触动，如今他是新加坡国立大学的一名助理教授，吴昌盛的科研轨迹一直伴随着科技人文关怀。今年，他因在“自适应生物电子”领域的成果入选了《麻省理工科技评论》2026 年度“35 岁以下科技创新 35 人”（TR35）亚太区名单。他用热响应水凝胶解决了器件贴合与剥离的痛点，又用跨物种的仿生思路，借鉴猪笼草来捕获微量液体。在他的眼里，最好的技术既要能够算得准，更要戴得舒服和用得安全。破局硬连接：水凝胶的温柔贴合和剥离医院里的监护设备往往连着各种电线，贴在皮肤上的胶带撕下来时有时会扯痛皮肤，对于刚做完手术的婴儿以及儿童来说，这..."
             },
             {
-              "title": "一款药也没有，谷歌的AI制药公司又要融50亿美元",
-              "link": "https://www.mittrchina.com/news/detail/17211",
-              "pubDate": "2026-11-08T12:30:20",
-              "description": "在充满不确定性的 AI 制药领域，Alphabet 旗下的 Isomorphic Labs 传出了一笔引人关注的融资消息。11 月 8 日，据彭博社报道，这家公司正在洽谈一笔约 50 亿美元的新融资，估值可能达到 500 亿美元。这个数字放在整个 AI 制药行业里显得格外醒目。2025 年全球 AI 药物发现市场的规模约为 23 亿美元，而这家公司至今还没有任何一款药物进入人体临床试验。就在几天前，Isomorphic Labs 总裁 Max Jaderberg 还公开预测，未来所有药物都将由 AI 设计。如今，这一大胆判断与巨额融资消息联系在一起，也让外界更加关注 AI 制药的商业前景..."
+              "title": "超12万人请愿黄仁勋回归，马斯克担忧英伟达业务震荡",
+              "link": "https://www.mittrchina.com/news/detail/17247",
+              "pubDate": "2026-11-15T05:48:13",
+              "description": "黄仁勋离开英伟达后，一场呼吁他重返公司的请愿正在迅速扩大。近日，请愿网站“支持 Jensen”（Stand with Jensen）发布了一封致英伟达董事会的公开信，希望公司在独立调查期间恢复黄仁勋的首席执行官职务。截至发稿，签名总数已超过 12 万人。其中，超过 6,000 人自称是英伟达现任员工，超过 1,100 人自称是前员工，另有超过 6.6 万人自称是公司股东。网站数据显示每 10 秒刷新一次，上述数字仍在变化。不过，网站上的签名者身份由本人填写，未经独立核实。请愿组织者此前表示，正在清理名单中的虚假签名。在这场请愿之外，持有英伟达股票的两家投资机构也联名致信董事会，呼吁公司审..."
             },
             {
-              "title": "29家早期公司，谁是下一个独角兽？硅谷顶级创业者给出了一个名单",
-              "link": "https://www.mittrchina.com/news/detail/17210",
-              "pubDate": "2026-11-08T12:15:05",
-              "description": "下一家改变行业的公司，可能还没有进入大多数人的视野。近日，硅谷科技媒体 Newcomer 联合风险投资机构 Felicis 发布了一份名为“Emergent”的创业公司榜单，邀请许多知名创始人推荐他们看好的早期创业公司。Vercel 创始人 Guillermo Rauch、Runway 创始人 Cristóbal Valenzuela、ElevenLabs 联合创始人 Mati Staniszewski，以及 LinkedIn 联合创始人 Reid Hoffman 等人参与推荐，最终有 29 家公司入选。这些公司的融资阶段均不超过种子轮。从 Agent 的支付、安全和管理，到机器人、AI..."
+              "title": "星舰绕地球飞行14圈后，SpaceX首次用机械臂接住返回的飞船",
+              "link": "https://www.mittrchina.com/news/detail/17246",
+              "pubDate": "2026-11-15T04:50:29",
+              "description": "北京时间 11 月 15 日凌晨，SpaceX 的星舰飞船结束了约 22 个半小时的飞行，返回美国得克萨斯州星港基地。随着飞船缓缓降至发射塔旁，两根巨大的机械臂合拢，将它稳稳接住。这是 SpaceX 首次用发射塔接住从轨道返回的星舰上面级飞船。回收成功后，SpaceX 的首席执行官埃隆·马斯克（Elon Musk）向团队表示祝贺，称赞这是一支“出色的团队”。不过，在同一次任务中，星舰下方的“超重型”助推器没能如愿返回。由于返航过程中出现异常，助推器自动放弃塔架回收，转向近海并发生爆炸。SpaceX 原本希望在第 15 次试飞中首次同时接住两级火箭，最终只完成了飞船的回收。此前，Space..."
             },
             {
-              "title": "多伦多大学团队提出“自建实验室”：AI自主构建数字孪生，完成真实化学实验",
-              "link": "https://www.mittrchina.com/news/detail/17209",
-              "pubDate": "2026-11-08T05:17:43",
-              "description": "如果有一天，科学家只需要告诉 AI 自己想研究什么，AI 就能判断实验室里有哪些设备、还缺少什么工具，甚至自己规划机器人动作、搭建实验流程，最后让一场实验真正运行起来，会是什么样？过去，实验室自动化的目标主要是让机器代替人类执行实验。但随着 AI 智能体（Agent）的发展，研究人员开始尝试让 AI 承担更多工作：不仅要学会使用实验室里的设备，还要能够根据新的科研需求，为自己补充尚不具备的能力。近日，来自多伦多大学（University of Toronto）、人工智能向量研究所（Vector Institute for Artificial Intelligence）、加速联盟（Acc..."
+              "title": "药企靠爆款续命，AI制药会打破这种局面吗？",
+              "link": "https://www.mittrchina.com/news/detail/17245",
+              "pubDate": "2026-11-14T14:26:05",
+              "description": "随着糖尿病和肥胖治疗药物的热销，制药巨头礼来的市值已超过 1 万亿美元，进入历来由科技巨头占据主要位置的“万亿美元俱乐部”。仅在 2026 年第三季度，礼来 GLP-1 类药物组合的销售额就接近 170 亿美元，几乎与人工智能公司 Anthropic 同期的营收持平。不过，畅销药带来巨额回报的背后，是一场漫长、昂贵且充满不确定性的研发。一个候选药物从实验室走向患者，往往需要十多年；大量项目在研发过程中被淘汰，能够最终上市的只是少数。如果 AI 能够改变这一过程，制药行业会发生什么变化？近日，美国风险投资机构 Andreessen Horowitz（简称 a16z）发布报告《大型制药公司可..."
             },
             {
-              "title": "从24小时到61秒！华人团队首次将万亿次药物虚拟筛选推进分钟级",
-              "link": "https://www.mittrchina.com/news/detail/17208",
-              "pubDate": "2026-11-08T05:05:03",
-              "description": "五亿分子、两万余个蛋白口袋，61 秒全部检索完毕，一项新的研究把药物虚拟筛选的时间门槛从 24 小时直接降到了一分钟。寻找作用于疾病相关蛋白的小分子化合物，是药物发现的早期环节。蛋白质上供小分子结合的局部区域称为“蛋白口袋”。面对成亿规模的化合物库，研究者需先挑出可能与蛋白口袋结合的候选小分子，再开展后续计算与实验。传统的虚拟筛选需要逐一模拟化合物与口袋的相互作用，耗时巨大。2023 年，清华大学团队提出 DrugCLIP，通过对比学习，分别将蛋白质口袋和小分子映射到同一向量空间，再依据向量相似度检索候选分子。分子向量可以预先计算，供不同口袋重复查询，从而减少逐一进行分子对接的计算负担。..."
+              "title": "对话CityU杨嘉睿：一次意外实验，打开了传统化工的新思路",
+              "link": "https://www.mittrchina.com/news/detail/17244",
+              "pubDate": "2026-11-14T13:53:56",
+              "description": "塑料、药品、消毒剂，以及许多日常使用的化工产品，都离不开氯、溴等化学元素。但在工业生产中，如何更高效地利用这些元素，仍然有许多值得探索的问题。以氯气生产为例，传统工艺需要消耗大量电力，还依赖钌、铱等昂贵的贵金属催化材料。虽然相关技术已经发展了数十年，但由于整个行业规模庞大，哪怕只降低百分之一的电耗，也可能带来相当可观的节能效益。另一方面，氯也可能成为工业废弃物处理中的难题。例如，广泛用于管道、建材的聚氯乙烯（PVC），报废后由于含有大量氯，处理不当可能产生有害物质。如果能够将废塑料中的氯重新提取出来，用于生产其他化学品，就有机会减少污染，同时提高资源利用效率。这些看似不同的问题，正是香港..."
             },
             {
-              "title": "首次在人体测试！中国团队给脑细胞装上“开关”，癫痫发作减少九成",
-              "link": "https://www.mittrchina.com/news/detail/17207",
-              "pubDate": "2026-11-07T12:19:53",
-              "description": "癫痫是一种由脑神经元异常、过度同步化放电引发的慢性神经系统疾病，发作时可表现为抽搐、意识障碍、感觉异常或行为异常。按病灶分布，它可分为局灶性和广泛性发作。如今，全球约有 5,000 万癫痫患者，其中大约 30% 属于药物难治性癫痫，即在规范使用两种以上抗癫痫药物后仍无法控制发作。走到最后，许多病人只能尝试接受颞叶切除手术，但只有约一半的难治性癫痫患者具备手术条件，治愈率也仅在六到八成之间。一旦病灶靠近语言、运动等功能区，风险极高。长期只用于开展神经科学实验的化学遗传学（chemogenetics），为这个困局提供了另一种可能。11 月 5 日，首都医科大学宣武医院赵国光教授团队、北京脑科..."
+              "title": "OpenAI再次解散机器人团队：GPT-6太强，决定All in通用模型",
+              "link": "https://www.mittrchina.com/news/detail/17243",
+              "pubDate": "2026-11-14T10:19:51",
+              "description": "专门为机器人开发的模型，开始在机器人任务上输给通用模型。英伟达 10 月公布的一项仿真测试显示，通用模型 GPT-6 Astra 直接生成机器人动作，成功率达到 66.3%；使用智能体系统后，成功率进一步升至 74.8%，远超专用机器人模型的表现。理解场景、判断下一步、根据执行结果纠错，这些过去需要机器人研究者专门处理的工作，正在进入通用模型的能力范围。这些变化的影响正在传导至 OpenAI 的研发组织。最近，OpenAI 向《财富》（Fortune）确认，由于通用模型已经展现出直接用于部分机器人任务的能力，公司希望进一步整合机器人研发与通用模型研究，将撤销独立机器人团队，将相关人员转入..."
             }
           ]
         },
@@ -542,76 +542,76 @@
           "url": "https://rss.diffbot.com/atom?url=https://www.gartner.com/en/newsroom/archive",
           "entries": [
             {
-              "title": "Gartner Forecasts AI Infrastructure Spending to Represent 59% of Total Global AI Spending in 2027",
-              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-12-gartner-forecasts-artificial-intelligence-infrastructure-spending-to-represent-59-percent-of-total-global-artificial-intelligence-spending-in-2027",
-              "pubDate": "2026-11-12T00:00:00",
-              "description": "Gartner Forecasts AI Infrastructure Spending to Represent 59% of Total Global AI Spending in 2027"
+              "title": "Gartner Survey Finds 91% of C-Level Executives Expect AI to Perform at Least 25% of CMO Responsibilities Within Two Years",
+              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-19-gartner-survey-finds-91-percent-of-c-level-executives-expect-ai-to-perform-at-least-25-percent-of-cmo-responsibilities-within-two-years1",
+              "pubDate": "2026-11-19T00:00:00",
+              "description": "Gartner Survey Finds 91% of C-Level Executives Expect AI to Perform at Least 25% of CMO Responsibilities Within Two Years"
             },
             {
-              "title": "Gartner Says CFOs Plan Bigger Investments in M&A and Capital Projects to Drive Growth in 2027",
-              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-11-gartner-says-cfos-plan-bigger-investments-in-m-and-a-and-capital-projects-to-drive-growth-in-2027",
-              "pubDate": "2026-11-11T00:00:00",
-              "description": "Gartner Says CFOs Plan Bigger Investments in M&A and Capital Projects to Drive Growth in 2027"
+              "title": "Gartner Announces Ranking of the Gartner Healthcare Supply Chain Top 25 for 2026",
+              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-18-gartner-announces-ranking-of-the-gartner-healthcare-supply-chain-top-25-for-2026",
+              "pubDate": "2026-11-18T00:00:00",
+              "description": "Gartner Announces Ranking of the Gartner Healthcare Supply Chain Top 25 for 2026"
             },
             {
-              "title": "Gartner Identifies Four Key Trends Shaping Organizational Talent Strategies Today",
-              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-11-gartner-identifies-four-key-trends-shaping-organizational-talent-strategies-today",
-              "pubDate": "2026-11-11T00:00:00",
-              "description": "Gartner Identifies Four Key Trends Shaping Organizational Talent Strategies Today"
+              "title": "Gartner IT Symposium/Xpo 2026 Kochi: Day 3 Highlights",
+              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-18-gartner-it-symposium-xpo-2026-kochi-day-3-highlights",
+              "pubDate": "2026-11-18T00:00:00",
+              "description": "Gartner IT Symposium/Xpo 2026 Kochi: Day 3 Highlights"
             },
             {
-              "title": "Gartner IT Symposium/Xpo 2026 Barcelona: Day 3 Highlights",
-              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-11-gartner-it-symposium-xpo-2026-barcelona-day-3-highlights",
-              "pubDate": "2026-11-11T00:00:00",
-              "description": "Gartner IT Symposium/Xpo 2026 Barcelona: Day 3 Highlights"
+              "title": "Gartner Identifies the Top Strategic Technology Trends in Software Engineering for 2026 and Beyond",
+              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-18-gartner-identifies-the-top-strategic-technology-trends-in-software-engineering-for-2026-and-beyond",
+              "pubDate": "2026-11-18T00:00:00",
+              "description": "Gartner Identifies the Top Strategic Technology Trends in Software Engineering for 2026 and Beyond"
             },
             {
-              "title": "Gartner Predicts Digital Sovereignty Will Be a Core Component of National Security Strategies by 2030",
-              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-11-gartner-predicts-digital-sovereignty-will-be-a-core-component-of-national-security-strategies-by-2030",
-              "pubDate": "2026-11-11T00:00:00",
-              "description": "Gartner Predicts Digital Sovereignty Will Be a Core Component of National Security Strategies by 2030"
+              "title": "Gartner IT Infrastructure, Operations & Cloud Strategies Conference 2026 London: Day 2 Highlights",
+              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-17-gartner-it-infrastructure-operations-and-cloud-strategies-conference-2026-london-day-2-highlights",
+              "pubDate": "2026-11-17T00:00:00",
+              "description": "Gartner IT Infrastructure, Operations & Cloud Strategies Conference 2026 London: Day 2 Highlights"
             },
             {
-              "title": "Gartner Forecasts AI Will Drive a Net Increase of 1.7 Million Jobs by 2030",
-              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-10-gartner-forecasts-artificial-intelligence-will-drive-a-net-increase-of-1-7-million-jobs-by-2030",
-              "pubDate": "2026-11-10T00:00:00",
-              "description": "Gartner Forecasts AI Will Drive a Net Increase of 1.7 Million Jobs by 2030"
+              "title": "Gartner IT Symposium/Xpo 2026 Kochi: Day 2 Highlights",
+              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-17-gartner-it-symposium-xpo-2026-kochi-day-2-highlights",
+              "pubDate": "2026-11-17T00:00:00",
+              "description": "Gartner IT Symposium/Xpo 2026 Kochi: Day 2 Highlights"
             },
             {
-              "title": "Gartner IT Symposium/Xpo 2026 Barcelona: Day 2 Highlights",
-              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-10-gartner-it-symposium-xpo-2026-barcelona-day-2-highlights",
-              "pubDate": "2026-11-10T00:00:00",
-              "description": "Gartner IT Symposium/Xpo 2026 Barcelona: Day 2 Highlights"
+              "title": "Gartner Forecasts India IT Spending to Grow 10.6% in 2027",
+              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-17-gartner-forecasts-india-it-spending-to-grow-10-percent-in-2027",
+              "pubDate": "2026-11-17T00:00:00",
+              "description": "Gartner Forecasts India IT Spending to Grow 10.6% in 2027"
             },
             {
-              "title": "Gartner Says Aligning AI Value, Risk and Safety Is Now the Top Challenge for CIOs",
-              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-09-gartner-says-aligning-artificial-intelligence-value-risk-and-safety-is-now-the-top-challenge-for-chief-information-officers",
-              "pubDate": "2026-11-09T00:00:00",
-              "description": "Gartner Says Aligning AI Value, Risk and Safety Is Now the Top Challenge for CIOs"
+              "title": "Gartner Survey Reveals 27% of Australian Employees Fear AI Will Make Their Skills Obsolete",
+              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-17-gartner-survey-reveals-27-percent-of-australian-employees-fear-ai-will-make-their-skills-obsolete",
+              "pubDate": "2026-11-17T00:00:00",
+              "description": "Gartner Survey Reveals 27% of Australian Employees Fear AI Will Make Their Skills Obsolete"
             },
             {
-              "title": "Gartner IT Symposium/Xpo 2026 Barcelona: Day 1 Highlights",
-              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-09-gartner-it-symposium-xpo-2026-barcelona-day-1-highlights",
-              "pubDate": "2026-11-09T00:00:00",
-              "description": "Gartner IT Symposium/Xpo 2026 Barcelona: Day 1 Highlights"
+              "title": "Gartner HR Symposium/Xpo 2026 APAC: Day 2 Highlights",
+              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-17-gartner-hr-symposium-australia-day-2-highlights",
+              "pubDate": "2026-11-17T00:00:00",
+              "description": "Gartner HR Symposium/Xpo 2026 APAC: Day 2 Highlights"
             },
             {
-              "title": "Gartner Survey Finds 42% of CMOs Are Monitoring Brand Misinformation in AI-Generated Content",
-              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-09-gartner-survey-finds-42-percent-of-cmos-are-monitoring-brand-misinformation-in-ai-generated-content",
-              "pubDate": "2026-11-09T00:00:00",
-              "description": "Gartner Survey Finds 42% of CMOs Are Monitoring Brand Misinformation in AI-Generated Content"
+              "title": "Gartner IT Infrastructure, Operations & Cloud Strategies Conference 2026 London: Day 1 Highlights",
+              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-16-gartner-it-infrastructure-operations-and-cloud-strategies-conference-2026-london-day-1-highlights",
+              "pubDate": "2026-11-16T00:00:00",
+              "description": "Gartner IT Infrastructure, Operations & Cloud Strategies Conference 2026 London: Day 1 Highlights"
             },
             {
-              "title": "Gartner Customer Service & Support Conference: Day 2 Highlights",
-              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-05-gartner-customer-service-and-support-conference-day-2-highlights",
-              "pubDate": "2026-11-05T00:00:00",
-              "description": "Gartner Customer Service & Support Conference: Day 2 Highlights"
+              "title": "Gartner Says Weak AI Governance Will Lead to Business-Critical Service Disruptions for 40% of I&O Organizations by 2028",
+              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-16-gartner-weak-artificial-intelligence-governance-will-lead-to-business-critical-service-disruptions-for-40-percent-of-infrastructure-and-operations-organizations-by-2028",
+              "pubDate": "2026-11-16T00:00:00",
+              "description": "Gartner Says Weak AI Governance Will Lead to Business-Critical Service Disruptions for 40% of I&O Organizations by 2028"
             },
             {
-              "title": "Gartner Survey Finds 21% of Service and Support Leaders Have Reduced Human Agent Headcount Because of AI",
-              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-05-gartner-survey-finds-21-percent-of-service-and-support-leaders-have-reduced-human-agent-headcount-because-of-ai",
-              "pubDate": "2026-11-05T00:00:00",
-              "description": "Gartner Survey Finds 21% of Service and Support Leaders Have Reduced Human Agent Headcount Because of AI"
+              "title": "Gartner IT Symposium/Xpo 2026 Kochi: Day 1 Highlights",
+              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-16-gartner-it-symposium-xpo-2026-kochi-day-1-highlights",
+              "pubDate": "2026-11-16T00:00:00",
+              "description": "Gartner IT Symposium/Xpo 2026 Kochi: Day 1 Highlights"
             }
           ]
         }
@@ -625,124 +625,124 @@
           "url": "https://www.cas.cn/rss1/rss_kyjz/rss.xml",
           "entries": [
             {
-              "title": "研究实现陶瓷薄膜低温致密化制备",
-              "link": "https://www.cas.cn/syky/202611/t20261110_5123862.shtml",
+              "title": "低成本钠离子电池铁锰复合磷酸盐正极材料研究取得进展",
+              "link": "https://www.cas.cn/syky/202611/t20261111_5124017.shtml",
               "pubDate": null,
-              "description": "陶瓷薄膜是固态电池、能源转换及电子器件等领域的核心功能材料。传统致密化工艺通常依赖高温固相烧结，能耗高，且易引起元素挥发、成分偏析及界面反应，限制材料本征性能的发挥。如何在低温下获得成分均匀、结构致密的高质量薄膜，是该领域长期面临的科学挑战。近日，中国科学院大连化学物理研究所科研团队提出陶瓷薄膜液相生长新策略。该策略在液相介质中引导晶体定向生长，实现了高熔点陶瓷膜在低温下致密化生长，从原理上打破了传统陶瓷薄膜制备对高温烧结的依赖。团队以熔点约2700°C的钇掺杂锆酸钡（BZY）质子导体为模型材料，以熔融碳酸盐为液相反应环境，通过晶种层定向调控晶体成核与生长，在800°C、常压下制备出厚度..."
+              "description": "钠离子电池具有资源自主可控、成本低等优势，可有力支撑大规模储能技术发展。磷酸盐基钠离子电池兼具高功率、高稳定性和高安全性等特点，是储能应用的优选体系之一。磷酸盐正极是决定钠离子电池比能量和稳定性的核心材料之一。近日，中国科学院大连化学物理研究所等科研团队在低成本钠离子电池铁锰复合磷酸盐正极材料构效关系和结构设计方面取得进展。研究发现，该材料晶胞内存在大量本征氧空位缺陷，揭示了其诱发结构演变、制约储钠性能的新机制，并提出轨道调控与电荷补偿协同的缺陷修复策略，提升了磷酸盐正极的储钠可逆性和循环稳定性。团队聚焦低成本铁锰复合磷酸盐正极，基于常规湿法制备工艺，发现合成材料中存在大量本征氧空位缺陷..."
             },
             {
-              "title": "胃肠间质瘤治疗新靶点研究获进展",
-              "link": "https://www.cas.cn/syky/202611/t20261111_5124015.shtml",
+              "title": "研究实现神经毒剂超灵敏无线检测",
+              "link": "https://www.cas.cn/syky/202611/t20261119_5124599.shtml",
               "pubDate": null,
-              "description": "近日，中国科学院上海营养与健康研究所更新了癌症中高甲基化蛋白1（HIC1）作为传统抑癌基因的认知，发现其在胃肠间质瘤（GIST）中反转为促癌转录因子的新机制，阐明其维持KIT癌蛋白高表达的分子网络，为破解GIST靶向治疗耐药难题提供了新策略。研究通过整合多组学、CRISPR筛选与DNA甲基化筛选，锁定HIC1为GIST的核心转录依赖因子。在其他肿瘤（如胰腺癌）中因高甲基化而沉默的抑癌基因HIC1，在GIST中却因启动子DNA低甲基化而高表达。机制研究表明，HIC1扮演“总开关”的角色，直接结合KIT、ETV1等核心特征基因的启动子和增强子，并募集RNA 聚合酶Ⅱ驱动转录，从而维持肿瘤的恶..."
+              "description": "神经毒剂是一类高毒性有机磷化合物，人体在痕量暴露条件下即可出现严重的神经系统损伤，因此发展快速、灵敏的现场检测技术对环境安全和个人防护具有重要价值。传统检测方法通常依托大型分析仪器，且样品前处理流程复杂，难以满足便携式现场监测需求。化学电阻式传感器具备结构简单、功耗低、易于集成等优势，但仍存在目标分子识别能力不足、界面电荷转导效率偏低、环境稳定性有限等短板。近日，中国科学院上海微系统与信息技术研究所构建了一种基于纤维素纳米纸与有机半导体的柔性化学电阻式传感器。该器件通过协同异质界面，可对神经毒剂模拟物氯磷酸二乙酯实现超灵敏检测，研究进一步结合近场通信技术，完成传感信号的无源无线读取。团队..."
             },
             {
-              "title": "研究提出草地植物多样性遥感监测新方法",
-              "link": "https://www.cas.cn/syky/202611/t20261110_5123863.shtml",
+              "title": "研究揭示大质量恒星形成区致密核的演化序列",
+              "link": "https://www.cas.cn/syky/202611/t20261116_5124222.shtml",
               "pubDate": null,
-              "description": "草地植物多样性的遥感监测是生物多样性监测领域的长期难点。近日，中国科学院植物研究所提出基于优势种光谱识别的草地植物多样性遥感监测新方法。团队依托内蒙古草原站长期放牧与围封实验平台，构建了领域知识嵌入的交叉注意力Transformer模型（DK-CAT），用于识别冠层光照物种并制图，进而以优势种的冠层面积占比作为全群落物种丰富度的预测指标。团队以无监督光谱聚类和常用光谱多样性指数为基准方法，系统评估了新方法的预测能力、尺度依赖性及其背后的生态驱动因素。研究发现，尽管DK-CAT对冠层光照物种的识别精度达90%，但基于物种分类图直接统计的物种丰富度对全群落物种丰富度的解释力有限。研究提出的基..."
+              "description": "近年来，阿塔卡马大型毫米波/亚毫米波阵列（ALMA）观测显示，大质量致密团块通常由多个质量较小的致密核组成。这些致密核彼此紧密相邻，但在质量、演化阶段及物理化学性质上存在显著差异。以往的低分辨率观测往往只能获取团块的整体特征，难以分辨其内部致密核的具体演化状态。近日，中国科学院新疆天文台团队在ALMA望远镜数据支持下，对距离地球约3.4kpc的大质量恒星形成区G40.282−0.219，开展了高分辨率研究。团队将该区域分辨为位于同一母团块内的三个致密核（MM1、MM2和MM3）。分析表明，三个致密核呈现出明显的演化序列：MM1质量最大（约24.6M⊙），但分子谱线种类最少，未探测到外向流..."
             },
             {
-              "title": "科学家提出超导临界温度新模型",
-              "link": "https://www.cas.cn/syky/202611/t20261112_5124095.shtml",
+              "title": "我国境内最晚直立人化石被发现",
+              "link": "https://www.cas.cn/syky/202611/t20261119_5124600.shtml",
               "pubDate": null,
-              "description": "超导现象已在金属、氧化物等多种材料体系中被发现，其临界转变温度在常压下已进入液氮温度区间。传统BCS理论解释了具有低临界转变温度的金属超导体，但不适用于具有高临界温度的氧化物超导体等复杂体系。近日，中国科学院上海硅酸盐研究所研究团队提出了一种基于原子间微观相互作用的超导临界转变温度唯象模型，建立了超导临界转变温度与材料载流子浓度、热膨胀系数、原子间距、离子半径等参数之间的定量关系。团队进一步利用文献中金属与氧化物超导体的实验数据对模型进行验证，结果表明，尽管这些材料在晶体结构、化学键及物理性质上差异较大，但实验数据与理论计算基本吻合。相关研究成果发表在Journal of Materio..."
+              "description": "近日，中国科学院古脊椎动物与古人类研究所等对采集自广西崇左岜仙洞、那线洞两处洞穴堆积化石地点的9枚古人类牙齿开展形态学和古蛋白质组学研究。研究团队结合年代测定、古环境及行为模式重建，对这9枚古人类牙齿进行综合分析，其中8枚牙齿属于一个新识别出的直立人群体，该群体有别于北京周口店、安徽和县等地已知的直立人。传统观点认为，直立人偏好开阔的疏林或稀树草原环境，很难在雨林环境中生存，本次在广西崇左的新发现则颠覆了这一认识，直立人完全可以在崇左地区雨水充沛、林冠郁闭的热带雨林中生存，且能在该环境中长距离迁移，生态适应能力较强。研究还发现，编号为PA1796的古人类牙齿标本，极可能属于一个尚未被充分..."
             },
             {
-              "title": "研究构建闭环智能包装新策略",
-              "link": "https://www.cas.cn/syky/202611/t20261109_5123742.shtml",
+              "title": "植物MicroRNA综合研究平台PmiREN3.0发布",
+              "link": "https://www.cas.cn/syky/202611/t20261118_5124530.shtml",
               "pubDate": null,
-              "description": "新鲜水果采后仍是代谢活跃的生命体，呼吸旺盛、对乙烯敏感，极易发生软化、褐变、失水和腐烂。当前，仍有约25%的水果在采收后的供应链中因保鲜、运输或贮藏不当发生腐损。传统石油基塑料包装仅起到被动物理屏障作用，难以适配果实不断变化的生理状态。然而，不同材料与调控策略如何作用于果实生理等机制问题，目前尚不明确近日，中国科学院华南植物园研究团队以“材料结构—理化性质—果实生理响应”为主线，系统梳理了水分调控、气体调控、可食性涂层、抗氧化与营养品质调控、抗菌包装、智能包装及货架期预测等功能性包装策略。功能性包装通过调控包装微环境并释放活性物质，主动干预果实呼吸作用、乙烯信号通路、氧化应激反应和微生物..."
+              "description": "MicroRNA（miRNA）是一类重要的非编码小RNA，在植物生长发育、环境胁迫响应及基因表达调控中发挥关键作用。近日，中国科学院植物研究所开发了面向植物miRNA的综合型数据库PmiREN3.0，整合了5319份小RNA测序数据集，覆盖340个植物物种或亚种，收录87667个miRNA位点和18389个miRNA家族。PmiREN3.0实现了植物miRNA数据资源的持续扩展，通过多组学整合与AI技术的结合，推动数据库从传统的数据检索工具向综合性知识服务平台发展。该平台能够为植物miRNA的功能研究、调控网络解析、进化比较及作物遗传改良提供重要支持，也为人工智能与生物学数据库的融合提供..."
             },
             {
-              "title": "科学家发现植物镍元素传输机制",
-              "link": "https://www.cas.cn/syky/202611/t20261112_5124060.shtml",
+              "title": "研究阐明铁单原子纳米酶持续催化的配位数调控机制及其肿瘤治疗作用",
+              "link": "https://www.cas.cn/syky/202611/t20261118_5124526.shtml",
               "pubDate": null,
-              "description": "“最小养分律”认为，作物生长由供给最缺的养分决定。产量不仅由氮、磷、钾等大量元素决定，微量元素也可能成为限制产量的“短板”。有研究发现，镍在植物中具有生理功能，但镍在植物中的运输机制及其对作物的作用，仍是植物微量元素营养领域的难题之一。近日，中国科学院分子植物科学卓越创新中心等首次鉴定出控制禾本科作物籽粒镍积累的关键转运蛋白ZmNAET1，揭开了玉米中镍运输的谜团，明确了镍对作物产量和种子萌发的重要影响。科研人员比较不同玉米的基因差异和籽粒镍含量，找到了这个关键基因。研究发现，玉米要把镍从茎节中送进籽粒和生长点，需要一套精巧的运输系统。ZmNAET1就像这套运输系统中的关键“出口”，负责..."
+              "description": "近日，中国科学院合肥物质科学研究院与生物物理研究所合作，依托稳态强磁场实验装置（SHMFF）电子顺磁共振谱仪，通过时间可控的热解策略，构建具有不同Fe-N配位数的铁单原子纳米酶系列，揭示了“吸附—周转”平衡调控纳米酶催化活性与持久性的机制，并在细胞与动物实验中展示了其持续催化优势与增强抗肿瘤效果的联系。研究通过调控高温热解时间，构建具有不同Fe-N配位数的FeN4、FeN3和FeN2单原子纳米酶系列。催化性能测试表明，FeN3具有最高的类过氧化物酶活性，其最大反应速率分别为FeN2和FeN4的1.9倍和4.1倍。可持续催化活性研究揭示三者的性能差异。FeN2初始活性高于FeN4，却逐渐出..."
             },
             {
-              "title": "研究提出红光驱动邻近激活光催化药物调控新策略",
-              "link": "https://www.cas.cn/syky/202611/t20261111_5124014.shtml",
+              "title": "喀斯特植物进化辐射驱动机制研究取得进展",
+              "link": "https://www.cas.cn/syky/202611/t20261117_5124341.shtml",
               "pubDate": null,
-              "description": "红光具有优异的组织穿透能力，但在活细胞体系中实现高效、低损伤的光催化药物激活仍面临挑战。 近日，中国科学院上海有机化学研究所联合中国科学院理化技术研究所，在红光驱动的邻近激活光催化药物调控研究中取得进展。研究团队将硅罗丹明（SiR）与HaloTag蛋白结合，构建了杂合光催化平台Halo-SiR。该平台借助蛋白微环境稳定SiR的光活性开环两性离子态，调控其光化学行为，并结合遗传编码亚细胞定位技术，实现红光驱动的局部药物激活。这一体系通过偏向I型电子转移的光化学过程，产生超氧阴离子自由基与过氧化氢，进而驱动硼酸酯笼蔽药物发生生物正交脱硼羟基化反应。经光敏剂筛选证实，SiR兼具优异的红光催化活..."
+              "description": "进化辐射是指祖先种在相对短时间内快速分化形成大量新物种的过程，是地球上生物多样性形成最重要的方式之一。喀斯特地貌因其独特的地质特点及土壤理化性质，孕育了丰富的物种多样性与极高的特有性。许多典型的喀斯特特有或适应类群，其不仅物种多样性丰富，且绝大多数物种仅分布在喀斯特地貌，为理解喀斯特地区植物多样性形成机制提供了理想材料。近日，中国科学院华南植物园科研团队综合利用重测序、形态、地理及古气候数据，对分布在我国南方及东南亚北部喀斯特地区的特有类群苦苣苔科石山苣苔属的物种分化机制进行研究。研究结果表明，石山苣苔属物种大多呈异域或邻域分布。该类群的物种形成速率与地理分化速率变化趋势高度耦合，但二者..."
             },
             {
-              "title": "摩尔超晶格动力学研究获进展",
-              "link": "https://www.cas.cn/syky/202611/t20261106_5123660.shtml",
+              "title": "嗜热毁丝霉代谢木质素研究取得进展",
+              "link": "https://www.cas.cn/syky/202611/t20261113_5124141.shtml",
               "pubDate": null,
-              "description": "近年来，二维摩尔超晶格因其独特的结构可调性和丰富的物理性质，成为凝聚态物理与材料科学领域的研究热点。近期，中国科学院国家纳米科学中心与物理研究所等合作，在铁电摩尔超晶格的滑移动力学方面取得进展。研究团队利用机器学习势与大规模分子动力学模拟，发现扭转双层MoS2摩尔超晶格能够在室温下发生自发的长程层间滑移，揭示了畴壁介导的超低势垒集体滑移机制，以及原子缺陷诱导的滑移钉扎现象。研究基于高精度机器学习势，实现了对上万原子摩尔超晶格的动力学模拟。研究发现，在理想无缺陷条件下，扭转双层MoS2在室温下能够发生约1m/s的自发层间滑移，并伴随摩尔图案的整体漂移。传统刚性滑移模型难以解释这一现象，而在..."
+              "description": "木质素是具有开发潜力的芳香碳资源。但其结构复杂、抗降解性强。如何高效转化为芳香化学品是木质纤维素生物炼制的难点。近期，中国科学院天津工业生物技术研究所发现嗜热毁丝霉具有代谢木质素能力，结合组学和代谢途径分析，解析了该菌木质素芳香化合物的核心代谢通路。研究通过代谢工程改造，将H型和G型木质素芳香单体高效“生物漏斗”转化为化学品原儿茶酸，并在该真菌平台实现从玉米芯直接合成原儿茶酸。研究发现嗜热毁丝霉能够部分分解聚和重塑木质素，并代谢释放出多种木质素衍生芳香单体。研究进一步以12种代表H、G、S型结构的木质素芳香单体为唯一碳源进行生长测试，发现7种单体可支持真菌生长。为解析其代谢路线，团队结合..."
             },
             {
-              "title": "滨海海草床微生物生态功能研究获进展",
-              "link": "https://www.cas.cn/syky/202611/t20261103_5123384.shtml",
+              "title": "科学家揭示白色念珠菌钙稳态与致病性双重调控机制",
+              "link": "https://www.cas.cn/syky/202611/t20261116_5124221.shtml",
               "pubDate": null,
-              "description": "滨海海草床是全球海岸带关键生态系统，具有高效的“蓝碳”封存能力。镉在植物体内积累会破坏光合作用，诱发氧化应激反应并导致细胞损伤。植物及其共生微生物组成的“全生物体”，在抵御逆境胁迫中发挥关键作用，但海洋沉水植被的叶际—根际微生物与宿主在重金属胁迫下的互作机制尚不明确。近日，中国科学院烟台海岸带研究所团队在缓解海草镉污染胁迫机制研究方面取得进展。该研究从鳗草叶际分离出一株耐盐、耐重金属的叶际细菌——微小杆菌S11。研究团队构建室内控温微宇宙实验系统，在500µM镉胁迫下开展18天控制实验，结合细菌全基因组测序、宿主植物转录组学及非靶向代谢组学等多组学联合分析，系统揭示了该菌株缓解海草急性镉..."
+              "description": "白念珠菌是一种机会致病真菌，可对免疫功能低下人群造成威胁。钙离子—钙调磷酸酶信号通路是调控真菌应激响应和致病性的关键通路。但长期以来，钙调磷酸酶不依赖核心转录因子Crz1介导真菌毒力的相关机制一直未能阐明。近日，中国科学院上海药物研究所等研究团队通过大规模遗传筛选，鉴定出白念珠菌转录因子Cas5是连接钙稳态与真菌致病性的重要调控因子，并揭示其通过不同调控途径参与钙信号响应和致病性调控的分子机制。团队利用白念珠菌基因缺失突变体文库开展高钙胁迫筛选，发现钙调磷酸酶介导的白念珠菌毒力依赖于Cas5，而非Crz1，且高钙刺激能够促进Cas5蛋白积累及其向细胞核转位。结合转录组测序、染色质免疫沉淀..."
             },
             {
-              "title": "光伏发电系统多物理场耦合仿真技术研究取得进展",
-              "link": "https://www.cas.cn/syky/202611/t20261105_5123511.shtml",
+              "title": "研究揭示经皮神经电刺激镇痛机制",
+              "link": "https://www.cas.cn/syky/202611/t20261116_5124225.shtml",
               "pubDate": null,
-              "description": "光伏发电系统的性能受到太阳辐照、风场、环境温度、湿度及组件空间布局等因素的共同影响。在准确描述光伏阵列与周围环境相互作用的基础上，实现高效站级多物理场耦合仿真，成为该领域亟待解决的问题。近日，中国科学院电工研究所团队在大规模光伏发电系统高精度、高效率多物理场耦合仿真研究中取得进展。团队面向兆瓦级光伏发电系统性能评估需求，提出基于格子玻尔兹曼方法的GPU加速多物理场耦合仿真框架，将辐照温度增益、对流换热、湿度扩散、光伏组件电热特性纳入统一计算框架，构建出兼顾物理过程描述能力与计算效率的站级仿真方法。基于此，团队实现了GPU并行加速，提升了大规模光伏阵列多物理场耦合仿真的计算效率。团队基于3..."
+              "description": "疼痛会影响人体健康与生活质量，研发非药物镇痛方法具有重要意义。经皮神经电刺激（TENS）是一种通过皮肤表面电极施加电脉冲、调节疼痛信号传递的无创神经调控技术，但不同刺激参数或产生不同空间范围的镇痛效应，其大脑、脑干及脊髓神经调控机制尚不明晰。近日，中国科学院心理研究所等科研团队将无创外周神经调控与同步脑—脊髓功能磁共振成像技术相结合，表征了不同TENS方案的镇痛范围及相关神经响应，为理解外周电刺激调控多层级疼痛加工提供了新证据，也为后续优化刺激方案、探索个体化非药物镇痛策略提供了研究依据。研究设置高频低强度TENS组、低频高强度TENS组和假刺激对照组，干预时长为30分钟。团队在干预前后..."
             },
             {
-              "title": "研究将超子电偶极矩测量精度提高约1000倍",
-              "link": "https://www.cas.cn/syky/202611/t20261112_5124059.shtml",
+              "title": "自适应润滑体系研究取得进展",
+              "link": "https://www.cas.cn/syky/202611/t20261118_5124528.shtml",
               "pubDate": null,
-              "description": "宇宙中物质随处可见，反物质却十分稀少。宇宙早期曾产生大量物质和反物质，二者相遇便会湮灭、转化为能量。那为什么如今的宇宙还留存着大量物质？答案或许藏在物质与反物质之间细微的不对称中。但已知的不对称效应，不足以解释这一谜题。近日，中国科学院大学联合中国科学院高能物理研究所等，利用北京谱仪III实验，将Λ超子电偶极矩的测量精度提高了约1000倍，打破了长期存在的测量瓶颈。Λ超子由上夸克、下夸克和奇异夸克构成，整体不带电，但内部夸克带有电荷。如果Λ超子正负电荷分布“偏心”，就可能表现出固有电偶极矩。一旦科研人员测出该信号，就代表物理对称性破缺，这是研究物质与反物质不对称的关键线索。研究人员把Λ超..."
+              "description": "在航空航天与高端制造领域，摩擦磨损会造成巨大能源消耗与装备零部件故障，发展响应型润滑材料对节能增效、延长装备寿命意义重大。近日，中国科学院兰州化学物理研究所从机械化学与摩擦化学的共性规律出发，协同摩擦诱导原位点击摩擦化学反应与超分子凝胶的限域锚固效应，成功构建高性能自适应原位点击摩擦化学—凝胶润滑体系，提出“取之摩擦，用之摩擦”的全新润滑策略。研究团队选用叠氮基化合物和炔类化合物作为反应组分，以多羟基凝胶因子搭建超分子网络，完成该自适应润滑体系的制备。该凝胶体系兼具优异热稳定性和剪切变稀、蠕变回复的独特流变行为。通过质谱、核磁共振、荧光可视化等系列表征手段，团队直观证实了摩擦界面原位点击..."
             },
             {
-              "title": "短波中断研究获进展",
-              "link": "https://www.cas.cn/syky/202611/t20261110_5123860.shtml",
+              "title": "盐湖镁基储氢材料协同调控研究获进展",
+              "link": "https://www.cas.cn/syky/202611/t20261109_5123746.shtml",
               "pubDate": null,
-              "description": "短波中断事件是由太阳耀斑、极盖吸收、电离层负暴等引起的短波通信故障。现有研究多局限于仅受耀斑影响的中断事件，对复杂空间天气背景下的短波中断缺少观测分析。子午工程中国双子极光雷达网（CN-DARN）工作于短波波段，是研究短波中断现象的重要设施。近日，中国科学院国家空间科学中心利用CN-DARN六部中纬高频雷达在2024年5月超级太阳风暴期间的观测数据，研究了电离层负暴对耀斑所致短波中断的影响。研究发现，电离层负暴会延长短波中断时长，仅由耀斑引发的中断约持续24分钟，而受耀斑和负暴双重影响的中断平均约73分钟，且长于前者。结合负暴机制分析，其原因可能在于负暴期间O/N2比值下降导致F层电子密..."
+              "description": "高效安全储氢是制约氢能规模化应用的关键瓶颈。固态储氢材料凭借高体积储氢密度和安全性突出等优势，已成为氢能领域重点研究方向。盐湖基氢化镁（MgH2）储氢容量高且原料丰富，但存在吸放氢动力学缓慢、易氧化中毒及循环体积胀缩等难题。近期，中国科学院青海盐湖研究所团队以青海盐湖氯化镁电解制备的镁锭为原料，提出多尺度结构与电子结构协同调控新策略，构建了负载不对称Ni-N3单原子位点与Ni纳米颗粒的氮掺杂石墨烯（NiSAs-NPs/NG）催化保护层MgH2复合储氢体系。机制研究表明，不对称Ni-N3单原子位点与Ni纳米颗粒间存在强电子相互作用，可有效调控活性位点局域电子结构，加速氢分子解离与氢物种界面..."
             },
             {
-              "title": "科学家提出双板片撕裂演化模型",
-              "link": "https://www.cas.cn/syky/202611/t20261109_5123745.shtml",
+              "title": "研究人员在嫦娥六号月壤中发现稳定单涡旋态",
+              "link": "https://www.cas.cn/syky/202611/t20261117_5124414.shtml",
               "pubDate": null,
-              "description": "大洋岩石圈持续俯冲消减，最终促成洋盆闭合、大陆碰撞拼贴。中国科学院地质与地球物理研究所等在伊朗东南部扎格罗斯—莫克兰地区开展研究，提出大洋俯冲向大陆碰撞转换过程中的双板片撕裂演化模型。研究团队在扎格罗斯—莫克兰转换带布设了由1条主测线、5条辅助测线组成的宽频带流动地震台阵，收集2017年3月至2018年9月期间的远震记录，并整合周边台站观测资料，提取约5.7万条多频段P波和S波走时残差数据，采用有限频走时层析成像方法，构建了研究区上地幔三维地震波速度结构模型。研究发现，扎格罗斯—莫克兰转换带东西两侧的板片俯冲形态存在显著差异。综合地震成像结果与区域地质、地球动力学和板块运动学证据，研究团..."
+              "description": "月球已经不存在全球性磁场，但月面依旧留存磁化痕迹。它们究竟来自月球内部，还是天体撞击产生的短暂磁场？要解开这个问题，科学家需要找到可靠的“记录者”。而解开谜题的钥匙，就藏在月壤的磁性矿物里。近日，中国科学院合肥物质科学研究院、地质与地球物理研究所等在嫦娥六号返回月壤磁性矿物中，发现一种通常只在高温条件下稳定存在的铁——γ-Fe，且每个小颗粒里还住着一个稳定的“磁漩涡”。天体撞击月球时，月表部分物质熔化，冷却后形成玻璃状碎屑。这些碎屑赋存不同类型的铁，可能记录撞击过程不同阶段的磁场信息。破译这些“磁记录”，能够帮助科研人员分辨月球磁场线索究竟源自内部活动还是撞击事件。科研团队在月壤中找到含..."
             },
             {
-              "title": "可注射水凝胶内镜无创修复胃肠瘘研究取得进展",
-              "link": "https://www.cas.cn/syky/202611/t20261109_5123747.shtml",
+              "title": "科研人员实现甲醇水蒸气重整高效制氢",
+              "link": "https://www.cas.cn/syky/202611/t20261112_5124098.shtml",
               "pubDate": null,
-              "description": "胃肠瘘是消化道与其他器官或组织之间形成的异常通道，也是外科手术、创伤、炎症性疾病及恶性肿瘤的常见并发症。现有内镜治疗手段存在支架易移位、钛夹封堵易复发、内镜缝合操作复杂等局限，术后组织粘连问题也给临床治疗带来挑战，因此亟需发展更加安全有效的微创修复策略。近日，中国科学院过程工程研究所受蛞蝓黏液的启发，构建了一种热响应型水凝胶密封剂，实现了胃肠瘘的内镜下一步注射与原位封堵，并在巴马猪活体模型中验证了其修复效果，为胃肠瘘微创治疗提供了新思路。生活在湿润丛林中的蛞蝓依靠分泌的黏液，可将树蛙牢牢黏附于树枝上。这种防御性黏液富含带正电的蛋白，可通过静电作用和物理缠结牢固黏附于湿润组织，并在金属离子..."
+              "description": "氢能是实现碳中和目标的关键能源载体。甲醇安全性好、成本低廉、储氢密度高，且制氢条件温和，是原位制氢的重要技术路线。传统铜基甲醇水蒸气重整催化剂活性优异，但反应过程中生成的氢气会诱发Cu+‑Cu0氧化还原互变，促使铜颗粒烧结，最终造成催化剂失活。现有改性手段通常会覆盖铜活性位点，并需要以牺牲催化活性为代价。如何兼顾高催化活性与长期运行稳定性，是甲醇水蒸气重整领域亟待解决的关键难题。近日，中国科学院过程工程研究所科研团队通过对Beta分子筛进行氨基化改性，利用氨基与铜离子的强配位能力，在分子筛孔道内精准构筑三原子铜氧化物（Cu3Ox）活性位点。依托三原子铜氧化物—硅醇巢协同催化体系，团队实现..."
             },
             {
-              "title": "研究构建促进光合固碳的有机铁硫框架材料",
-              "link": "https://www.cas.cn/syky/202611/t20261109_5123749.shtml",
+              "title": "研究揭示不同水力策略对植物干旱死亡预测能力",
+              "link": "https://www.cas.cn/syky/202611/t20261111_5124010.shtml",
               "pubDate": null,
-              "description": "铁和硫是地球生物地球化学循环的关键元素。在生物体内，铁硫簇作为蛋白质的结构核心，通过电子得失参与氧化还原反应，在细胞代谢与光合作用中发挥重要作用。然而，天然与人工合成的铁硫簇普遍存在稳定性差、对氧敏感等问题，限制了其实际应用。如何兼顾硫化铁矿物的结构稳定性与生物铁硫簇的电子传递特性，成为开发仿生铁硫功能材料的重要挑战。光合作用是铁硫簇发挥电子传递功能的重要生物过程，也是植物固定二氧化碳、积累生物量的基础。近年来，利用纳米材料提升光合作用效率的研究受到广泛关注，但已有研究主要通过改善光捕获和光能利用来增强光反应。相比之下，直接促进碳固定相关暗反应的材料策略仍有待拓展。借鉴天然铁硫蛋白的电子..."
+              "description": "气候变化导致极端干旱频发，干旱引发的树木大面积枯死问题已成为生态学领域热点问题。气孔调控与水力脆弱性分区是植物抵御水力失效的核心策略，但以往研究大多将二者视作相互独立的机制。气孔调控与水力脆弱性分区之间的功能关联，以及二者对树木死亡的预测能力目前尚不明确。近日，中国科学院华南植物园研究团队以云南元江干热河谷极端干旱生境植物为研究对象，测定了20种木本植物共11项水力与气孔性状，并结合2012年至2017年的野外死亡调查数据，系统对比了不同水力策略对植物干旱死亡的预测能力。研究表明，干热河谷植物普遍采用“冒险型”气孔调控策略，其气孔安全边际大多为负值（均值−0.38 MPa），即便叶片水力..."
             },
             {
-              "title": "研究提出低质量X射线双星演化刹车模型",
-              "link": "https://www.cas.cn/syky/202611/t20261103_5123382.shtml",
+              "title": "科研人员开发神经活动无线“开关”",
+              "link": "https://www.cas.cn/syky/202611/t20261117_5124408.shtml",
               "pubDate": null,
-              "description": "低质量X射线双星是由致密中子星与小质量恒星伴星组成的特殊天体系统。在强大引力作用下，伴星表面的物质被吸积至中子星，剧烈摩擦释放明亮的X射线。该系统轨道演化模式多样，部分最终将演化为高速旋转的毫秒脉冲星，其背后的演化驱动机制长期是天文学界关注的焦点。传统模型认为，双星轨道收缩主要受引力辐射与磁制动机制控制，但磁制动效率一直难以准确量化，导致现有理论无法完整解释部分双星吸积率低、轨道异常扩张等现象。近期，中国科学院云南天文台等研究团队提出低质量X射线双星演化刹车模型，有效破解该系统的演化之谜。该研究突破传统将磁制动视为固定外部条件的局限，提出“吸积—星风—磁制动”内在联动机制。模型显示，中子..."
+              "description": "在脑科学研究中，精确“开启”或“关闭”特定神经活动，直接决定科研人员解析大脑功能的能力。但常见的光敏蛋白大多依赖可见光，而可见光穿透力有限。传统方案只能在颅内植入光纤，把光送入脑深部，易对脑组织造成损伤。近年来出现的近红外光遗传学，能够“隔着颅骨”递光，但仍需持续照射来维持神经元活动，长时间照射带来的光热累积也不容忽视。如何在不植入、也不持续照光的前提下灵活调控神经活动，一直缺少理想方案。近日，中国科学院脑科学与智能技术卓越创新中心开发出一种名为“双近红外开关”（Dual-NIR Switch）的神经调控技术，依靠两束穿颅近红外光，分别“开启”和“终止”神经元兴奋信号。实验中，这套技术无..."
             },
             {
-              "title": "贝类跨发育阶段抗逆遗传拮抗机制研究获进展",
-              "link": "https://www.cas.cn/syky/202611/t20261103_5123383.shtml",
+              "title": "高分辨率无缺失海表温度重建研究获进展",
+              "link": "https://www.cas.cn/syky/202611/t20261109_5123744.shtml",
               "pubDate": null,
-              "description": "绝大多数海洋无脊椎动物拥有复杂生活史，幼虫与变态之后的成体面临截然不同的生理挑战：幼虫需要快速形成初始贝壳、在有限窗口期完成变态；变态后的个体则需要长期维持贝壳修复、酸碱调节、生长与繁殖。变态发育是否改变物种抗逆的遗传基础，一直缺乏共享家系遗传背景下的严格实验检验。近期，中国科学院海洋研究所等研究团队在海洋酸化胁迫下贝类跨发育阶段抗逆遗传机制研究方面取得进展。研究以硬壳蛤为对象，在RCP 8.5酸化条件下对同一家系幼虫与变态后个体开展多性状检测，通过独立胁迫暴露排除遗留效应，解析跨生活史遗传协方差。结果发现，两者耐酸化能力呈显著负相关，抗逆家系排名发生大幅反转，无家系能在两个阶段同时表现..."
+              "description": "近日，中国科学院海洋研究所在高分辨率无缺失海表温度（SST）重建研究方面取得新进展，提出了基于深度学习的遥感跨尺度重建（RSCR）模型框架。针对红外遥感SST高分辨率但易受云遮挡、微波遥感SST全天候覆盖但分辨率较低，以及真实云下高分辨率真值难以获取等问题，研究系统构建了多源卫星联合重建思路。具体而言，以红外卫星（VIIRS）提供高分辨率细尺度结构信息，以微波卫星（AMSR2）提供连续的大尺度背景约束，并引入连续7天时间序列以表征SST演变的时间连续性。在模型设计上，RSCR通过位置编码、时间序列编码器、差异提取编码器、注意力融合模块以及多模态解码器，实现了时间连续性约束与空间互补性约束..."
             },
             {
-              "title": "研究揭示持续氮添加下土壤呼吸的时间变化规律",
-              "link": "https://www.cas.cn/syky/202611/t20261106_5123659.shtml",
+              "title": "研究揭示多年冻土区土壤有机碳组分演变规律",
+              "link": "https://www.cas.cn/syky/202611/t20261116_5124226.shtml",
               "pubDate": null,
-              "description": "氮素是陆地生态系统植物生产力的关键限制性元素，氮沉降被长期视为调控陆地碳封存的重要驱动因子。土壤呼吸是陆地生态系统向大气释放碳的主要通量，在全球碳循环中发挥着重要作用。中国科学院植物研究所整合了来自全球森林和草地长期氮添加控制实验的土壤呼吸数据，系统揭示了土壤呼吸响应持续氮添加的时间演变规律。研究发现，土壤呼吸对氮添加的响应呈现由短期促进向长期抑制转变的特征。土壤呼吸的响应遵循非线性变化，即早期快速下降，随后逐渐趋于平稳。研究以数据集氮添加速率的中位数（50 kg N ha-1 y-1）为界，将实验划分为低、高氮添加速率组，发现高水平氮添加使土壤呼吸平均降低约11%，而低水平氮添加则无显..."
+              "description": "多年冻土区储存着全球近1/3的土壤有机碳，在全球碳循环中起着关键作用。土壤有机碳主要由周转迅速、对增温敏感的颗粒有机碳（POC）和受矿物保护、稳定性强的矿物结合态有机碳（MAOC）组成。近日，中国科学院植物研究所基于青藏高原多年冻土区大尺度采样，结合土壤碳组分分级测定与土壤有机碳过程模型（MIMICS），解析了0—50cm深度土壤有机碳组分的空间格局、未来演变特征及其驱动机制。研究人员发现，青藏高原多年冻土区土壤碳库以MAOC为主，且存在较大的矿物碳饱和亏缺，表明该区域土壤具备较强的固碳潜力。尽管本世纪内土壤有机碳总体表现为净碳汇，但两类碳组分呈相反的变化轨迹。研究结果意味着未来冻土区在..."
             },
             {
-              "title": "纳米颗粒“生物身份”调控机制研究获进展",
-              "link": "https://www.cas.cn/syky/202611/t20261106_5123655.shtml",
+              "title": "研究解析植物感应害虫新机制",
+              "link": "https://www.cas.cn/syky/202611/t20261116_5124223.shtml",
               "pubDate": null,
-              "description": "纳米颗粒进入生物环境后，表面会迅速吸附蛋白质，形成“蛋白冠”（PC）。这层蛋白冠参与塑造纳米颗粒“生物身份”，影响其被细胞识别、摄取及引发免疫响应的方式，并为捕获体液中低丰度疾病标志物提供界面。近日，中国科学院杭州医学研究所通过整合大规模文献挖掘与标准化深度蛋白质组学，揭示了纳米颗粒理化性质调控蛋白冠组成及其生物学效应的分子规律。 团队分析2400余篇文献，建立文献挖掘纳米颗粒蛋白冠数据库LM-NPC-DB，发现既往研究数据的问题，构建标准化实验数据库IH-NPC-DB，纳入42种不同纳米材料，覆盖表面电荷、聚乙二醇修饰、形貌和材料组成等理化性质。在统一的小鼠血清实验体系及分析流程下，研..."
+              "description": "病虫害制约农业生产，关乎粮食安全。植物无法主动躲避昆虫，只能依靠自身的免疫系统防御。那么，植物被昆虫叮咬了，会不会也有“感觉”，进而启动抗虫反应？昆虫取食分泌的消化酶，可以在植物体内分解成小分子，这或许能帮助植物察觉昆虫侵袭。近日，中国科学院分子植物科学卓越创新中心揭示了植物察觉昆虫侵害并启动防御的新机制。稻绿蝽是广食性害虫，危害水稻等作物。研究发现，稻绿蝽取食时向植物组织释放T2核酸酶NVR1，降解植物核酸，产生一类具有免疫活性的小分子——2′,3′-环核苷酸。这些小分子就像昆虫取食留下的“信号”，能够被水稻中核酸结合蛋白NIB1捕获。接收到“信号”后，水稻就像是“感受”到叮咬一样，开..."
             },
             {
-              "title": "研究人员开发环形RNA单分子成像新技术",
-              "link": "https://www.cas.cn/syky/202611/t20261106_5123658.shtml",
+              "title": "热电子汤姆孙冷却直接成像与非平衡增强研究获进展",
+              "link": "https://www.cas.cn/syky/202611/t20261111_5124016.shtml",
               "pubDate": null,
-              "description": "近日，中国科学院分子细胞科学卓越创新中心团队建立了环形RNA单分子原位成像技术abcFISH，解决了环形RNA难以在细胞和组织中原位、定量成像的技术难题。除反向剪接位点外，环形RNA在序列上与其同源的线形RNA在一级序列上一致，难以实现其特异、灵敏的单分子成像。现有成像方法受到目标长度、检测成本及多色成像能力的限制。因此，亟需建立灵敏、适用范围广且便于推广的多重成像方法。abcFISH采用滚环扩增技术特异检测环形RNA的反向剪接位点，通过设计分别靶向环形RNA反向剪接位点上下游的padlock探针与primer探针，仅在两探针相邻结合于反向剪接位点时触发连接与扩增，实现对环形RNA的高灵..."
+              "description": "随着芯片制程逼近物理极限，微纳尺度功耗密度持续升高，器件散热问题已成为后摩尔时代电子技术发展的核心瓶颈。经典汤姆孙冷却效应受晶格主导热耗散制约，热平衡下载流子熵变微弱，在玻尔兹曼—昂萨格框架内效率难以突破2%。由于缺乏直接探测手段，超越经典热平衡极限的热电响应始终缺乏实验观测证据。近日，中国科学院上海技术物理研究所等科研团队在热电子汤姆孙冷却直接成像与非平衡增强机制研究方面取得进展。该研究在HgTe和HgCdTe纳米沟道器件中，首次实现电子温度、晶格温度及对应热电响应的同时成像，并直接观测到超出经典理论预期的非平衡汤姆孙冷却效应。依托HgTe基材料的长期研究积累，团队通过界面与组分控制，..."
             }
           ]
         },
@@ -750,6 +750,18 @@
           "name": "阿里研究院",
           "url": "https://wechat2rss.bestblogs.dev/feed/e2f1190c120f7f3d74b630bfcfe9e58296bd535c.xml",
           "entries": [
+            {
+              "title": "13个鸡蛋的3种画法和模型演进的下一步思考",
+              "link": "https://mp.weixin.qq.com/s?__biz=MjM5NTg0NDE1Mw==&mid=2652628443&idx=1&sn=f2cf8ded9bc88b06de7775aeec31c977",
+              "pubDate": "2026-11-20T09:40:00",
+              "description": ""
+            },
+            {
+              "title": "Qwen4-Max 正式上线",
+              "link": "https://mp.weixin.qq.com/s?__biz=MjM5NTg0NDE1Mw==&mid=2652628433&idx=1&sn=019a7a972c12ea2c492ddeff4104cd0c",
+              "pubDate": "2026-11-16T02:29:00",
+              "description": "正式发布 Qwen4-Max——与你并肩工作、创作和探索的全天候 AI 新同事。Qwen4-Max 基于 Qwen4 系列全新结构，拥有 2.4 万亿参数，具备原生视觉能力，支持百万 token 上下文窗口。"
+            },
             {
               "title": "阿里研究院：中国人工智能开源塑造全球公共价值",
               "link": "https://mp.weixin.qq.com/s?__biz=MjM5NTg0NDE1Mw==&mid=2652628429&idx=1&sn=5828e4f9fa15bffc95d48190a4c2a845",
@@ -797,18 +809,6 @@
               "link": "https://mp.weixin.qq.com/s?__biz=MjM5NTg0NDE1Mw==&mid=2652628374&idx=1&sn=8450f3c7069b63f51d9e31dbbad2df01",
               "pubDate": "2026-10-14T07:33:00",
               "description": "今天，千问办公面向所有电商商家推出千问办公电商版。"
-            },
-            {
-              "title": "千问确认将推出“千问Go!”",
-              "link": "https://mp.weixin.qq.com/s?__biz=MjM5NTg0NDE1Mw==&mid=2652628369&idx=1&sn=76d0b46268cb0a7738399f7963a2de12",
-              "pubDate": "2026-10-13T09:06:00",
-              "description": "千问官方公告，确认将推出Personal Agent“千问Go!”"
-            },
-            {
-              "title": "安筱鹏：AI如何重构全球汽车产业竞争格局",
-              "link": "https://mp.weixin.qq.com/s?__biz=MjM5NTg0NDE1Mw==&mid=2652628361&idx=1&sn=8eac465600d015592d9481c562c5ca4f",
-              "pubDate": "2026-10-09T07:14:00",
-              "description": "本文主要观点来自2026云栖大会阿里云汽车行业峰会上的主题演讲《AI如何重构汽车产业竞争格局》，由阿里云智能集团副总裁安筱鹏主讲。本文根据演讲内容整理，经结构化编辑而成。"
             }
           ]
         },
@@ -819,121 +819,121 @@
             {
               "title": "卢锋 等：G20四次全球失衡对话的回顾与启示（上）——全球失衡背后：大国博弈与多边治理",
               "link": "https://nsd.pku.edu.cn/sylm/gd/3055920250fc4546aeab02df03bffc6f.htm",
-              "pubDate": "2026-11-08T16:00:00",
-              "description": "卢锋 等：G20四次全球失衡对话的回顾与启示（上）——全球失衡背后：大国博弈与多边治理 发布日期：2026-11-09 16:58 来源： 卢锋、李双双、杨景翔、汤颜菲 上篇（ 卢锋：全球失衡背后，大国博弈与多边治理——G20阿什维尔财长和央行行长会议的启示 ）以今年9月初G20阿什维尔财长和央行行长会（后文简称“两长会”）的成员分歧为切入点，剖析经济全球化与全球失衡之间的伴生关系，并结合G20全球失衡对话经验与我国经济内外形势特点，讨论了内外互动、综合施策、推进经济再平衡的可能政策选项。为更好认识当代全球失衡多边对话的特征和规律，特别是总结我国参与相关多边对话的实践经验提供现实政策借鉴..."
+              "pubDate": "2026-11-09T08:58:00",
+              "description": "卢锋、李双双、杨景翔、汤颜菲 上篇（ 卢锋：全球失衡背后，大国博弈与多边治理——G20阿什维尔财长和央行行长会议的启示 ）以今年9月初G20阿什维尔财长和央行行长会（后文简称“两长会”）的成员分歧为切入点，剖析经济全球化与全球失衡之间的伴生关系，并结合G20全球失衡对话经验与我国经济内外形势特点，讨论了内外互动、综合施策、推进经济再平衡的可能政策选项。为更好认识当代全球失衡多边对话的特征和规律，特别是总结我国参与相关多边对话的实践经验提供现实政策借鉴，本文分三步回顾梳理G20对全球失衡的四轮磋商对话：首先概括历史上经济学界对全球失衡问题的认识过程与政策应对实践；然后分别梳理G20对全球失..."
             },
             {
               "title": "萨金特：面对AI模型的不确定性，我们如何形成信念并做出决策",
               "link": "https://mp.weixin.qq.com/s/1ej5HNXH5LklH5c5WzDnVw",
-              "pubDate": "2026-11-04T16:00:00",
+              "pubDate": "2026-11-05T00:00:00",
               "description": "题记：2026年9月9日，由北京大学数字金融研究中心、蚂蚁集团研究院联合主办，北京大学国家发展研究院提供学术支持的外滩大会见解论坛“AI经济增长新范式与社会价值重构”在上海黄浦世博园区举行。本文根据2011年诺贝尔经济学奖得主、纽约大学教授托马斯·萨金特（Thomas J. Sargent）在论坛上的主旨演讲整理，未经作者本人确认。我是一名经济学家，也是一名研究者和教师。AI正深刻影响着我们的研究方式、教学方式以及学生的学习方式。今天，我想围绕AI的内在运作原理，和大家分享一些思考。人类不擅长的学科成就了AI我想先谈一个贯穿全文的问题。AI背后存在一个颇具意味的悖论。认知心理学家史蒂芬·..."
             },
             {
               "title": "李玲：AI时代“健康中国”的原则与路径",
               "link": "https://mp.weixin.qq.com/s/bMWPhcSXYZqmQWsIaM6Nog",
-              "pubDate": "2026-11-04T16:00:00",
+              "pubDate": "2026-11-05T00:00:00",
               "description": "题记：2026年9月12日，“健康中国50人论坛（智库）2026年会”暨北大国发院商学共创日在京举办，本文根据北大国发院木兰讲席教授、北大健康发展研究中心主任李玲的演讲内容整理。今年是 “十五五” 规划开局之年。身处百年未有之大变局与人工智能加速落地的时代，保障人民健康已经上升为国家优先发展战略。2035 年建成健康中国是既定战略目标，“十五五” 正是这一进程的关键窗口期，将为如期实现目标奠定决定性基础。当前，国家卫健委、医保局、药监局等部门 “十五五” 专项规划陆续发布，核心导向是推动卫生健康工作从以治病为中心转向以人民健康为中心，持续构建全方位、全周期的整合型健康服务体系。在中国五年..."
             },
             {
               "title": "侯宏：AI时代的生命护城河",
               "link": "https://mp.weixin.qq.com/s/QEEt68XcCw0yEyat4bSndg",
-              "pubDate": "2026-11-04T16:00:00",
+              "pubDate": "2026-11-05T00:00:00",
               "description": "题记：2026年10月14日，承泽论坛第63期暨《双脑时代：AI浪潮中的注意力觉醒与决策进化》新书悦读会举办。本书作者为北大国发院DPS博士校友廖天亮，本文根据北大国发院助理教授、剑桥大学战略学博士侯宏的演讲整理。廖天亮博士在《双脑时代》中提出，在AI越来越强大的时代，我们需要重新觉醒对自身注意力的掌控。沿着这个命题，我想进一步追问：为什么我们的注意力如此容易被外部世界吸引、切割，甚至主动交出去？如果掌控注意力需要持续的意志和行动，那又是什么在支撑？我希望借用战略管理中的一些思想来考察这个问题。企业要建立竞争优势，不能只管理眼前的业务活动，还必须长期经营支撑这些活动的战略资源。人生或许也..."
             },
             {
               "title": "卢锋、杨景翔：全球失衡背后，大国博弈与多边治理——G20阿什维尔财长和央行行长会议的启示",
               "link": "https://mp.weixin.qq.com/s/W1GBl3MBmovhCNY_BebMQg",
-              "pubDate": "2026-10-27T16:00:00",
+              "pubDate": "2026-10-28T00:00:00",
               "description": "题记：本文为北大国发院卢锋教授参加某机构“G20效能弱化背景下：大国博弈与全球经济治理未来走向”研讨会上部分发言内容充实整理而成。原文发表于网易财经智库。一、经济全球化与全球失衡今年 G20 财金渠道对话聚焦的全球增长、全球失衡、全球主权债务三大议题，集中反映国际社会对当前全球经济形势的核心关切，体现多边经济治理的重心所在。三大议题各有独立内涵，同时存在内在逻辑关联，全球失衡是串联另外两大议题的关键枢纽。近年来全球失衡再度抬升并呈现出新特征，我国作为主要顺差国，在全球失衡议题的多边磋商中处于重要位置，9 月初阿什维尔 G20 财长和央行行长会议（以下简称 “两长会”）出现的分歧，反映该议..."
             },
             {
               "title": "马浩 等：关于人工智能与企业竞争优势的三个基本判断",
               "link": "https://nsd.pku.edu.cn/sylm/gd/07444c1bb8764121a42094684e6e6c9a.htm",
-              "pubDate": "2026-09-29T16:00:00",
-              "description": "马浩 等：关于人工智能与企业竞争优势的三个基本判断 发布日期：2026-09-30 15:16 来源： 导语 继巴尼团队、魏炜团队围绕AI与可持续竞争优势展开系列学术对话之后，马浩团队加入研讨，形成百家争鸣的学术局面。文章对“AI是同质化通用要素” 这一隐含假设提出反思，运用VRIN框架辨析何种AI能够构筑可持续竞争优势，指出企业专属数据、本地化算法、人机协同学习能力才是关键来源。同时探讨人机互动在竞争优势形成中的核心作用，推演高度AI自治场景下的竞争悖论，进一步拓展AI时代战略管理的讨论边界。 文 | 马浩、苏孟玥、侯宏、梅亮、谢绚丽 在AI时代，战略管理与创业学老将巴尼教授（Jay ..."
+              "pubDate": "2026-09-30T07:16:00",
+              "description": "导语 继巴尼团队、魏炜团队围绕AI与可持续竞争优势展开系列学术对话之后，马浩团队加入研讨，形成百家争鸣的学术局面。文章对“AI是同质化通用要素” 这一隐含假设提出反思，运用VRIN框架辨析何种AI能够构筑可持续竞争优势，指出企业专属数据、本地化算法、人机协同学习能力才是关键来源。同时探讨人机互动在竞争优势形成中的核心作用，推演高度AI自治场景下的竞争悖论，进一步拓展AI时代战略管理的讨论边界。 文 | 马浩、苏孟玥、侯宏、梅亮、谢绚丽 在AI时代，战略管理与创业学老将巴尼教授（Jay Barney）提供了一个基本的判断：AI本身难以为企业带来可持续竞争优势（Sustainable Com..."
             },
             {
               "title": "卢锋：大国追赶与实际汇率——全球失衡多边对话与我国主动再平衡选择",
               "link": "https://mp.weixin.qq.com/s/_nMGoJ8760W3zrxtKUH-FA",
-              "pubDate": "2026-09-29T16:00:00",
+              "pubDate": "2026-09-30T00:00:00",
               "description": "大国追赶与实际汇率——全球失衡多边对话与我国主动再平衡选择[1]摘要：近年全球失衡再度抬头，美国经常账户逆差与对外净投资头寸逆差同步攀升，形成罕见的“双重逆差”；我国顺差占全球比重升至历史高位，外部平衡格局发生深刻变化。基于近现代大国外部失衡尤其是我国开放经济发展当代实践，外部失衡深层原因在于主要大国可贸易部门生产率增长差异带来的相对竞争力演变，在真实世界难以被相关经济体实际汇率的变动调节加以吸收和消化。以我国经验而言，过去30余年制造业生产率持续较快追赶，然而，本币实际汇率受内外多重因素制约难以充分调节，构成外部顺差间歇性扩张偏快的深层动因，近年本币实际贬值派生的“逆巴拉萨-萨缪尔森效..."
             },
             {
               "title": "刘国恩：中国医药工业高质量发展的若干思考：健康价值、原始创新与产业生态",
               "link": "https://nsd.pku.edu.cn/sylm/gd/ffe909d8be3d403d89aca0d679cd00a6.htm",
-              "pubDate": "2026-09-28T16:00:00",
-              "description": "刘国恩：中国医药工业高质量发展的若干思考：健康价值、原始创新与产业生态 发布日期：2026-09-29 11:22 来源： 摘要 2026年9月，《医药工业发展“十五五”规划》的发布，标志着中国医药工业进入从规模扩张转向质量跃升的关键阶段。基于健康经济学和全球卫生治理的分析框架，本文对规划涉及的相关核心主题展开学术思考，特别强调三个要点。第一，医药工业的最终产出不是药品，而是健康。第二，衡量产业成败的终极标准，是增长的财富能否转化为可测量的健康收益。第三，中国能否在全球医药创新体系中完成从“成果使用者”到“重要贡献者”的角色转变。为此，本文基于五个视角进行探讨：以健康产出重塑绩效评价、以..."
+              "pubDate": "2026-09-29T03:22:00",
+              "description": "摘要 2026年9月，《医药工业发展“十五五”规划》的发布，标志着中国医药工业进入从规模扩张转向质量跃升的关键阶段。基于健康经济学和全球卫生治理的分析框架，本文对规划涉及的相关核心主题展开学术思考，特别强调三个要点。第一，医药工业的最终产出不是药品，而是健康。第二，衡量产业成败的终极标准，是增长的财富能否转化为可测量的健康收益。第三，中国能否在全球医药创新体系中完成从“成果使用者”到“重要贡献者”的角色转变。为此，本文基于五个视角进行探讨：以健康产出重塑绩效评价、以临床价值校准创新方向、以数智化扩容优质医疗供给、以价值为基础构建多元支付、以高水平开放统筹发展与安全，以期为中国医药产业的长..."
             },
             {
               "title": "林毅夫：开源人工智能为全球南方提供新后发优势",
               "link": "https://nsd.pku.edu.cn/sylm/gd/098a319e88a64fb8b0b3e308bdd30b59.htm",
-              "pubDate": "2026-09-28T16:00:00",
-              "description": "林毅夫：开源人工智能为全球南方提供新后发优势 发布日期：2026-09-29 11:20 来源： 前三次工业革命中，西欧和北美率先抓住技术机遇，经济迅速发展，广大全球南方国家落在时代身后，世界经济由此出现 “大分流”。北京大学博雅讲席教授、新结构经济学研究院院长林毅夫表示，第四次工业革命未必会重演这一局面。关键在于，这一次前沿人工智能（AI）技术通过开放系统变得触手可及。 “如果全球南方抓不住人工智能机遇，不能将其应用于生产，南北发展鸿沟将会进一步拉大。” 林毅夫在接受中国经济网采访时表示。 人工智能的普惠合作已纳入金砖合作议程。在金砖国家领导人第十八次会晤上，习近平主席提出，金砖国家要..."
+              "pubDate": "2026-09-29T03:20:00",
+              "description": "前三次工业革命中，西欧和北美率先抓住技术机遇，经济迅速发展，广大全球南方国家落在时代身后，世界经济由此出现 “大分流”。北京大学博雅讲席教授、新结构经济学研究院院长林毅夫表示，第四次工业革命未必会重演这一局面。关键在于，这一次前沿人工智能（AI）技术通过开放系统变得触手可及。 “如果全球南方抓不住人工智能机遇，不能将其应用于生产，南北发展鸿沟将会进一步拉大。” 林毅夫在接受中国经济网采访时表示。 人工智能的普惠合作已纳入金砖合作议程。在金砖国家领导人第十八次会晤上，习近平主席提出，金砖国家要做促进创新发展的先锋、维护和平稳定的先锋、推动文明互鉴的先锋、改革完善全球治理的先锋。同时，中方提..."
             },
             {
               "title": "沈艳 | 创新：企业经营激活“人工智能+消费”",
               "link": "https://mp.weixin.qq.com/s/4o7otV0G3Vudg3Hxg-rJaA",
-              "pubDate": "2026-09-28T16:00:00",
+              "pubDate": "2026-09-29T00:00:00",
               "description": "总需求不足是当前经济运行面临的突出矛盾，必须大力实施扩大内需战略，把恢复和扩大消费摆在优先位置。当前我国居民消费占GDP的比重约为四成，与世界平均水平差距明显。内需不足有多重原因，如居民收入增长放缓、社会保障体系尚不完善，预期转弱使消费决策趋于保守。但从更深层次看，传统供给体系越来越难以适应新需求导致的供需结构性错配，是消费潜力难以释放的根本症结。2026年6月，商务部联合中央网信办、国家发展改革委等八部门发布《关于加快“人工智能+消费”发展的实施意见》，围绕智能商品、服务消费和消费场景创新提出5方面17条举措。这份文件为破解供需错配提供了政策牵引，但一个关键问题是，企业经营模式需要什么..."
             },
             {
               "title": "卢锋 杨景翔：以优化公共资源配置破解“供强需弱”矛盾",
               "link": "https://mp.weixin.qq.com/s/YgsfHACzNaCMIDvR_y3yLg",
-              "pubDate": "2026-09-17T16:00:00",
+              "pubDate": "2026-09-18T00:00:00",
               "description": "近年来，我国产业技术转型升级取得突破性进展，以人工智能、“新三样”等为代表的新质生产力加速壮大，科技产业综合水平与实力显著跃升。然而，与供给侧活跃走强相比，最终消费增长相对偏弱，内需不足成为制约经济增长的关键因素。“十五五”规划纲要明确指出，“有效需求不足，供强需弱矛盾突出，国内大循环存在卡点堵点”，要求“坚持扩大内需这个战略基点，坚持惠民生和促消费、投资于物和投资于人紧密结合”。如何立足现实经济环境特点，深入认识“供强需弱”这个特定发展阶段的矛盾现象，通过必要的政策调整，在巩固加强供给侧优势同时，着力补齐需求偏弱特别是消费短板，推动我国经济迈向供需同强，是落实“十五五”规划纲要的一个重..."
             },
             {
               "title": "黄益平：AI对经济意味着什么？",
               "link": "https://mp.weixin.qq.com/s/9dapQzGPUCJsOaBdTN460Q",
-              "pubDate": "2026-09-17T16:00:00",
+              "pubDate": "2026-09-18T00:00:00",
               "description": "题记：2026年9月9日，由北京大学数字金融研究中心、蚂蚁集团研究院联合主办，北京大学国家发展研究院提供学术支持的外滩大会见解论坛“AI经济增长新范式与社会价值重构”在上海黄浦世博园区举行。本文根据北京大学国家发展研究院院长、数字金融研究中心主任黄益平在论坛上的演讲整理。人工智能正在深刻改变我们的经济与社会。围绕这一议题，我分享一点思考。我们北大国发院始终关注人工智能这一议题。2025年，我们正式推出了“AI+学科创新”研究计划。我们深刻地感受到，AI正在对整个经济与社会产生普遍而深刻的影响。对于学者而言，无论是从事宏观经济学、微观经济学、环境经济学还是金融经济学研究，都能切实感受到AI..."
             },
             {
               "title": "黄益平：中国经济再平衡的挑战与机会",
               "link": "https://mp.weixin.qq.com/s/0nKgtSNQYaH3lQ8_-IsbDA",
-              "pubDate": "2026-09-07T16:00:00",
+              "pubDate": "2026-09-08T00:00:00",
               "description": "题记： 本文为北大国发院院长、南南合作与发展学院院长黄益平教授在近期举办的2026年鸿儒全球金融治理论坛上所做的主题演讲。过去约四分之一世纪，全球经济的网络中心性总体抬升：美国的金融中心性持续增强，中国的贸易中心性也得到显著提升，但这种中心性趋势可能出现拐点，转而走向多极化。美国金融中心性集中体现为储备货币与支付体系地位持续强化；但近年来美元工具被武器化，全球金融体系开始走向多样化。中国贸易中心性进一步提升的难度也在加大。“中国冲击”背后贸易摩擦内涵演变“中国冲击” 这一概念最早出自2013年几位学者的论文。该研究发现，中国劳动密集型产品给其他市场（尤其是美欧地区）造成了就业冲击。数年前..."
             },
             {
               "title": "黄卓、周鼎：人工智能+的关键",
               "link": "https://mp.weixin.qq.com/s/KEJaeRvKNXFEwb8TYx0N-A",
-              "pubDate": "2026-08-26T16:00:00",
+              "pubDate": "2026-08-27T00:00:00",
               "description": "国家“十五五”规划纲要提出，充分发挥我国数据资源丰富、产业体系完备、应用场景广阔优势，激活数据要素潜能，加快数智技术创新，深化拓展“人工智能+”。当前，全球人工智能竞争已从技术性能的单维度比拼转向产业生态的全方位博弈，站在“十五五”开局起步的节点上，深化拓展“人工智能+”，持续完善人工智能产业生态，既是落实国家战略部署的主动之为，也是赢得全球竞争主动权的现实之需。 以“人工智能+”完善产业生态具有四大重要意义深化拓展“人工智能+”，核心在于以应用为导向，将人工智能技术突破与产业需求紧密耦合，推动人工智能产业生态走向成熟。以“人工智能+”完善产业生态，具有四个方面深远意义。第一，这是落实国..."
             },
             {
-              "title": "卢锋、杨景翔：我国经济再平衡将助推人民币重回实际升值通道——IMF《2026外部部门报告》...",
+              "title": "卢锋、杨景翔：我国经济再平衡将助推人民币重回实际升值通道——IMF《2026外部部门报告》有关内容述评",
               "link": "https://nsd.pku.edu.cn/sylm/gd/4a795299fac14a65812a2559f07bda2d.htm",
-              "pubDate": "2026-08-24T16:00:00",
-              "description": "卢锋、杨景翔：我国经济再平衡将助推人民币重回实际升值通道——IMF《2026外部部门报告》有关内容述评 发布日期：2026-08-25 14:40 来源： 从经济逻辑与国际经验看，大国可贸易部门生产率持续追赶有望带动本币实际汇率趋势性升值。新世纪初年人民币实际汇率延续十年显著升值，这一经验事实体现了上述规律性关系；然而此后十余年我国经济受外部多重冲击影响与国内供强需弱矛盾制约，一段时间出现出口顺差扩大与实际汇率贬值的“贸强汇弱”组合。展望未来，在我国以制造业为代表的可贸易部门生产率持续追赶条件下，随着外部冲击影响渐次消化与国内提振内需再平衡推进，人民币实际汇率有望重回长期升值通道。值得关..."
+              "pubDate": "2026-08-25T06:40:00",
+              "description": "从经济逻辑与国际经验看，大国可贸易部门生产率持续追赶有望带动本币实际汇率趋势性升值。新世纪初年人民币实际汇率延续十年显著升值，这一经验事实体现了上述规律性关系；然而此后十余年我国经济受外部多重冲击影响与国内供强需弱矛盾制约，一段时间出现出口顺差扩大与实际汇率贬值的“贸强汇弱”组合。展望未来，在我国以制造业为代表的可贸易部门生产率持续追赶条件下，随着外部冲击影响渐次消化与国内提振内需再平衡推进，人民币实际汇率有望重回长期升值通道。值得关注的是，在新一轮全球失衡扩大环境下，国外出现把我国顺差扩大简单化归结为汇率政策干预结果的误读，并由此提出人民币升值的新诉求。如何看待人民币汇率近年再次成为国..."
             },
             {
               "title": "黄卓、周鼎：智能经济时代的数据价值与实现路径",
               "link": "https://nsd.pku.edu.cn/sylm/gd/445c6846ea3e4ebfae89e242e6f5306b.htm",
-              "pubDate": "2026-08-23T16:00:00",
-              "description": "黄卓、周鼎：智能经济时代的数据价值与实现路径 发布日期：2026-08-24 10:25 来源： 随着数字经济加速迈向智能经济新形态，数据作为新型生产要素的战略价值持续凸显。从《中共中央国务院关于构建数据基础制度更好发挥数据要素作用的意见》（以下简称“数据二十条”）出台，到数据要素市场化配置改革，再到《关于深入实施“人工智能+”行动的意见》与“十五五”规划纲要的相关部署，依托算力、算法、数据构建的智能产业体系成为发展智能经济新形态的核心抓手。大模型与智能体正在重塑数据生成、流通与增值逻辑，传统流量化、工具化的数据价值范式已难以适配产业发展需求。本文通过系统阐释智能经济语境下数据的多层价值..."
+              "pubDate": "2026-08-24T02:25:00",
+              "description": "随着数字经济加速迈向智能经济新形态，数据作为新型生产要素的战略价值持续凸显。从《中共中央国务院关于构建数据基础制度更好发挥数据要素作用的意见》（以下简称“数据二十条”）出台，到数据要素市场化配置改革，再到《关于深入实施“人工智能+”行动的意见》与“十五五”规划纲要的相关部署，依托算力、算法、数据构建的智能产业体系成为发展智能经济新形态的核心抓手。大模型与智能体正在重塑数据生成、流通与增值逻辑，传统流量化、工具化的数据价值范式已难以适配产业发展需求。本文通过系统阐释智能经济语境下数据的多层价值内涵，对标全球主要经济体数据产业治理路径，结合我国独特发展禀赋剖析产业底气，进而提出体系化、可落地..."
             },
             {
               "title": "魏尚进：茶与咖啡背后的全球贸易与资本博弈",
               "link": "https://mp.weixin.qq.com/s/LMUoS3Fc5k1EM0DTFyUEOg",
-              "pubDate": "2026-08-20T16:00:00",
+              "pubDate": "2026-08-21T00:00:00",
               "description": "题记：2026年8月2日，由北京大学国家发展研究院（以下简称“北大国发院”）与机械工业出版社联合主办的“承泽论坛”第58期在国发院承泽园举办。本文根据复旦大学国际金融学院学术访问教授、哥伦比亚大学终身讲席教授、《茶与咖啡：杯中的全球贸易与资本博弈》作者魏尚进的主旨演讲整理。您是否认同这三个说法？第一，茶叶曾经引发两场改变世界历史的战争；第二，历史上围绕茶叶曾发生过一场惊心动魄的“去中国化”运动；第三，茶与咖啡领域正在发生一场“再中国化”革命。茶叶引发的两场重要战争为什么说茶叶曾引发两场改变世界历史的战争？先看第一场战争：今年适逢美国建国250周年。美国的建国是如何发生的？在美国建国之前，..."
             },
             {
               "title": "范保群、荣宇浩：世界一流企业建设的多维比较与实践方略",
               "link": "https://mp.weixin.qq.com/s/AbZRtXEB2diLzxNs6YJnqg",
-              "pubDate": "2026-08-12T16:00:00",
+              "pubDate": "2026-08-13T00:00:00",
               "description": "世界一流企业建设的多维比较与实践方略摘 要：加快建设世界一流企业是新阶段改革开放与高质量发展的核心战略要求。基于2025年《财富》全球500强数据的研究表明，中国上榜企业仍面临四大结构性问题：规模扩张显著，但效率和盈利能力存在明显差距；金融与实体企业利润创造失衡，“脱实向虚”倾向突出；所有制结构失衡，央国企与民企间的协同效应未能充分释放；行业分布过度集中于金融和资源型领域，技术与消费驱动的多元化发展动能明显不足。加快建设世界一流企业，提升结构竞争力，促进经济高质量发展，需要从四个方面入手：一是坚持效益优先，通过聚焦主业、优化营商环境及强化原始创新，全面提升核心竞争力；二是以现代金融体系和..."
             },
             {
               "title": "单伟建：金钱博弈与中国经济发展的机遇",
               "link": "https://mp.weixin.qq.com/s/HGdrrkAUx2LOTUd6YEyX4w",
-              "pubDate": "2026-08-11T16:00:00",
+              "pubDate": "2026-08-12T00:00:00",
               "description": "题记：2026年7月21日，由北京大学国家发展研究院、北京大学新结构经济学研究院与中信出版集团联合主办的“承泽论坛”第57期在承泽园举办。本文根据太盟投资集团执行董事长、《金钱博弈：一个峰回路转的故事》作者单伟建的主旨演讲整理。写作缘起：填补金融叙事的空白非常荣幸能来到北大国发院与大家交流，缘起是我新近出版的《金钱博弈：一个峰回路转的故事》。书稿其实数年前便已完成，近日才正式出版。这本书记录的是2005年前后我所代表的美国私市股权（常译为私募股权）投资公司——新桥投资首次以外资身份收购一家中国全国性银行的控制权，并在随后数年间对其进行彻底改造，价值倍增，最终售予平安保险集团，自身全面退出..."
             },
             {
               "title": "侯宏：让AI真正进入组织——超越替代逻辑",
               "link": "https://mp.weixin.qq.com/s/8YeT40xBnyTGyUmBJGJebw",
-              "pubDate": "2026-08-11T16:00:00",
+              "pubDate": "2026-08-12T00:00:00",
               "description": "题记：2026年6月23日，北京大学国家发展研究院与机械工业出版社联合举办承泽商学第60期·大讲堂系列活动，本文根据北大国发院战略学助理教授、剑桥大学博士、国发院AI启航班导师侯宏的主题分享整理。 媒体热传“机器替代人”“有了AI之后大规模失业”等言论，不少经济学家甚至学界研究都认同这套“替代逻辑”。我以这个逻辑为参照系，给大家介绍一个新逻辑，它可能会比“替代逻辑”更利于理解AI时代。AI进入企业的三重境界AI进入组织本身并非易事，绝大多数企业目前尚未做到。尽管很多人在用AI，但个人用AI不等于AI进入组织。企业拥抱AI可以分成三重境界：第一重是AI采纳。主要停留在个人用户层面。员工用C..."
             }
           ]
@@ -943,184 +943,124 @@
           "url": "rsshub://stdaily/digitalpaper",
           "entries": [
             {
-              "title": "今日要闻 - 纪念孙中山先生诞辰160周年大会在京举行",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=47c629bd719c42f88dea586f68e65722&currentVersionName=01%C2%B7%E7%AC%AC01%E7%89%88%EF%BC%9A%E4%BB%8A%E6%97%A5%E8%A6%81%E9%97%BB&currentVersion=1&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "习近平发表重要讲话 <br>李强赵乐际蔡奇丁薛祥李希出席 王沪宁主持 11月12日，纪念孙中山先生诞辰160周年大会在北京人民大会堂隆重举行。中共中央总书记、国家主席、中央军委主席习近平发表重要讲话。新华社记者 岳月伟摄 11月12日，纪念孙中山先生诞辰160周年大会在北京人民大会堂隆重举行。习近平、李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希等出席大会。新华社记者 谢环驰摄 ■ 海内外全体中华儿女要更加紧密地团结起来，继承孙中山先生的遗志，同心协力共襄中华民族伟大复兴盛举，不断把近代以来我国各族人民孜孜以求的伟大梦想变成美好现实 ■ 孙中山先生是伟大的民族英雄、伟大的爱国主义者、中国民主革..."
+              "title": "今日要闻 - 习近平会见澳大利亚总理阿尔巴尼斯",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=2b19c35d5abe44a69a7df43f737d7aa7&currentVersionName=01%C2%B7%E7%AC%AC01%E7%89%88%EF%BC%9A%E4%BB%8A%E6%97%A5%E8%A6%81%E9%97%BB&currentVersion=1&timeValue=2026-11-21",
+              "pubDate": "2026-11-21T00:00:00",
+              "description": "11月20日上午，国家主席习近平在深圳会见来华出席亚太经合组织领导人非正式会议的澳大利亚总理阿尔巴尼斯。新华社记者 李响摄 新华社深圳11月20日电 （记者邵艺博 王瑞平）11月20日上午，国家主席习近平在深圳会见来华出席亚太经合组织领导人非正式会议的澳大利亚总理阿尔巴尼斯。 习近平指出，当前中澳关系稳定发展，两国各领域交流合作持续深化。中澳两国既没有历史恩怨，也没有根本利益冲突，理应成为相互信任、彼此成就的合作伙伴。双方要以明年两国建交55周年为契机，本着平等相待、求同存异、互利合作精神，推动中澳关系在新的起点上得到更大发展，更好造福两国人民。 习近平就推动中澳关系取得新进展提出4点意..."
             },
             {
-              "title": "今日要闻 - 晋谒衣冠冢仪式在京举行",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=3d846c5ccea441a5adefad4dcf1d6b46&currentVersionName=01%C2%B7%E7%AC%AC01%E7%89%88%EF%BC%9A%E4%BB%8A%E6%97%A5%E8%A6%81%E9%97%BB&currentVersion=1&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "新华社北京11月12日电 （记者唐健辉）纪念孙中山先生诞辰160周年晋谒衣冠冢仪式12日在北京香山碧云寺举行。 11时30分，第一场晋谒仪式由全国人大常委会副委员长、民革中央主席郑建邦主持，全体人员肃立，在孙中山先生像前静默3分钟，全国政协办公厅、中共中央统战部、民革中央、北京市人民政府和孙中山先生亲属、海外侨胞及国际友人代表，依次向孙中山先生像敬献花篮，并向孙中山先生像三鞠躬。随后举行第二场晋谒仪式，台湾人士代表向孙中山先生像敬献花篮，全体静默3分钟，并向孙中山先生像三鞠躬。 1925年3月12日孙中山先生在北京逝世，灵柩曾停放于香山碧云寺内。1929年灵柩移葬南京中山陵后，移灵时更换..."
+              "title": "今日要闻 - 习近平会见印度尼西亚总统普拉博沃",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=8803162bd9af469da2f0fc0661fd9c8c&currentVersionName=01%C2%B7%E7%AC%AC01%E7%89%88%EF%BC%9A%E4%BB%8A%E6%97%A5%E8%A6%81%E9%97%BB&currentVersion=1&timeValue=2026-11-21",
+              "pubDate": "2026-11-21T00:00:00",
+              "description": "11月20日上午，国家主席习近平在深圳会见来华出席亚太经合组织领导人非正式会议的印度尼西亚总统普拉博沃。新华社记者 李响摄 新华社深圳11月20日电 （记者邵艺博 吴鲁）11月20日上午，国家主席习近平在深圳会见来华出席亚太经合组织领导人非正式会议的印度尼西亚总统普拉博沃，两国元首共同宣布启动两国全面经济伙伴关系协定谈判。 习近平指出，近年来，中国同印度尼西亚战略互信日益牢固，互利合作成果丰硕，命运共同体建设迈上新台阶，为两国推进各自现代化提供了重要助力。当前，两国都面临推进现代化、实现国家长治久安、营造良好外部环境的共同任务，双方要加强战略沟通和团结协作，深化全方位战略合作，推动中印尼..."
             },
             {
-              "title": "今日要闻 - 潮涌渤海湾 “滨城”向新行",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=77e77dafe01e443cbab45aeffd96bf29&currentVersionName=01%C2%B7%E7%AC%AC01%E7%89%88%EF%BC%9A%E4%BB%8A%E6%97%A5%E8%A6%81%E9%97%BB&currentVersion=1&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "◎本报记者 陈 曦 孙明源 11月13日至14日，由科技日报社、天津滨海高新技术产业开发区管理委员会主办的2026企业科技创新发展论坛在天津举行。在这场盛会上，嘉宾将目光聚焦于渤海湾畔的科创热土——天津滨海新区。 在位于滨海新区的国家超算天津中心内，“天河”新一代百亿亿次超级计算机高速运转，算力总规模突破6500P。这股奔涌的算力浪潮，正是滨海新区上升为国家战略二十年来坚持自主创新的缩影。 作为我国北方首个国家级新区，滨海新区正深入推进“创新立区”，加速把创新势能转化为发展新质生产力的澎湃动能。 硬核科创挺起新区脊梁 从原始创新的“最初一公里”到产业应用的“最后一公里”，滨海新区的步履坚..."
+              "title": "今日要闻 - 习近平会见新加坡总理黄循财",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=75ad8da75d4740f4af798d75c7132167&currentVersionName=01%C2%B7%E7%AC%AC01%E7%89%88%EF%BC%9A%E4%BB%8A%E6%97%A5%E8%A6%81%E9%97%BB&currentVersion=1&timeValue=2026-11-21",
+              "pubDate": "2026-11-21T00:00:00",
+              "description": "11月20日上午，国家主席习近平在深圳会见来华出席亚太经合组织领导人非正式会议的新加坡总理黄循财。新华社记者 申宏摄 新华社深圳11月20日电 （记者赵瀚泽 胡拿云）11月20日上午，国家主席习近平在深圳会见来华出席亚太经合组织领导人非正式会议的新加坡总理黄循财。 习近平指出，中国和新加坡是友好近邻和重要发展伙伴，各领域交流合作成果丰硕，为两国人民带来了实实在在好处。面对世界百年变局加速演进，中新双方要把握时代潮流，加强战略沟通，增进团结协作，推动中新全方位高质量的前瞻性伙伴关系不断迈上新台阶，更好服务各自现代化建设，为国际和地区繁荣稳定作出积极贡献。 习近平强调，中新要做相互信任的真诚..."
             },
             {
-              "title": "今日要闻 - 中国邮政发行《纪念孙中山先生诞辰160周年》纪念邮票小型张",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=50fae66e75224f0dad9b891c602c67ae&currentVersionName=01%C2%B7%E7%AC%AC01%E7%89%88%EF%BC%9A%E4%BB%8A%E6%97%A5%E8%A6%81%E9%97%BB&currentVersion=1&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "新华社北京11月12日电 中国邮政12日发行《纪念孙中山先生诞辰160周年》纪念邮票小型张，计划发行数量320万套。 纪念邮票以油画方式创作，笔触厚重写实，人物刻画细腻生动。小型张边饰为孙中山先生题词“天下为公”。 纪念邮票小型张将在全国指定邮政网点、集邮网厅、中国邮政手机客户端等渠道出售，出售期限6个月。"
+              "title": "今日要闻 - 习近平会见泰国总理阿努廷",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=a27fde029fa54e039f6db03332155ee3&currentVersionName=01%C2%B7%E7%AC%AC01%E7%89%88%EF%BC%9A%E4%BB%8A%E6%97%A5%E8%A6%81%E9%97%BB&currentVersion=1&timeValue=2026-11-21",
+              "pubDate": "2026-11-21T00:00:00",
+              "description": "11月20日上午，国家主席习近平在深圳会见来华出席亚太经合组织领导人非正式会议的泰国总理阿努廷。新华社记者 李响摄 新华社深圳11月20日电 （记者马卓言 印朋）11月20日上午，国家主席习近平在深圳会见来华出席亚太经合组织领导人非正式会议的泰国总理阿努廷。 习近平指出，中泰两国高层常来常往，充分体现了“中泰一家亲”的传统情谊和两国关系的高水平。当前世界百年变局加速演进，中泰两国作为彼此可信赖、可依靠的战略合作伙伴，要不断增进政治互信，密切团结协作，这符合两国人民根本利益和共同期待。中方坚定支持泰方实现国家稳定和发展振兴，愿继续同泰方在各自现代化道路上携手前行，推动中泰命运共同体建设迈向..."
             },
             {
-              "title": "要 闻 - 在纪念孙中山先生诞辰160周年大会上的讲话",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=025bf09c8f044f74a48294576fcf635e&currentVersionName=02%C2%B7%E7%AC%AC02%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=2&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "<p>（2026年11月12日）</p><p>习近平</p>同志们，朋友们： 今天，我们隆重集会，纪念孙中山先生诞辰160周年，缅怀他为民族独立、社会进步、人民幸福建立的不朽功勋，学习、继承、发扬他的宝贵精神，激励海内外全体中华儿女为以中国式现代化全面推进强国建设、民族复兴伟业而团结奋斗。 孙中山先生是伟大的民族英雄、伟大的爱国主义者、中国民主革命的伟大先驱。他出生的那个年代，我们的国家正遭受西方列强的野蛮侵略和封建专制的腐朽统治，中华民族陷入内忧外患的深重苦难。面对山河破碎、风雨飘摇，英雄的中国人民从未屈服，无数仁人志士奋起抗争，苦苦探求救国救民道路。孙中山先生就是他们当中的杰出代表。..."
+              "title": "今日要闻 - 习近平会见马来西亚总理安瓦尔",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=dfabfd6a5e244bfc8d66fc2da7236592&currentVersionName=01%C2%B7%E7%AC%AC01%E7%89%88%EF%BC%9A%E4%BB%8A%E6%97%A5%E8%A6%81%E9%97%BB&currentVersion=1&timeValue=2026-11-21",
+              "pubDate": "2026-11-21T00:00:00",
+              "description": "11月20日中午，国家主席习近平在深圳会见来华出席亚太经合组织领导人非正式会议的马来西亚总理安瓦尔。新华社记者 申宏摄 新华社深圳11月20日电 （记者董雪 白瑜）11月20日中午，国家主席习近平在深圳会见来华出席亚太经合组织领导人非正式会议的马来西亚总理安瓦尔。 习近平指出，去年4月，我同安瓦尔总理就构建高水平战略性中马命运共同体达成重要共识，开启中马关系新的“黄金50年”。一年多来，中马关系持续高水平发展，双方擘画的合作蓝图日益变成美好现实。面对变乱交织的世界，中方愿同马方秉持建交初心，汇聚合作动能，推动中马命运共同体建设走深走实，为两国人民带来更多福祉。 习近平强调，中马关系政治根..."
             },
             {
-              "title": "要 闻 - 学习贯彻党的二十届五中全会精神中央宣讲团在外交部、中央组织部机关、内蒙古、湖北、云南宣讲",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=03c35f0caaac4c1c89a3120371ec6c6b&currentVersionName=02%C2%B7%E7%AC%AC02%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=2&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "【学习贯彻党的二十届五中全会精神】 新华社北京11月12日电 中央宣讲团成员、中共中央政治局委员、中央外办主任王毅11月12日在外交部宣讲党的二十届五中全会精神。中央外办、外交部、国家国际发展合作署、全国对外友协有关负责同志及党员干部代表参加。 王毅围绕习近平总书记重要讲话精神和全会审议通过的《决定》，结合外交工作实际，从深刻理解把握全会重大意义，全面准确理解持之以恒推进全面从严治党的总体要求、战略任务和重大举措等方面，对全会精神作深入宣讲和系统阐释，并对外交外事战线学习宣传贯彻工作提出要求。 王毅强调，新时代全面从严治党取得伟大成就，关键在于以习近平同志为核心的党中央领航掌舵，在于习近..."
+              "title": "要 闻 - “像大鹏一样展翅高飞、鹏程万里”",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=25707b04cf3448328f6fdecdc2e296b4&currentVersionName=02%C2%B7%E7%AC%AC02%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=2&timeValue=2026-11-21",
+              "pubDate": "2026-11-21T00:00:00",
+              "description": "——习近平主席出席亚太经合组织深圳会议及相关活动纪实 风起珠江口，卷起浩瀚太平洋的万派涛声。 2026年，中国高潮迭起的大国外交挥写耀眼夺目的新篇章，在风云激荡的世界留下载入史册的一笔。 时隔12年，中国再次担任APEC东道主。在深圳，围绕“建设亚太共同体，促进共同繁荣”主题，出席亚太经合组织领导人非正式会议的各经济体领导人或代表共商开放、创新、合作之道。 11月17日至20日，习近平主席出席亚太经合组织深圳会议及相关活动，发表一系列重要讲话，提出一系列重大理念倡议主张，以宏阔的胸怀视野、强烈的勇气担当、深邃的智慧远见，为亚太与世界的和平、发展、合作、共赢指引正确方向。 系统阐释亚太共同..."
             },
             {
-              "title": "要 闻 - 图片新闻",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=c2e52b7882ec4a7d89ee960327ffb4e9&currentVersionName=02%C2%B7%E7%AC%AC02%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=2&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "近日，“英名永存 薪火长歌——纪念中国工农红军长征胜利90周年文物联展”在中国国家博物馆对公众展出。展览汇聚20余家单位及个人的藏品，通过400余件展品，书写红军突破封锁、万里转战的烽火往事，聚焦长征路上的思想淬炼、信仰凝聚的强军之路，还原长征故事在海内外传播的生动历程。 图为观众观看展品。 本报记者 洪星摄"
+              "title": "要 闻 - 为共创亚太美好未来汇聚信心与力量",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=004a9e034705472b83b77022a52ac7ea&currentVersionName=03%C2%B7%E7%AC%AC03%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=3&timeValue=2026-11-21",
+              "pubDate": "2026-11-21T00:00:00",
+              "description": "——习近平主席APEC深圳会议期间系列重要讲话引发全球热烈反响 亚太经合组织（APEC）第三十三次领导人非正式会议及相关活动在深圳成功举行。习近平主席出席2026年亚太经合组织工商领导人峰会开幕式并发表主旨演讲，为出席APEC深圳会议的来宾举行欢迎宴会并发表祝酒辞，主持本次APEC领导人非正式会议并发表重要讲话，就建设亚太共同体、促进亚太共同繁荣等主题提出一系列中国主张，在全球引发热烈反响。 国际各界人士在接受新华社记者采访时表示，习近平主席的系列重要讲话着眼亚太和全球面临的机遇和挑战，围绕携手建设亚太共同体提出中国方案、指明发展方向，宣示同各方共享中国式现代化机遇的郑重承诺，展现了大党..."
             },
             {
-              "title": "要 闻 - 还原长征历程 传承红色薪火",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=56d93c14bd6c4bd8a459d4ef3e21e4e0&currentVersionName=02%C2%B7%E7%AC%AC02%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=2&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "——纪念中国工农红军长征胜利90周年文物联展举行 ◎本报记者 张盖伦 1934年11月，湘江战役脚山铺阻击战中，红一军团第二师第五团政委易荡平率部顽强坚守阵地，身负重伤。为了不拖累部队，他夺过警卫员的手枪自尽，时年26岁。 1984年3月1日，民政部发给易荡平烈士证明书。上写：“汤世积在第二次国内革命战争中壮烈牺牲，经批准为革命烈士。特发此证，以资褒扬”。 汤世积是易荡平的原名。为表明“荡平天下不平为己任”的决心，他改了名。 在这张革命烈士证明书面前，观众久久驻足。 近日，“英名永存 薪火长歌——纪念中国工农红军长征胜利90周年文物联展”在中国国家博物馆正式面向公众展出。 展览汇聚20余..."
+              "title": "要 闻 - 连接大湾区优势 共享亚太发展机遇",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=f457f9e289454d228efe0ce406fb58b9&currentVersionName=03%C2%B7%E7%AC%AC03%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=3&timeValue=2026-11-21",
+              "pubDate": "2026-11-21T00:00:00",
+              "description": "◎本报记者 叶 青 罗云鹏 龙跃梅 亚太经合组织，伴随经济全球化浪潮而生，推动亚太地区引领时代风气之先。2026年亚太经合组织工商领导人峰会与会嘉宾在亚太发展的新画卷中，捕捉到更为广阔的合作空间。 亚太是全球经济最具活力、增长潜力最为充沛的地区，也是世界经济增长的主引擎。2025年，亚太区域经济总量占全球比重超60%，区域经济增速3.3%，持续领跑全球主要区域板块。 开放合作是亚太经济持续繁荣的重要基础。“当前，全球产业链供应链更加重视安全、韧性和均衡发展，但全球化的方向没有改变。亚太是TCL全球化3.0最重要的布局区域之一。”TCL创始人、董事长李东生说。目前，TCL海外营收约70%来..."
             },
             {
-              "title": "要 闻 - 科创架桥梁 交流促发展",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=9c4995cf1e334d1daafe46e8db6f7f68&currentVersionName=03%C2%B7%E7%AC%AC03%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=3&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "——2026中非创新合作与发展论坛结硕果 ◎本报记者 吴纯新 通讯员 杨欣雨 11月10日至13日，2026中非创新合作与发展论坛在湖北武汉举行，开启中非科技合作新征程。从单向技术输送到联合研发适配本土需求，从“授人以鱼”走向“授人以渔”，菌草、种业、空天遥感等落地项目，见证了中非科技合作从“输血”迈向“造血”的深刻转变。 青年是创新的生力军，也是民心相通的纽带。依托中非青年创新创业大赛、联合实验室、“中文+绿色科技”人才培养模式等，中非合作持续贯通技术、产业、人才的循环链条，夯实命运共同体根基，为携手实现现代化注入持久动能。 创新成果适配本土需求 11月10日，第五届中非青年创新创业大..."
+              "title": "要 闻 - “2026国是论坛”在京举办",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=33f5094fc2304c489e519e4080821b5b&currentVersionName=03%C2%B7%E7%AC%AC03%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=3&timeValue=2026-11-21",
+              "pubDate": "2026-11-21T00:00:00",
+              "description": "科技日报讯 （记者刘垠 毛莉）11月17日，由国务院参事室主办的“2026国是论坛”在京举办。本次论坛以“提升国家创新体系整体效能”为主题，国务院参事室党组书记、主任邹晓东，科学技术部党组成员、副部长林新，北京市政府党组成员、副市长唐文弘出席开幕式并致辞。有关高校、机构的专家学者、企业界代表等300余人参加。 论坛指出，提升国家创新体系整体效能，需要重塑多元协同的创新动力结构，充分发挥我国超大规模市场和人口禀赋优势，立足政府、企业、科研机构、高校不同定位激发创新动能，贯通基础研究、技术攻关、产业转化全链条。要把人才作为关键变量，深化智能时代产教融合，一体推进教育科技人才协同发展，抢抓科学..."
             },
             {
-              "title": "要 闻 - AI黑灯实验室，不止于“无人做实验”",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=e2472819b1bb4361bfc0abb24facb99c&currentVersionName=03%C2%B7%E7%AC%AC03%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=3&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "【热点回应】 ◎本报记者 张 晔 凌晨，南京鼓楼高新区，南京灵枢铸药智能科技有限公司（以下简称“灵枢铸药”）的实验室没有开灯。 ORBIT自动化实验平台的机械臂执行的实验方案，是人工智能（AI）根据上一轮结果自己修订的——没有哪位科学家熬夜写它。落地一年多，6—7条新药研发管线正以这样的节奏并行推进。 过去AI做科研，读文献、算数据，结论停在纸面上；如今它走进物理世界，亲手做实验、验证猜想。AI黑灯实验室，正把大模型从屏幕里请出来，成为人工智能驱动的科学研究（AI for Science）走向物理世界的一条重要路径。 伴随人工智能快速迭代，AI黑灯实验室成为社会关注的热点话题。近日，记者..."
+              "title": "要 闻 - 全国科技名词委集中发布28部规范名词",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=2b8c0885c0b3439fa9f367c7ff23afd3&currentVersionName=03%C2%B7%E7%AC%AC03%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=3&timeValue=2026-11-21",
+              "pubDate": "2026-11-21T00:00:00",
+              "description": "科技日报北京11月20日电 （记者孙明源）20日，全国科学技术名词审定委员会（以下简称“全国科技名词委”）2026年度审定公布成果在京集中发布，全年共审定公布28部规范名词，累计收录规范科技名词59575条。同步发布的还有两项原创科技新概念规范化成果及18个学科的年度研究前沿热点词。此次发布是全国科技名词委2026年度工作会议暨学术年会的议程之一。 本年度发布的28部规范名词覆盖医学、中医药及自动化等领域。其中，由中国疾病预防控制中心牵头组建委员会、中国科学院院士高福任主任委员的《公共卫生与预防医学名词》，涵盖营养学、毒理学、流行病学等22个分支学科，共收录31903条；临床医学领域推出..."
             },
             {
-              "title": "要 闻 - 赛出创意火花 创出合作机会",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=0fa84976682241baaa89430dc5fccc93&currentVersionName=03%C2%B7%E7%AC%AC03%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=3&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "——第五届中非青年创新创业大赛收官 ◎本报记者 李林旭 吴纯新 “非常荣幸能有机会向大家介绍我们的项目‘丝诺联’。”喀麦隆小伙凯姆·塞诺·帕维尔·达里尔一登场，就凭借着一口流利的中文吸引了众人的目光。 10分钟全程用中文路演完毕后，来自马里的评委迪亚拉·布巴卡尔·蒂耶莫科第一个发问。有意思的是，蒂耶莫科提问时用的语言同样是中文。 这一幕就发生在11月10日在湖北武汉举行的第五届中非青年创新创业大赛决赛现场。当天，共有17个项目在决赛中一决高下。 达里尔告诉科技日报记者，非洲民众渴望了解中国，学习中文存在着巨大的需求，而这也是他创业的切入口，即建立一个数字化学习、需求匹配与资源链接的平台。..."
+              "title": "要 闻 - 中国装备摘下全球隧道行业“奥斯卡奖”",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=8a0c1b8e68434746b85d291003db0f68&currentVersionName=03%C2%B7%E7%AC%AC03%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=3&timeValue=2026-11-21",
+              "pubDate": "2026-11-21T00:00:00",
+              "description": "科技日报讯 （记者王延斌 通讯员车慧卿）近日，在葡萄牙里斯本举行的第十二届国际隧道与地下空间协会（ITA）隧道奖颁奖典礼上，掘进机综合智能感知装备与支撑决策系统（“五官一脑”）获“年度装备创新金奖”，是本届ITA隧道奖中国内地唯一金奖项目。 据了解，ITA隧道奖被誉为全球隧道行业的“奥斯卡奖”，每年面向全球评选，旨在表彰隧道与地下空间工程领域具有代表性的杰出工程与创新成果。本届共有27个国家（地区）的81个项目参与评审。 颁奖典礼上，团队骨干王旌教授赴现场答辩并领奖。该系统由山东大学岩土中心团队李利平教授课题组研发，推动掘进机（含盾构机）施工由经验决策向智能决策跃迁。 “原来盾构机掘进时..."
             },
             {
-              "title": "要 闻 - 以赛砺技，锻造变电运维“空中哨兵”",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=461a5f615d974898a7125bf59e40eca5&currentVersionName=03%C2%B7%E7%AC%AC03%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=3&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "——我国能源行业首次举办变电无人机专项技能竞赛 ◎通讯员 杨 洋 杨 宁 本报记者 夏天一 近日，河南郑州，国网河南省电力公司技能培训中心变电实训场地内，一架架无人机腾空而起，在变压器、构支架等设备上方灵活穿梭；地面上，参赛选手紧盯操作终端，采集空间数据、构建三维模型、规划巡视航线，一场围绕变电无人机自主巡检技术的技能比拼正在紧张进行…… 由中国能源研究会主办，中国能源研究会能源装备智能检修与安全运行专委会、中国电科院、国网河南省电力公司共同承办的2026年能源行业无人机技术应用大赛（变电巡检技术）在这里举行。来自能源电力行业的25支代表队、50名选手同台竞技，展示变电无人机巡检技术应用..."
+              "title": "要 闻 - 2025年度北京市科学技术奖揭晓",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=1449527d2b9f407cafd64da5cb777d26&currentVersionName=03%C2%B7%E7%AC%AC03%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=3&timeValue=2026-11-21",
+              "pubDate": "2026-11-21T00:00:00",
+              "description": "科技日报北京11月20日电 （记者华凌）20日，2025年度北京市科学技术奖正式公布，共有194项成果登上榜单，其中自然科学奖59项、技术发明奖26项、科学技术进步奖109项。 北京纳米能源与系统研究所研究员王中林、首都医科大学附属北京天坛医院主任医师王拥军摘得突出贡献中关村奖。王中林深耕纳米科学，开辟纳米发电机自驱动系统新方向，发明摩擦纳米发电机，奠定压电电子学相关研究基础，推动纳米能源成长为国际新兴学科。王拥军走在临床转化的前沿，把实验室和病床打通，让科研成果直接惠及民生重大需求，其创立缺血性脑血管病新治疗方案，改写全球脑血管病指南，推动靶点落地产业化。 稳定的基础研究占比是一座科创..."
             },
             {
-              "title": "要 闻 - 渤海超5000米地层发现火山岩高产油气井",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=9734a5627954467abc3eee1ec79cbd33&currentVersionName=03%C2%B7%E7%AC%AC03%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=3&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "科技日报北京11月12日电 （记者操秀英）中国海油12日宣布，在渤海超5000米的超深层地层钻探发现一口火山岩高产油气井，标志着中国在海上超深层天然气勘探领域取得重大突破。 据介绍，该井位于渤海中部海域，紧邻渤海最大的富烃凹陷——渤中凹陷，在火山岩地层中累计钻遇超120米天然气层，完钻井深5770米。经测试，该井日产天然气约80万立方米，展现了海上超深层火山岩领域广阔的勘探前景，有力推动了渤中凹陷天然气勘探进程。"
+              "title": "要 闻 - 2025年度陕西省科学技术奖颁出",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=1ab881c5f3cd4386bf7dc1238b9b35af&currentVersionName=03%C2%B7%E7%AC%AC03%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=3&timeValue=2026-11-21",
+              "pubDate": "2026-11-21T00:00:00",
+              "description": "科技日报西安11月20日电 （记者王禹涵）20日，陕西省科学技术奖励大会暨加强基础研究工作推进会举行。会上，2025年度陕西省科学技术奖正式颁出。中国工程院院士、中国兵器工业第二〇四研究所研究员吕剑，中国工程院院士、西北工业大学教授李贺军，隆基绿能科技股份有限公司首席技术官李振国获得陕西省最高科学技术奖。 其中，秦创原奖持续聚焦产业一线。中国工程院院士、陕西延长石油（集团）有限责任公司首席科学家王香增获陕西省创新驱动秦创原杰出贡献奖。西安铂力特增材技术股份有限公司董事长薛蕾、陕西莱特光电材料股份有限公司董事长王亚龙、西安西测测试技术股份有限公司董事长李泽新、西安爱科赛博电气股份有限公司董..."
             },
             {
-              "title": "要 闻 - 图片新闻",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=f770a323c0294544af9760b0ad446692&currentVersionName=03%C2%B7%E7%AC%AC03%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=3&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "11月11日，由北京市科协指导，北京青少年科学基金会主办的“大医精诚，薪火相传”——科学家精神与中医药文化青少年科普宣讲活动在北京科学中心举行。图为老师带领青少年认识本草、学习中医药知识。本报记者 洪星摄"
+              "title": "国 际 - 量子气体显微镜单次实现10种自旋态锶原子成像",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=5c176b740644490089b952794abc24d5&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E5%9B%BD%20%E9%99%85&currentVersion=4&timeValue=2026-11-21",
+              "pubDate": "2026-11-21T00:00:00",
+              "description": "科技日报讯 （记者张佳欣）西班牙光子科学研究所（ICFO）研究团队利用量子气体显微镜，首次实现了在单次实验中对具有10种不同自旋态的锶原子进行分辨成像。团队用不同颜色标记不同自旋态，拍摄出一幅呈现原子自旋状态分布的“全彩图”，如同五彩斑斓的碎纸画。这项成果标志着量子实验技术的重要进展，为研究复杂量子材料、发展量子技术开辟了新的研究方向。相关研究发表于最新一期《物理评论X》杂志。 2024年，ICFO超冷量子气体研究团队首次利用量子气体显微镜，实现了对锶-84原子的单个原子成像。此次，团队将成像对象拓展至锶-87。与核自旋为零的锶-84玻色子不同，锶-87是一种费米子，具有10种不同的自旋..."
             },
             {
-              "title": "要 闻 - 潮涌渤海湾 “滨城”向新行",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=2b738686ca4441c496000b67c1fbacb2&currentVersionName=03%C2%B7%E7%AC%AC03%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=3&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "◎本报记者 陈 曦 孙明源 11月13日至14日，由科技日报社、天津滨海高新技术产业开发区管理委员会主办的2026企业科技创新发展论坛在天津举行。在这场盛会上，嘉宾将目光聚焦于渤海湾畔的科创热土——天津滨海新区。 在位于滨海新区的国家超算天津中心内，“天河”新一代百亿亿次超级计算机高速运转，算力总规模突破6500P。这股奔涌的算力浪潮，正是滨海新区上升为国家战略二十年来坚持自主创新的缩影。 作为我国北方首个国家级新区，滨海新区正深入推进“创新立区”，加速把创新势能转化为发展新质生产力的澎湃动能。 硬核科创挺起新区脊梁 从原始创新的“最初一公里”到产业应用的“最后一公里”，滨海新区的步履坚..."
+              "title": "国 际 - 扭转超薄晶体角度可形成微小电学图案",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=eb18cb72794a455cb2ac5471bdcc8090&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E5%9B%BD%20%E9%99%85&currentVersion=4&timeValue=2026-11-21",
+              "pubDate": "2026-11-21T00:00:00",
+              "description": "为设计下一代电子和存储器件提供新方向科技日报北京11月20日电 （记者张梦然）丹麦技术大学领衔的研究团队让两片超薄晶体形成了一种方形网格，还能通过改变扭转角调节网格间距。这一结构会在界面产生微小电学图案，为设计下一代电子和存储器件提供了新方向。相关论文发表于最新一期《自然》杂志。 构建并调节微小电学结构，是未来存储器件设计的关键。此次，研究团队将两片厚度约10纳米的钛酸锶（SrTiO3）晶体叠加并相对旋转。强键合使界面原子重新排列，彼此适配，剩余的结构失配则集中到狭窄的畸变晶体线中。这些线被称为位错，最终组成方形网格。换句话说，扭曲的晶体片之间的紧密结合，导致其原子重新排列成一种与结构相..."
             },
             {
-              "title": "国 际 - 飞了近50年，旅行者1号才走完“一光日”",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=277f3ec000c541269980f2cf11b1aff1&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E5%9B%BD%20%E9%99%85&currentVersion=4&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "旅行者1号飞向远方（概念图）。 图片来源：NASA官网【今日视点】 ◎本报记者 张佳欣 光只需一天就能走完的距离，一艘人类制造的探测器却花了近50年。 据美国国家航空航天局（NASA）11月10日消息，北京时间11月18日18时16分07秒，旅行者1号与地球的距离将达到约259亿公里，相当于光在真空中传播24小时的距离，也就是“一光日”。如果将一光年划分为365个刻度，每格代表一个光日，那么1977年9月5日启程的旅行者1号，经过近半个世纪的飞行，终于抵达了第一格。 49年前，人们将这台一辆小汽车大小的探测器送上太空，期待它揭开木星和土星的奥秘。那时，很少有人能想到，它竟能成为人类制造的..."
+              "title": "国 际 - 给地球降温，“太空遮阳伞”可行吗",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=b755db06fee841c9b8c9f8fb36c408c3&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E5%9B%BD%20%E9%99%85&currentVersion=4&timeValue=2026-11-21",
+              "pubDate": "2026-11-21T00:00:00",
+              "description": "太阳地球工程或许能为人类应对气候变化争取时间。图片来源：美国《连线》网站【今日视点】 ◎本报记者 张佳欣 今年8月，企业家埃隆·马斯克抛出了一个大胆设想：向太空发射一批卫星，为地球撑起一把巨型“遮阳伞”，让地球凉快下来，甚至一举解决未来10亿年的全球变暖问题。这话听着像天方夜谭，可偏偏有一群“较真”的科学家，想实打实算一算，这个念头到底离现实有多远。 近日，英国《自然》杂志报道称，美国非营利组织行星遮阳伞研究所发布了一份研究报告，系统比较了6种太空遮阳技术路线，涵盖由卫星组成的反射星群、利用太阳帆旋翼反射阳光，以及将尘埃或人工颗粒送入指定空间区域等不同思路。经过比较，报告重点讨论了卫星星..."
             },
             {
-              "title": "国 际 - 人类基底神经节三维单细胞图谱发布",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=aaad7e998add4041a3a4a7d6b91a6a1b&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E5%9B%BD%20%E9%99%85&currentVersion=4&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "有望将遗传风险基因精准锚定到特定细胞 科技日报北京11月12日电 （记者张梦然）美国索尔克研究所与全球合作团队12日在细胞出版社旗下期刊发表28篇论文，并公布了人类基底神经节三维单细胞图谱。该图谱整合了单细胞遗传和表观遗传信息，帮助科学家识别、定位这一脑区中的细胞，是迈向完整人脑图谱的重要一步。 基底神经节位于大脑深处，参与运动、学习、习惯形成、奖励和情感表达等过程，其功能异常与帕金森病、亨廷顿病、妥瑞氏综合征和成瘾等疾病有关。新图谱将细胞类型、遗传特征与其所在脑区联系起来，帮助科学家更细致地理解这些细胞如何工作，以及疾病风险可能作用于哪些细胞。 这项研究属于美国国立卫生研究院“推进创新..."
+              "title": "国 际 - 《剑桥词典》将“人类”选为年度词汇",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=392c9480f9aa4c019313d3d31b25a0e1&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E5%9B%BD%20%E9%99%85&currentVersion=4&timeValue=2026-11-21",
+              "pubDate": "2026-11-21T00:00:00",
+              "description": "科技日报讯 （记者刘霞）据英国剑桥大学官网近日报道，在人工智能（AI）快速发展、公众讨论持续升温的背景下，《剑桥词典》将“human”（人类）选为2026年度词汇。 《剑桥词典》在声明中指出，2026年的一个显著特征是，全球都在追问：当AI不断模糊人与机器的界限时，“身为人类”究竟意味着什么？该词典将“人类”定义为“具有人类所拥有的品质、缺点和情感，以区别于神、动物或机器”。英国《独立报》评论称，这一选择既体现向传统概念的回归，也折射出人们对AI发展的反思。 《剑桥词典》编纂专家科林·麦金托什表示，AI正在改变人们谈论“人类”的方式。当人们担心把思考“外包”给机器时，从顶尖数学家到幼儿教..."
             },
             {
-              "title": "国 际 - “数字孪生”平台能精确追踪脑健康研究全过程",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=ec0e173f397f4551a04991cab15d310a&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E5%9B%BD%20%E9%99%85&currentVersion=4&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "科技日报北京11月12日电 （记者张梦然）美国得克萨斯大学休斯顿健康科学中心研究人员开发出一种名为“神经解剖锚定信息管理平台”（NIMP）的“数字孪生”平台，可将脑健康研究的实际工作流程精确镜像化，追踪脑组织从采集、流转、测序到数据存储的全过程。相关研究发表于最新《细胞·基因组学》。 可供研究的健康人脑组织十分稀缺，科研人员需要充分利用每一份来之不易的样本。为开展研究，单个大脑的组织样本往往被分送至多家机构，由不同实验室分别处理和测序，随后产生大量数据。样本不断流转，数据也可能分散保存。如果缺乏统一、连贯的记录，组织来源、实验过程与数据文件之间便难以准确对应，数据的共享、合并和再利用也会..."
+              "title": "国 际 - 血脑屏障仅允许92种蛋白质进入大脑",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=e48cf85432534f97be8873b258477dcc&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E5%9B%BD%20%E9%99%85&currentVersion=4&timeValue=2026-11-21",
+              "pubDate": "2026-11-21T00:00:00",
+              "description": "科技日报讯 （记者刘霞）美国科学家以小鼠为研究对象，绘制出首个可从小鼠血液穿越血脑屏障并进入大脑的蛋白质图谱，显示血脑屏障仅允许其中92种进入大脑，为阿尔茨海默病等神经退行性疾病的治疗提供了新思路。相关论文发表于最新一期《细胞》杂志。 在血脑屏障的“看守”下，大脑究竟能够接收哪些血浆蛋白？为回答这一问题，美国加州大学旧金山分校及格拉德斯通神经疾病研究所等机构科学家携手，利用蛋白质标记化学方法，开发了一种更高效的追踪技术。随后，他们利用该方法标记小鼠血液中的全部蛋白质，再将其回输至小鼠体内，以检测脑组织中哪些标记蛋白已穿越血脑屏障。 结果显示，在追踪的861种蛋白质中，仅92种可进入大脑。..."
             },
             {
-              "title": "国 际 - 新技术将活细胞三维成像提速约400倍",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=ff5a6b3762404f4c8a06717ca4f8e49f&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E5%9B%BD%20%E9%99%85&currentVersion=4&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "科技日报讯 （记者刘霞）日本东京大学科研团队开发出一种名为“视频速率中红外光热光学衍射层析成像”（MIP-ODT）的新型显微技术，能以接近视频帧率捕捉活细胞内部化学成分的三维动态行为，成像速度比此前技术提升约400倍，有望加速新药研发和生物研究进程。相关论文发表于新一期《自然·通讯》杂志。 该技术利用中红外光照射样品，使细胞内不同分子的化学键发生特征振动并产生微弱光热信号，再通过可见光探测折射率变化，从而重建细胞内部的化学组成图像。与传统荧光成像不同，它无需使用对活体样本来说有毒的染料或标记物，因此更适合长时间观察活细胞。 此前，三维中红外光热层析成像的帧率不足0.05帧/秒，主要受限于..."
+              "title": "国 际 - 中俄团队发现高熵陶瓷性能调控规律",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=f35f1df75cc84b02a0c2fefef443dc1c&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E5%9B%BD%20%E9%99%85&currentVersion=4&timeValue=2026-11-21",
+              "pubDate": "2026-11-21T00:00:00",
+              "description": "【创新连线·俄罗斯】 日前，俄罗斯国家研究型技术大学科研人员与中国西北工业大学团队合作取得一项新发现，可为极端环境用新型陶瓷材料研发提供支撑。研究团队通过实验，揭示了高熵陶瓷的晶体结构、对应的物理与力学性能与原料粉体组分、均质性的关联规律。相关研究成果发表于《材料快报》。 高熵陶瓷的晶格由5种及以上元素以近等摩尔比构成，这类材料制备的构件耐高温、硬度高、力学强度优异，兼具抗氧化与抗辐照性能，极端载荷下形变量极低，在航空、航天及能源领域具备广阔应用前景。 高熵陶瓷制备的核心目标之一，是在尽可能提升材料致密度的同时抑制晶粒长大。放电等离子烧结（SPS）是主流陶瓷制备工艺之一，已有文献显示，采..."
             },
             {
-              "title": "国 际 - “超量子”湍流现象首获观测",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=1598cb1af1f44f52bba239bf17e7ef26&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E5%9B%BD%20%E9%99%85&currentVersion=4&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "科技日报北京11月12日电 （记者刘霞）英国剑桥大学卡文迪许实验室研究团队借助超冷钾原子实验，首次捕捉到一种只存在于量子世界的湍流。这种被称为“超量子”湍流的神秘流动，靠细长涡旋彼此纠缠而存在。团队推测，从液氦的极寒深渊到中子星的致密内核，其表现的或许都是这种“超量子”湍流现象。相关成果已发表于最新一期《物理评论快报》杂志。 湍流是液体或气体受到扰动时泛起的混乱而不规则涌动，比如搅拌一杯茶时会产生不受控制的漩涡。然而一旦进入量子领域，流体与气体便奉行另一套法则。受到扰动时，这些流体与气体整体近乎凝滞不动。但在重归平静、达到平衡之前，会被细长且彼此纠缠的线状涡旋——所谓的“超量子”湍流所包..."
-            },
-            {
-              "title": "国 际 - 章鱼如何穿过窄到离谱的缝隙",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=d92cc6206409446c8984e636406da2ad&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E5%9B%BD%20%E9%99%85&currentVersion=4&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "【科普园地】 ◎本报记者 刘 霞 章鱼是动物界名副其实的“多面手”，不仅拥有8条腕足，而且多才多艺。它们能在海底自在游动，能通过喷水进行高速推进，还能逃脱迷宫、开启瓶盖、使用工具。它们精通伪装，会喷墨，甚至主动断腕逃生。更神奇的是，它们还能从窄到离谱的缝隙里穿过，堪称海洋里的“全能选手”。 不过，章鱼究竟是怎样穿过比其外套膜更小缝隙的？科学家此前缺乏系统研究。 最近，来自意大利那不勒斯费德里科二世大学、奥地利维也纳海洋之家水族动物园以及新加坡国立大学的科学家携手，揭示了其中的奥秘。他们让普通章鱼和玛雅章鱼尝试穿过一些缝隙。结果发现，普通章鱼会根据缝隙大小切换战术，采取“分步走”战略。 在..."
-            },
-            {
-              "title": "国 际 - 实验性mRNA疗法可促受损心肌修复",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=28e99bce44c240c48c6c52cf045dc6c5&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E5%9B%BD%20%E9%99%85&currentVersion=4&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "科技日报北京11月12日电 （记者刘霞）英国剑桥大学科学家开发出一种实验性mRNA疗法，可“唤醒”心肌细胞，使其重新分裂，从而帮助修复受损心肌。相关论文发表于最新一期《自然·心血管研究》杂志。 在小鼠实验中，与接受模拟治疗的心肌梗死小鼠相比，接受该疗法的小鼠心跳更有力，每次心跳由心脏泵出的血液量增加约10%。 团队表示，这一方法尚不能治愈心脏病，但即便是心脏功能的轻微改善，也可能降低患者死亡风险，并提升日常活动能力。 团队表示，该疗法利用mRNA技术，短暂激活心肌细胞内的两种蛋白——Myc和Cyclin T1，从而促进心脏组织修复。未来，它有望用于心力衰竭治疗。目前英国每年约有20万人被..."
-            },
-            {
-              "title": "人 物 - 王建强：搭建智能汽车“安全场”",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=d4e18b4d4646440aacf756d0d1ebd42d&currentVersionName=05%C2%B7%E7%AC%AC05%E7%89%88%EF%BC%9A%E4%BA%BA%20%E7%89%A9&currentVersion=5&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "王建强（左一）在指导学生开展虚实融合仿真实验。受访者供图【奋进者】 ◎本报记者 荆晓青 虽已年过五旬，但清华大学车辆与运载学院教授、博士生导师王建强依旧说自己是“赶考人”。在王建强看来，几十年来，他一直在两场“考试”里作答。 一场考试，是技术攻关。他要让中国的智能网联汽车更“聪明”、更安全。另一场考试，是人才培养。他要让每一位学生找到自己的创新赛道，成为驱动未来的“汽车人”。 最近，王建强迎来了自己的收获季。他所在团队与车企合作，在特定测试场景下，使某款电动车智能车辆碰撞风险降低50%。此前，他所在团队牵头，联合华为、长安等企业共同完成的“智能车辆行驶安全关键技术及产业化应用”项目，获北..."
-            },
-            {
-              "title": "人 物 - 张发起：在青藏高原收种子",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=10007858a07f45e69d9b4ae32b46ccb5&currentVersionName=05%C2%B7%E7%AC%AC05%E7%89%88%EF%BC%9A%E4%BA%BA%20%E7%89%A9&currentVersion=5&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "◎本报记者 张添福 通讯员 陈子扬 范旭光 青藏高原是地球上海拔最高的高原，被誉为“世界屋脊”“中华水塔”。这里氧气含量不足平原地区的60%，气候多变，山路崎岖，却是全球高寒生物多样性最富集的区域之一。 过去15年，中国科学院西北高原生物研究所研究员、青藏高原生物标本馆馆长张发起和团队，在这里收集了大量植物标本，为青藏高原植物多样性保护提供了珍贵的基础资料。 前不久，张发起获评2026年青海省“最美科技工作者”。 回忆野外科考经历，张发起对一种名为华福花的金黄色小花，记忆深刻。它被誉为“中华有福之花”，是高原特有物种，对生长环境要求极为苛刻。 张发起和团队发现，受全球气候变暖影响，华福花..."
-            },
-            {
-              "title": "人 物 - 贡红日：与结核菌赛跑",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=96654ff98ba54c6c99a6e205c3ffca5e&currentVersionName=05%C2%B7%E7%AC%AC05%E7%89%88%EF%BC%9A%E4%BA%BA%20%E7%89%A9&currentVersion=5&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "【青年派】 ◎本报记者 陈 曦 通讯员 丛 敏 南开大学生命科学学院教授贡红日办公室的柜门上，夹着许多张照片。一张拍摄于2016年8月15日的照片，被放在十分显眼的位置。照片拍的是深夜的实验室——灯亮着，桌上摊着实验记录，看不出什么特别。彼时，贡红日在南开大学攻读博士学位，研究的是分枝杆菌的能量代谢。 “结核病是由分枝杆菌属中的结核分枝杆菌引起的。这类细菌里还有一种不致病但基因与结核菌高度同源的耻垢分枝杆菌，科研人员常把它当作结核菌的替身。”贡红日对记者说，弄清这类细菌如何为自己供能，是研发抗结核新药的突破口。 那段时间，贡红日所在实验室的灯总是亮到很晚。他和同事不断构建菌株、提纯蛋白，..."
-            },
-            {
-              "title": "人 物 - 玉龙雪山脚下守壁画",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=16d5efb6ce64440780d208c9d251f047&currentVersionName=05%C2%B7%E7%AC%AC05%E7%89%88%EF%BC%9A%E4%BA%BA%20%E7%89%A9&currentVersion=5&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "【图片故事】 清晨，玉龙雪山脚下的白沙古镇尚未苏醒，杨志坚已经开始他一天的工作。作为白沙壁画博物馆馆长，他需要查看壁画的保存情况，记录殿内温湿度，检查消防设施，同时巡视院落里的古建筑和古树。 白沙壁画博物馆坐落于云南省丽江市玉龙纳西族自治县白沙镇，主要展示白沙明清古建筑群及其内的壁画。古建筑群中，大宝积宫、琉璃殿、大定阁内保存有大量明清壁画，共计45幅。 2007年，他开始从事白沙壁画的保护、管理和修缮工作。让文化遗产“活”起来是杨志坚的一个心愿。他推动白沙壁画赴广东、上海等地展览，主持编纂画册，并推进数字化采集和文创开发。“不仅要保护好，还要让壁画艺术以新的形式走进人们的日常生活。”他..."
-            },
-            {
-              "title": "军 事 - 十年攻关，让极限地形通信稳定流畅",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=d82396aa21864d6483a3d621523f01c0&currentVersionName=06%C2%B7%E7%AC%AC06%E7%89%88%EF%BC%9A%E5%86%9B%20%E4%BA%8B&currentVersion=6&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "——武警工程大学某型信息通信系统研发纪实 宋晓鸥（右二）带领团队进行科研攻关。郑建生摄 ◎本报记者 张 强 通讯员 李 智 纪骐伟 大漠深处、烈日炎炎，连吹来的微风都带着些许干涩。朱清超抿了抿干裂的嘴唇，对着通信设备焦急地问道，“是否能够听到？请回答！” “通信情况良好，信号稳定、传输正常。”听到设备中传来的清晰声音，朱清超的心头一暖——10年间无数个“点灯熬油”的夜晚，终于有了结果。 朱清超是武警工程大学信息工程学院副教授宋晓鸥团队的一员。这次能稳定通联，正是源于这个团队的坚守。 近日，该团队所研发的某型信息通信系统获关键技术突破，能够在山地密林、雪域高原、大漠深处等极限地形和复杂环境..."
-            },
-            {
-              "title": "军 事 - 三尺讲台传道，科研攻关育人",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=f772b2a978b14dd5960f776aaae5c5e8&currentVersionName=06%C2%B7%E7%AC%AC06%E7%89%88%EF%BC%9A%E5%86%9B%20%E4%BA%8B&currentVersion=6&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "◎本报记者 张 强 通讯员 王 迪 贾梓珲 虽已深夜，但军事科学院军事医学研究院的实验室里依旧灯火通明。军事预防医学专家杨瑞馥还在批改学生的科研论文。论文上是密密麻麻的红色批注，从实验设计的逻辑漏洞到参考文献的格式规范，无一遗漏。 “做科研要力求真实，军事医学数据直接关系战场判断，错一个数据比没有数据更危险，容不得半点纰漏。”杨瑞馥说。 近日，杨瑞馥被表彰为“全军优秀教师”。从教四十余载，他在三尺讲台上传道，在科研攻关中育人，用行动诠释着新时代军队教育工作者的风骨。 坚持“科研联系教学” “军队院校和地方大学最大的区别，在于纪律约束，而这正是战斗力的基础。”杨瑞馥说。在他看来，课堂就是战..."
-            },
-            {
-              "title": "军 事 - 联勤保障部队：无人化装备融入军事设施抢修",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=1cdc310d866949b48f94fd5f3e758a13&currentVersionName=06%C2%B7%E7%AC%AC06%E7%89%88%EF%BC%9A%E5%86%9B%20%E4%BA%8B&currentVersion=6&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "◎本报记者 张 强 通讯员 张 翼 翁迪泽 无人机操作手操纵特种无人机迅速升空，飞向损毁设施采集地形情况与毁伤数据；军事设施抢修抢建一体化信息系统实时接收数据，快速完成数据推演与方案生成……近日，联勤保障部队某部组织军事设施抢修抢建演练，他们成体系运用无人化智能化装备的全新保障模式，令记者眼前一亮。 “科技创新是提高战场抢修抢建能力的加速器，抢修抢建快一步，打赢底气就多一分。”该部领导表示。 演练伊始，正在执行物资发放任务的官兵突然接到“敌”侦察机即将抵近的特情通报。 官兵们迅速暂停作业，对洞库核心区域实施伪装防护。与此同时，另一组官兵抵达指定地域，多路同步展开场地清整、排水沟挖掘等作业..."
-            },
-            {
-              "title": "军 事 - 无人设备重塑卫勤救援模式",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=580c400662c84b1db7709403d884803b&currentVersionName=06%C2%B7%E7%AC%AC06%E7%89%88%EF%BC%9A%E5%86%9B%20%E4%BA%8B&currentVersion=6&timeValue=2026-11-13",
-              "pubDate": "2026-11-12T16:00:00",
-              "description": "曾理/摄【军营内外】 搜救无人机升空展开空中广域勘察，四足机器狗抵近灾害现场摸排，履带无人车前出转运“伤员”……不久前，中老“和平列车-2026”人道主义医学救援联合演习首次成体系组合运用无人智能设备，同步开展伤员搜寻、转运后送以及物资投送训练。训练场上，无人设备的嵌入让卫勤救援模式焕然一新。 参演队员徐超介绍，这次训练坚持以人为主、无人设备嵌入赋能的理念，无人装备贯穿一线伤员搜救、急救物资精准投送、伤员快速后送、后方救治机构接续处置等救援救治全流程。无人机、机器狗、无人车等无人设备可以深入危险区域执行搜救任务，协助搜救人员快速、高效作业，满足多种复杂任务需求，提升伤病员搜救效率和长途转..."
+              "title": "国 际 - AI生成的脸为何比真人更“顺眼”？",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=235763ad50624805ac764357622b8bd5&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E5%9B%BD%20%E9%99%85&currentVersion=4&timeValue=2026-11-21",
+              "pubDate": "2026-11-21T00:00:00",
+              "description": "【科普园地】 ◎本报记者 刘 霞 人工智能（AI）生成的面孔，即所谓的“深度伪造”人脸，正悄悄侵占我们的屏幕。它们常被用于情感诈骗、投资诈骗等骗局，让人防不胜防。 为什么这些冒充李逵的“李鬼”会让人上当呢？美国佛罗里达大学的一项新研究发现，这些“深度伪造”的人脸，看起来竟然比真人照片更真实。他们把这种现象称为“深度伪造超真实”效应，并把线索指向大脑深处一个名为前岛叶的区域。 前岛叶就像大脑里的安检员，负责帮助人们识别可疑信息。但新研究发现，当人们观看AI生成的人脸时，这位安检员竟然无动于衷，好似打起了瞌睡——前岛叶的活动明显减弱。也就是说，当观看这些“深度伪造”人脸时，人脑不仅没有拉响警..."
             }
           ]
         }
