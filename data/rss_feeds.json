@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T12:02:26.474978",
+  "lastUpdated": "2026-12-20T03:55:48.398419",
   "daysFilter": 180,
   "groups": [
     {
@@ -9,6 +9,36 @@
           "name": "工信部政策解读",
           "url": "rsshub://gov/miit/zcjd",
           "entries": [
+            {
+              "title": "一图读懂《工业互联网与农机装备行业融合应用参考指南（2026年）》",
+              "link": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_87157e6d4b3246579ffecbbf9ea92819.html",
+              "pubDate": "2026-12-18T08:43:00",
+              "description": ""
+            },
+            {
+              "title": "一图读懂《工业互联网与航空制造行业融合应用参考指南（2026年）》",
+              "link": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_78afa31f9bf8457fae9c622a321de617.html",
+              "pubDate": "2026-12-18T08:41:00",
+              "description": ""
+            },
+            {
+              "title": "一图读懂强制性国家标准GB 4094—2026《汽车操纵件、指示器及信号装置的标志》",
+              "link": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_5abaccae3cd7428a87b736c11539e190.html",
+              "pubDate": "2026-12-15T12:25:00",
+              "description": ""
+            },
+            {
+              "title": "一图读懂：工业和信息化领域非常规水利用指南（2026年版）",
+              "link": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_254cbb1204c94c9bb459e115446cd679.html",
+              "pubDate": "2026-12-11T11:09:00",
+              "description": ""
+            },
+            {
+              "title": "《工业和信息化领域非常规水利用指南（2026年版）》解读",
+              "link": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_9366227aa08b4e5d984af7783ab0263e.html",
+              "pubDate": "2026-12-11T11:07:00",
+              "description": "为贯彻落实《中华人民共和国生态环境法典》《中华人民共和国水法》《节约用水条例》以及党中央、国务院关于实行水资源刚性约束制度的部署要求，推动非常规水作为重要补充水源，保障制造业高质量发展用水需求，工业和信息化部、水利部、自然资源部、住房城乡建设部近日联合印发《工业和信息化领域非常规水利用指南（2026年版）》（以下简称《指南》）。工业和信息化部节能与综合利用司负责同志就《指南》出台的有关情况回答了记者提问。问：请介绍一下《指南》出台的背景和意义？答：习近平总书记强调“水安全是涉及国家长治久安的大事”“推进中国式现代化，要把水资源问题考虑进去”。《中华人民共和国生态环境法典》《中华人民共和国..."
+            },
             {
               "title": "五问+一图，读懂工业互联网平台培育培优",
               "link": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_924673280d9e42b4a784a88ed97f0fdf.html",
@@ -122,36 +152,6 @@
               "link": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_38bcfb01ed444ffb8387adf753cbcaeb.html",
               "pubDate": "2026-09-29T06:48:00",
               "description": ""
-            },
-            {
-              "title": "一图读懂《新型电池产业发展“十五五”规划》",
-              "link": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_6927a0b4dafe43b8a0ea93aac21492d9.html",
-              "pubDate": "2026-09-28T07:31:00",
-              "description": ""
-            },
-            {
-              "title": "《新型电池产业发展“十五五”规划》解读",
-              "link": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_2d166bf3c90e45dfbdcd5fbaae9c9b17.html",
-              "pubDate": "2026-09-28T07:24:00",
-              "description": "为推动新型电池产业高质量发展，依据《中华人民共和国国民经济和社会发展第十五个五年规划纲要》，工业和信息化部、国家发展改革委、交通运输部、商务部、市场监管总局、国家能源局、国家铁路局等七部门（以下简称七部门）近日联合印发《新型电池产业发展“十五五”规划》（以下简称《规划》）。为更好理解和贯彻落实《规划》，现就有关内容解读如下。一、《规划》出台的背景是什么？新型电池是以新机理、新材料、新结构、新工艺为核心创新方向的高效电能存储与转化装置或系统，以锂电池、钠电池、液流电池等为代表，具有技术迭代快、应用范围广、辐射带动强的典型特征。加快新型电池产业发展，是构建新型能源体系、培育新质生产力，建设制..."
-            },
-            {
-              "title": "《轻工纺织产业发展“十五五”规划》一图读懂",
-              "link": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_f6bb487a7469411d92a3af9eb8d73aae.html",
-              "pubDate": "2026-09-22T00:57:00",
-              "description": ""
-            },
-            {
-              "title": "《轻工纺织产业发展“十五五”规划》解读",
-              "link": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_ced716be0a094e82937064b815ecba28.html",
-              "pubDate": "2026-09-22T00:55:00",
-              "description": "为推动轻工纺织产业深度转型升级，依据《中华人民共和国国民经济和社会发展第十五个五年规划纲要》，工业和信息化部等3部门联合发布了《轻工纺织产业发展“十五五”规划》（工信部联规〔2026〕211号），以下简称《规划》）。工业和信息化部消费品工业司负责同志就《规划》有关内容开展解读。一、《规划》出台的背景和意义是什么？我国轻工纺织产业是国民经济的传统优势产业、重要民生产业，在国际上具有较强竞争力，在稳增长、促就业、扩消费、惠民生等方面发挥重要作用。党的二十届四中全会明确提出“巩固提升轻工、纺织等产业在全球产业分工中的地位和竞争力”。“十四五”时期，轻工纺织产业认真落实相关政策，坚持创新突破、结..."
-            },
-            {
-              "title": "一图读懂《关于组织开展2026年度国家绿色算力设施推荐工作的通知》",
-              "link": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_8d9e7eef55664db9bf672bcd4d3464d9.html",
-              "pubDate": "2026-09-21T01:00:00",
-              "description": ""
             }
           ]
         },
@@ -159,6 +159,36 @@
           "name": "发改委发展改革板块",
           "url": "rsshub://gov/ndrc/fggz",
           "entries": [
+            {
+              "title": "国家粮食和物资储备局向甘肃增调500套救灾板房支持做好受灾群众过渡期安置",
+              "link": "https://www.ndrc.gov.cn/fggz/202612/t20261217_1410676.html",
+              "pubDate": "2026-12-17T01:59:49",
+              "description": "12月16日，针对甘肃白银市会宁县 5.8 级地震灾害影响，在前期向甘肃、宁夏调运 1.4 万件中央救灾物资基础上，按照应急管理部调令，国家粮食和物资储备局向甘肃增调500套救灾板房，支持灾区切实做好受灾群众过渡期安置工作，确保群众安全温暖过冬。"
+            },
+            {
+              "title": "国家粮食和物资储备局向甘肃、宁夏调运中央救灾物资支持做好甘肃会宁5.8级地震灾害救助工作",
+              "link": "https://www.ndrc.gov.cn/fggz/202612/t20261215_1410585.html",
+              "pubDate": "2026-12-15T02:06:18",
+              "description": "12月14日，针对甘肃白银市会宁县5.8级地震灾害救助工作需要，按照应急管理部调令，国家粮食和物资储备局向甘肃、宁夏紧急调运活动板房、棉帐篷、火炉、棉大衣等1.4万余件中央救灾物资，支持地方妥善做好受灾群众转移安置和生活救助等工作。"
+            },
+            {
+              "title": "国家发展改革委紧急安排1亿元中央预算内投资支持甘肃会宁5.8级地震灾害灾后应急恢复",
+              "link": "https://www.ndrc.gov.cn/fggz/202612/t20261214_1410567.html",
+              "pubDate": "2026-12-14T06:59:56",
+              "description": "12月14日5时13分，甘肃白银市会宁县发生5.8级地震，造成重大人员伤亡和财产损失，国家防减救灾委、应急管理部启动国家自然灾害救助二级应急响应。 为贯彻落实习近平总书记对甘肃白银市会宁县5.8级地震作出的重要指示精神，根据《国家自然灾害救助应急预案》和甘肃、宁夏灾害损失情况，国家发展改革委紧急安排1亿元中央预算内投资，支持灾区基础设施和公共服务设施等灾后应急恢复建设。"
+            },
+            {
+              "title": "国家粮食和物资储备局向河南、湖北、湖南调运中央救灾物资支持做好低温雨雪冰冻救灾救助工作",
+              "link": "https://www.ndrc.gov.cn/fggz/202612/t20261214_1410566.html",
+              "pubDate": "2026-12-14T06:58:44",
+              "description": "12月13日，针对本轮低温雨雪天气影响，根据地方救灾救助工作需要，按照应急管理部调令，国家粮食和物资储备局向河南、湖北、湖南调运棉被、棉大衣、温暖包等1.5万件中央救灾物资，支持当地妥善做好低温雨雪冰冻灾害处置工作，确保灾区群众安全温暖过冬。"
+            },
+            {
+              "title": "本周“发展改革热点，我知道”（12月7日至12月11日）",
+              "link": "https://www.ndrc.gov.cn/fggz/202612/t20261214_1410565.html",
+              "pubDate": "2026-12-14T06:46:22",
+              "description": "坚定信心 奋发进取 高质量做好发展改革工作 以实际行动迎接党的二十一大胜利召开——全国发展和改革工作会议在京召开 12月10日至11日，全国发展和改革工作会议在北京召开。会议坚持以习近平新时代中国特色社会主义思想为指导，全面贯彻党的二十大和二十届历次全会精神，认真落实中央经济工作会议决策部署，按照党中央、国务院部署要求，梳理总结2026年以来发展改革工作的进展成效，研究部署2027年发展改革重点任务。国家发展改革委党组书记、主任郑栅洁作工作报告，委党组成员出席会议。 会议强调，习近平总书记在中央经济工作会议上对2027年经济工作作出全面系统部署，明确总体要求和政策取向，深刻阐释需要准确把..."
+            },
             {
               "title": "对口支援新疆省市有关重点领域典型经验做法（七）",
               "link": "https://www.ndrc.gov.cn/fggz/dqzx/dkzyyhz/202611/t20261118_1408923.html",
@@ -278,36 +308,6 @@
               "link": "https://www.ndrc.gov.cn/fggz/dqzx/dkzyyhz/202611/t20261103_1408546.html",
               "pubDate": "2026-11-03T09:11:43",
               "description": "【编者按】按照党中央决策部署，国家发展改革委加强推进对口支援工作，商21个援疆省市科学谋划、认真落实“十五五”援疆任务，各项工作开局良好、起步有力，取得积极成效。今年以来，各援疆省市统筹“硬投资”与“软建设”、有形支援与无形支援、“输血”与“造血”，助力援疆成果更好惠及新疆各族群众，促进新疆社会稳定和高质量发展。为加强工作交流推广，我们组织各援疆省市梳理总结了各民族交往交流交融、保障和改善民生、科技和人才交流合作3个重点领域有关经验做法，现刊发如下，供大家学习借鉴。（一）山西省 山西省深入学习贯彻习近平总书记关于新疆工作的重要论述，完整准确全面贯彻新时代党的治疆方略，坚持围绕铸牢中华民族..."
-            },
-            {
-              "title": "本周“发展改革热点，我知道”（10月26日至10月30日）",
-              "link": "https://www.ndrc.gov.cn/fggz/202611/t20261102_1408477.html",
-              "pubDate": "2026-11-02T02:39:54",
-              "description": "中共国家发展改革委党组召开扩大会议传达学习贯彻党的二十届五中全会精神 10月30日，国家发展改革委党组召开扩大会议，传达学习贯彻党的二十届五中全会精神和习近平总书记重要讲话精神，研究部署全委学习宣传贯彻工作。国家发展改革委党组书记、主任郑栅洁主持会议并讲话。 会议强调，全委要把学习贯彻全会精神同深学笃行习近平党建思想结合起来，同深化政治机关建设、走好第一方阵结合起来，将学习成果转化为推动高质量发展的实际行动。一是始终坚持对党绝对忠诚。始终在思想上、政治上、行动上同以习近平同志为核心的党中央保持高度一致，当好学习贯彻、宣传阐释习近平经济思想的主力军、排头兵，从讲政治的高度深刻领会党中央战略..."
-            },
-            {
-              "title": "对口支援新疆省市有关重点领域典型经验做法（一）",
-              "link": "https://www.ndrc.gov.cn/fggz/dqzx/dkzyyhz/202610/t20261029_1408447.html",
-              "pubDate": "2026-10-29T06:26:33",
-              "description": "【编者按】按照党中央决策部署，国家发展改革委加强推进对口支援工作，商21个援疆省市科学谋划、认真落实“十五五”援疆任务，各项工作开局良好、起步有力，取得积极成效。今年以来，各援疆省市统筹“硬投资”与“软建设”、有形支援与无形支援、“输血”与“造血”，助力援疆成果更好惠及新疆各族群众，促进新疆社会稳定和高质量发展。为加强工作交流推广，我们组织各援疆省市梳理总结了各民族交往交流交融、保障和改善民生、科技和人才交流合作3个重点领域有关经验做法，现刊发如下，供大家学习借鉴。（一）北京市 北京市深入学习贯彻习近平总书记关于新疆工作的重要论述，完整准确全面贯彻新时代党的治疆方略，以铸牢中华民族共同体..."
-            },
-            {
-              "title": "本周“发展改革热点，我知道”（10月19日至10月23日）",
-              "link": "https://www.ndrc.gov.cn/fggz/202610/t20261026_1408383.html",
-              "pubDate": "2026-10-26T02:04:58",
-              "description": "国家发展改革委举行10月份新闻发布会 10月20日，国家发展改革委举行10月份新闻发布会。国家发展改革委政策研究室副主任、委新闻发言人李超主持发布会，国民经济综合司副司长左刚、民营经济发展局副局长刘丹、创新和高技术发展司副司长任中保出席发布会，介绍《关于发展新质生产力的意见》、《关于进一步完善价格形成机制 推动普惠养老服务提质扩面的指导意见》等政策文件以及场景培育和开放、要素市场化配置等改革举措，并就宏观经济形势、标志性重大应用场景项目、普惠养老服务、要素市场化配置综合改革试点、扩大内需政策、民营企业座谈会、民间投资项目推介、因地制宜发展新质生产力、产业协调协同发展等方面问题，回应媒体关..."
-            },
-            {
-              "title": "国家发展改革委紧急安排3000万元中央预算内投资支持西藏巴青7.0级地震灾害灾后应急恢复",
-              "link": "https://www.ndrc.gov.cn/fggz/202610/t20261023_1408323.html",
-              "pubDate": "2026-10-23T06:30:35",
-              "description": "10月22日22时33分许，西藏那曲市巴青县发生7.0级地震，造成重大人员伤亡。国家防减救灾委、应急管理部启动国家自然灾害救助四级应急响应。 为贯彻落实习近平总书记对西藏那曲市巴青县7.0级地震作出的重要指示精神，根据《国家自然灾害救助应急预案》和西藏自治区灾害损失情况，国家发展改革委紧急安排3000万元中央预算内投资，支持灾区基础设施和公共服务设施等灾后应急恢复建设。"
-            },
-            {
-              "title": "中欧班列开行突破14万列累计发送货值超5600亿美元",
-              "link": "https://www.ndrc.gov.cn/fggz/202610/t20261022_1408304.html",
-              "pubDate": "2026-10-22T05:03:44",
-              "description": "2026年10月22日11时30分，随着开往俄罗斯莫斯科的X8059次中欧班列从沈阳蒲河站发车，中欧班列累计开行突破14万列、发送货值超5600亿美元，“快捷准时、安全稳定、绿色环保”的品牌优势得到越来越多企业认可。 开行十余年来，国家发展改革委会同国铁集团等部门单位，深入贯彻落实党中央、国务院决策部署，持续提升中欧班列运行品质和效率，加快推进高效运输、安全治理、多元通道、创新发展四大体系建设，着力打造具有强大辐射力、带动力和影响力的国际物流品牌。 通道能力持续增强。充分利用境内东、中、西三条通道，动态优化中欧班列运行线路，时速120公里中欧班列图定线路已达96条，联通132个国内城市。..."
             }
           ]
         }
@@ -476,64 +476,64 @@
           "url": "rsshub://mittrchina/hot",
           "entries": [
             {
-              "title": "单一能源不够用！风能与太阳能联手，让电力变得更便宜",
-              "link": "https://www.mittrchina.com/news/detail/17347",
-              "pubDate": "2026-12-07T03:38:49",
-              "description": "（来源：麻省理工科技评论）一段良好的合作关系，往往能产生奇妙的效果，尤其是当双方的优势恰好能够互补时。想到这样的组合，我会想到花生酱与果酱、《末路狂花》（Thelma and Louise），当然，还有风能与太阳能。众所周知，太阳不会时时刻刻发光，风也不会一直吹。因此，这两种重要的可再生能源并不能持续不断地发电。不过，风能和太阳能在每日和季节尺度上遵循着不同的变化规律。根据能源智库 Ember 的一项最新分析，将两者结合起来，有助于构建一个既廉价又可靠的电力系统。目前，我们仍然无法完全依靠太阳能、风能和电池满足 100% 的电力需求，因为当可再生能源占比接近 100% 时，经济性问题就会..."
+              "title": "逆生长竟然真的存在，这种水母活不下去就选择返老还童",
+              "link": "https://www.mittrchina.com/news/detail/17387",
+              "pubDate": "2026-12-14T12:30:23",
+              "description": "本文旨在传递生命科学和医疗健康产业最新讯息，不是治疗方案和投资建议。如果一只蝴蝶在生命即将走到尽头时，能够重新变回毛毛虫，再经历一次化蛹、羽化，会发生什么？听起来有些不可思议，但在海洋里，确实生活着一种拥有类似能力的动物——灯塔水母（Turritopsis dohrnii）。这种成年后直径只有几毫米的透明小水母，在面临饥饿、受伤或环境变化等压力时，会收回触手，让整个身体逐渐萎缩成一团组织。几天之后，这团组织又会长出新的结构，重新回到生命的早期阶段，并有机会再次长成能够自由游动的水母。由于这一过程在理论上可以反复发生，灯塔水母也因此被称为“不死水母”。过去几十年里，科学家一直想弄清楚，究竟..."
             },
             {
-              "title": "连数学难题都能攻克了，AI为什么还治不好癌症？",
-              "link": "https://www.mittrchina.com/news/detail/17346",
-              "pubDate": "2026-12-07T03:37:04",
-              "description": "（来源：麻省理工科技评论）上周，在英国议会大厦举行的一场会议上，剑桥大学数学家蒂莫西·高尔斯（Timothy Gowers）回顾了近期的一则新闻：人工智能公司 Anthropic 的数学家莱文特·阿尔珀格（Levent Alpöge）借助聊天机器人 Claude，破解了黎曼猜想（Riemann hypothesis）这一数学领域最著名的未解难题之一。高尔斯曾于 1998 年获得菲尔兹奖（Fields Medal），这是数学界最负盛名的奖项。“这是数学史上一个令人惊叹的时刻。”高尔斯说道。然而，在经历了一个夏天接连不断的震撼与惊喜之后，他坦言，自己多少有些麻木了：“这确实令人意外，但已经是..."
+              "title": "燃油车还没退场，加油站就要先消失了",
+              "link": "https://www.mittrchina.com/news/detail/17385",
+              "pubDate": "2026-12-14T10:59:50",
+              "description": "（来源：麻省理工科技评论）试想这样一个未来：城市里的大多数司机都已经换上了电动汽车，只有少数燃油车仍在街头行驶。这些燃油车车主依然需要加油，但显然，届时我们已经不再需要像今天这样数量庞大的加油站了。一项最新研究发现，在真正让燃油车司机感到不便之前，我们很可能就已经能够关闭相当一部分加油站。不过，这样的未来距离我们还有一段时间。目前，全球道路上行驶的汽车中，只有约 3% 不再使用汽油；在全球新车销量中，电动汽车的占比也仅为 20%。但随着电动汽车销量不断增长，尤其是在中国、挪威等电动汽车普及较早的市场，提前考虑如何规划未来的能源基础设施仍然十分必要。此外，回头看看我们如今随处可见、触手可及..."
             },
             {
-              "title": "AI向人类学习，人类又该如何向AI学习？",
-              "link": "https://www.mittrchina.com/news/detail/17345",
-              "pubDate": "2026-12-07T03:35:45",
-              "description": "（来源：麻省理工科技评论）“数据正在辜负我们吗？”这是 AI 记者格蕾丝·哈金斯（Grace Huckins）在其获得奖项的图书提案中试图回答的问题。这份提案探讨了 AI 正在如何从根本上改变科学研究。如今，这本书《预测革命：AI 与科学的未来》（The Prediction Revolution: AI and the Future of Science）即将于 12 月 3 日在美国出版。在本文节选中，哈金斯探讨了一个问题：我们能否从神经网络中获得新的科学发现？还是说，这些网络所掌握的知识将永远超出人类的理解范围？弄清楚一个经过训练的神经网络究竟从某个物理系统中学到了什么，是一项极其..."
+              "title": "2030年将迎来AI末日？",
+              "link": "https://www.mittrchina.com/news/detail/17383",
+              "pubDate": "2026-12-14T10:57:14",
+              "description": "（来源：麻省理工科技评论）2025 年 4 月，一个名为 AI Futures Project 的非营利研究组织发布了一份颇具影响力的报告《AI 2027》。这份报告试图以极其详尽的方式，预测未来数月乃至数年间人工智能的发展轨迹。报告的主要作者 Daniel Kokotajlo 曾是 OpenAI 的研究员。早在 2021 年，他就曾发表过一篇名为《What 2026 Looks Like》的预测文章，在 ChatGPT 尚未问世时，便预见了聊天机器人和 AI 智能体的兴起。《AI 2027》采用叙事体写作，以一家虚构的美国前沿 AI 实验室 OpenBrain 为故事中心。这家实验室融..."
             },
             {
-              "title": "美国国家安全局紧急出手，OpenAI、Anthropic据报已暂停密码学研究",
-              "link": "https://www.mittrchina.com/news/detail/17344",
-              "pubDate": "2026-12-07T02:08:54",
-              "description": "当地时间 12 月 6 日，路透社援引两名知情人士的消息称，美国国家安全局（NSA）正在考虑对 AI 公司开展的密码学研究实施广泛限制。据报道，OpenAI、Anthropic 和谷歌已经应 NSA 的要求暂停相关研究。过去一周，围绕 AI 密码学突破的消息接连传出。12 月 2 日，美国政府发出紧急预警，苹果、谷歌、微软、Meta 等九家科技企业随后联合呼吁加快向后量子密码迁移。12 月 5 日，OpenAI 和 Anthropic 又罕见地单独发布了一份联合声明，首次就此前未公开的密码学研究成果作出说明。不过，在如何应对 AI 带来的密码学风险这一问题上，两家公司似乎与美国政府产生了..."
+              "title": "洗一次澡的水，够和AI聊上半个世纪？",
+              "link": "https://www.mittrchina.com/news/detail/17379",
+              "pubDate": "2026-12-13T07:17:55",
+              "description": "让 ChatGPT 写一封邮件，要消耗多少水？2024 年，《华盛顿邮报》与美国加州大学河滨分校的研究人员曾经根据这个问题算过一笔账。他们发现，让 GPT-4 写一封 100 词的邮件，大约需要消耗一瓶水（500 毫升）。但就在两年后，OpenAI 给出了一个小得多的数字。近日，OpenAI 发布了一份关于 AI 推理阶段水电消耗的研究报告。按照单次请求的数据中心现场耗水量中位数计算，同样一瓶 500 毫升的水，如今足够处理约 25 万次 AI 请求；而洗一次澡用掉的 60 升水，则足够处理约 3000 万次请求。即便不分昼夜，每分钟向 AI 发送一条消息，也足以持续半个多世纪。奇怪的是..."
             },
             {
-              "title": "谷歌将近2.8万篇论文转成形式化代码，覆盖20余年数学与计算机研究，上千篇被AI“证伪”",
-              "link": "https://www.mittrchina.com/news/detail/17343",
-              "pubDate": "2026-12-06T13:03:48",
-              "description": "近日，谷歌 DeepMind 借助自动化代码同步工具，在 GitHub 上线了一个名为 Formal Papers 的开源项目。项目包含 1 个核心共享库和 42 个按年份排列的代码仓库，初始版本收录了近 2.8 万篇（27,939 篇）数学与计算机科学论文的 Lean 4 形式化代码。这批代码由谷歌旗下大模型 Gemini 4 自动生成，其批量读取了近二十年的公开学术论文，将其中的核心定义、引理与定理逐条改写为程序代码，再交给计算机自动核验每一步推导是否严密。项目上线后，很快在引起讨论。不少开发者将其视为科学研究基础设施的重要一步，认为它为机器推理搭建了可复用的标准定理库。但也有研究者..."
+              "title": "黎曼猜想再迎新证明？OpenAI公布12篇数学论文，涉及abc猜想等多个数论重大难题",
+              "link": "https://www.mittrchina.com/news/detail/17377",
+              "pubDate": "2026-12-13T07:09:49",
+              "description": "近一个月前，Anthropic 数学家 Levent Alpöge 宣布，他借助 Claude 完成了经典黎曼猜想及针对 Dirichlet L 函数的广义黎曼猜想的证明，引发数学界广泛关注。如今，OpenAI 也公布了自己的证明方法。12 月 12 日，OpenAI 在 GitHub 上更新了其数学研究仓库，公布了 12 篇新的研究论文，涉及多个长期未解的数学难题。其中包括揭示圆周率 π 与自然常数 e 代数关系的 Schanuel 猜想、探讨整数加法与质因数分解之间联系的 abc 猜想，以及适用于所有数域 Dedekind ζ 函数的扩展黎曼猜想。其中，abc 猜想的证明论文为 82..."
             },
             {
-              "title": "他们把废水泥丢进微波炉，20秒烧出新材料，已成立公司推进商业化",
-              "link": "https://www.mittrchina.com/news/detail/17342",
-              "pubDate": "2026-12-06T10:01:21",
-              "description": "我们都知道，微波炉里不能放金属叉子，也不能放两颗紧挨的葡萄：前者导电，电荷会在金属尖端聚集、冒出火花，葡萄则会在微波下形成共振，最终点燃接触点。但在近期发表于《自然》（Nature）的一项研究中，加州大学伯克利分校（UC Berkeley）和斯坦福大学（Stanford University）的环境工程与材料科学团队却反过来利用这个现象，他们把混有碳纤维的水泥原料放进微波炉“叮”上 20 秒，就做出了与普通商用产品无异的水泥。有趣的是，科学家研发这套装置的目的并非造出更多新的水泥，而是高效地利用废弃水泥，并以此缓解传统生产方式碳排放过多对环境造成的影响。为了让这项技术转化落地，团队核心成..."
+              "title": "批量制备自体干细胞，哈佛博士用激光和AI解决再生医学量产难题",
+              "link": "https://www.mittrchina.com/news/detail/17376",
+              "pubDate": "2026-12-12T12:12:16",
+              "description": "从帕金森病中逐渐凋亡的多巴胺能神经元，到心肌梗死后难以再生的心肌组织，许多退行性疾病与器质性损伤，理论上都能通过细胞替代疗法得以缓解乃至逆转：将体外培育的健康功能细胞移植到患者体内，以替代已经坏死或丧失功能的原有细胞。这些健康细胞从何而来？2006 年，日本生物学家山中伸弥主导的一项研究证实，成熟的体细胞可以被重新编程为诱导多能干细胞（iPSC），进而分化为各类功能细胞。这一发现让山中伸弥获得 2012 年诺贝尔生理学或医学奖，也为体外按需培育移植细胞打开了空间。不过，培养一份临床级自体细胞，需要经验丰富的实验人员耗时数月手工筛查，不仅批次质量不稳定，单人成本更是高达数十万美元。因此二十..."
             },
             {
-              "title": "他们用脑机接口把鸽子变成了“无人机”，还跑起了航拍商单",
-              "link": "https://www.mittrchina.com/news/detail/17340",
-              "pubDate": "2026-12-05T10:13:10",
-              "description": "从古代的飞鸽传书，到战争年代的军事通信，凭借出色的导航能力和归巢本能，鸽子为人类送了上千年的信。如今，一家俄罗斯科技公司又给鸽子找了个新工作：航拍。11 月 25 日，俄罗斯神经科技公司 Neiry 宣布启动生物无人机（Biodrone）的商业试运营，正式接受航拍订单，每平方公里收费 30 万卢布起。但让鸽子从事航拍工作，不只是给它们装上摄像头那么简单。为了将一只只活生生的鸽子变成可远程操控的“无人机”，研究人员需要通过手术将电极植入鸽子的大脑，再为其配备摄像头、通信和定位设备，就能够远程引导鸽子飞行，并获取沿途的影像。据 Neiry 介绍，这是全球首个进入商业试运营阶段的生物无人机服务..."
+              "title": "一滴血15分钟检出早期肺癌信号，西湖大学团队研发新型生物传感器，未来或可家用",
+              "link": "https://www.mittrchina.com/news/detail/17375",
+              "pubDate": "2026-12-12T12:08:25",
+              "description": "本文是专业学术论文解读，不做医疗建议。一滴血能否帮助识别疾病的早期风险？西湖大学研究员文燎勇团队希望从个人健康管理切入，开发便携式分子检测产品，并进一步探索癌症早筛等医疗应用。要走到这一步，团队首先要解决一个问题：怎样让一台握在手里的设备，也能读出血清中微弱的分子信号？在团队的实验中，一枚 LED 照亮芯片，一个光电探测器记录光强。这套手持装置检测到了极低浓度的肺癌相关外泌体囊泡，关键在于芯片表面高低错落的纳米结构。这些结构使两种光学共振发生强耦合。囊泡与芯片结合引起的微小折射率变化，会改变光向外辐射的速率，产生可直接读取的光强变化。这项由西湖大学联合厦门大学等单位完成的研究于不久前发表..."
             },
             {
-              "title": "华人学者参与打造晶圆级光子芯片，逼近99%量子效率",
-              "link": "https://www.mittrchina.com/news/detail/17339",
-              "pubDate": "2026-12-05T10:04:18",
-              "description": "12 月 2 日，一支汇聚了顶尖学者与产业界老兵的研发团队，在量子光子学领域交出了一份新答卷，攻克了 III-V 族材料与氮化硅异质集成的世界级难题。他们成功研发了晶圆级 III-V 族和氮化硅异质集成光子平台，该技术结合了前者发光能力强与后者光损耗极低的特点，攻克了层间耦合难题，实现了极高量子效率的单光子探测和纠缠光源，为量子计算与量子通信的大规模量产提供了核心硬件基础。当天，《自然》杂志刊发了这项由美国加州大学圣塔芭芭拉分校（UCSB）与美国先进光子集成系统制造商 Nexus Photonics 公司联合完成的研究成果。论文的通讯作者是 UCSB 教授 Galan Moody，而共同..."
+              "title": "徐丹飞、朱玉可和宋舒然联合重磅论文：机器人的下一个十年，从行动走向交互",
+              "link": "https://www.mittrchina.com/news/detail/17374",
+              "pubDate": "2026-12-12T04:38:25",
+              "description": "一条毛巾被机械手抓起，又从夹爪中滑落。旁边的人很快看出问题，捏住布角就能提起来。可这条简单经验，人却没有办法教给机器。画面出自论文配图，呈现的是作者眼中缺失的一环。机器人甲抓错毛巾后，人类的纠正无法直接进入模型，它也无法把随后学会的动作传给机器人乙。不同机器人又由各团队在不同机型与场所采集数据训练，学到的知识因而彼此隔离。2026 年 12 月 9 日，《Science Robotics》刊出观点文章《机器人学习，从行动的十年到交互的十年》。六位作者依次为佐治亚理工学院徐丹飞、得克萨斯大学奥斯汀分校朱玉可、斯坦福大学宋舒然、达姆施塔特工业大学 Georgia Chalvatzaki、加州..."
             },
             {
-              "title": "Gingko拿下自动化实验室大单，AI制药催生了一门新生意",
-              "link": "https://www.mittrchina.com/news/detail/17338",
-              "pubDate": "2026-12-05T05:14:01",
-              "description": "本文旨在传递生命科学和医疗健康产业最新讯息，不是治疗方案和投资建议。近日，制药巨头诺和诺德宣布，位于美国马萨诸塞州沃尔瑟姆（Waltham）的新研发中心正式启用。这座设施总投资 2.5 亿美元，面积约 20 万平方英尺，内部建有一座整合机器人、自动化、机器学习与 AI 的“未来实验室”（Lab of the Future）。按照公司的介绍，该实验室能够全天候运行实验，帮助加快科学探索、减少人为操作误差。消息公布后，合成生物学公司 Ginkgo Bioworks 的联合创始人兼 CEO Jason Kelly 第一时间在社交平台 X 上发帖祝贺，称“诺和诺德在将 AI 与自主实验室引入药物..."
+              "title": "把5万个AI模型变成训练数据，这家初创训练出新型基础模型",
+              "link": "https://www.mittrchina.com/news/detail/17373",
+              "pubDate": "2026-12-12T04:32:56",
+              "description": "一个多月前，麻省理工学院计算机科学与人工智能实验室（CSAIL）的一项研究曾在 AI 社区引发热议。研究人员让 GPT-6 Astra 直接修改 Qwen 的神经网络权重，仅调整了 0.016% 的参数，就让后者的数学测试成绩提高了约 6 倍。这项被称为“权重空间编程”（Weight-Space Programming）的研究，一度被视为 AI 实现递归自我改进（RSI）的突破口。但正如我们此前报道的，Astra 主要修复了 Qwen 已有的推理循环问题，尚未证明能够通过直接修改权重赋予模型新的能力。此外，让通用大模型处理海量神经网络参数的计算开销极高。仅在一次针对 8 亿参数语言模型的..."
             },
             {
-              "title": "美国政府突发预警、九大科技巨头罕见联署：AI正在终结互联网的“十年换锁期”",
-              "link": "https://www.mittrchina.com/news/detail/17337",
-              "pubDate": "2026-12-04T11:12:23",
-              "description": "过去很长一段时间里，网络安全界和加密货币市场防的都是量子计算机。直到最近，能破解现行加密的实用量子计算机问世还遥遥无期，AI 却先把“换锁”的倒计时拨快了。当地时间 12 月 2 日，美国国家安全局（NSA）突发紧急公告，催促国家安全系统立刻加快向后量子密码迁移。公告称，近期有前沿 AI 公司向美国政府闭门通报了影响现行加密安全的新发现，加上原有的量子计算隐患，保护敏感信息的密码系统已经面临重大威胁。苹果、谷歌、微软、Meta、OpenAI 和 Anthropic 等九家美国科技企业很快联合发声，表态支持美方最新指引。消息传开后，比特币市场单日大跌超过 14%。（来源：Anthropic..."
+              "title": "AI还没攻破密码，人类先陷入了一场信任危机",
+              "link": "https://www.mittrchina.com/news/detail/17372",
+              "pubDate": "2026-12-11T08:24:09",
+              "description": "（来源：麻省理工科技评论）密码学利用极其复杂的数学问题，为银行账户信息、国家机密等敏感数据筑起一道安全屏障。当它正常发挥作用时，人们很少会听到有关它的消息。但上周，密码学似乎成了整个 AI 行业都在讨论的话题。一系列由 AI 推动的密码学突破，为 AI 行业领袖长期以来警告的危机提供了一次预演：当 AI 威胁到某项我们所有人都赖以生存的技术时，科技行业和美国政府能否有效地与公众沟通？就危机演练而言，这一次的表现堪称灾难。而麻省理工学院计算机科学教授维诺德·瓦伊昆塔纳坦（Vinod Vaikuntanathan）亲眼目睹了整个过程。事情始于今年 11 月。当时，他在麻省理工学院主持了一场闭..."
             }
           ]
         },
@@ -541,6 +541,60 @@
           "name": "Gartner",
           "url": "https://rss.diffbot.com/atom?url=https://www.gartner.com/en/newsroom/archive",
           "entries": [
+            {
+              "title": "Gartner Says AI Infrastructure Shortages Will Force Enterprises to Rethink Where and How Workloads Are Deployed",
+              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-12-17-gartner-says-ai-infrastructure-shortages-will-force-enterprises-to-rethink-where-and-how-workloads-are-deployed",
+              "pubDate": "2026-12-17T00:00:00",
+              "description": "Gartner Says AI Infrastructure Shortages Will Force Enterprises to Rethink Where and How Workloads Are Deployed"
+            },
+            {
+              "title": "Gartner Survey Finds Only 24% of Executives Say Their C-Suite Shares Accountability for Technology Workforce Enablement Outcomes",
+              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-12-16-gartner-survey-finds-only-24-percent-of-executives-say-their-c-suite-shares-accountability-for-technology-workforce-enablement-outcomes",
+              "pubDate": "2026-12-16T00:00:00",
+              "description": "Gartner Survey Finds Only 24% of Executives Say Their C-Suite Shares Accountability for Technology Workforce Enablement Outcomes"
+            },
+            {
+              "title": "Gartner Says CFOs Must Rebuild the Board of Directors’ Confidence in AI and Technology Investments",
+              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-12-15-gartner-says-cfos-must-rebuild-bod-confidence",
+              "pubDate": "2026-12-15T00:00:00",
+              "description": "Gartner Says CFOs Must Rebuild the Board of Directors’ Confidence in AI and Technology Investments"
+            },
+            {
+              "title": "Gartner Says Rising Geopolitical Risks Threaten Long-Term Warehouse Robotics Investments",
+              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-12-15-gartner-says-rising-geopolitical-risks-threaten-long-term-warehouse-robotics-investments",
+              "pubDate": "2026-12-15T00:00:00",
+              "description": "Gartner Says Rising Geopolitical Risks Threaten Long-Term Warehouse Robotics Investments"
+            },
+            {
+              "title": "Gartner Analyzes AI Capabilities of the World’s Most Influential AI Frontier Model Vendors",
+              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-12-15-gartner-analyzes-ai-capabilities-of-the-worlds-most-influential-ai-frontier-model-vendors",
+              "pubDate": "2026-12-15T00:00:00",
+              "description": "Gartner Analyzes AI Capabilities of the World’s Most Influential AI Frontier Model Vendors"
+            },
+            {
+              "title": "Gartner Survey Finds Only 30% of CMOs Achieve Expected Returns from AI Investments",
+              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-12-15-gartner-survey-finds-only-30-percent-of-cmos-achieve-expected-returns-from-ai-investments",
+              "pubDate": "2026-12-15T00:00:00",
+              "description": "Gartner Survey Finds Only 30% of CMOs Achieve Expected Returns from AI Investments"
+            },
+            {
+              "title": "Gartner Says CHROs Need to Rebuild HR's Value in the AI Era",
+              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-12-14-gartner-says-chros-need-to-rebuild-hrs-value-in-the-ai-era",
+              "pubDate": "2026-12-14T00:00:00",
+              "description": "Gartner Says CHROs Need to Rebuild HR's Value in the AI Era"
+            },
+            {
+              "title": "Gartner Survey Finds Only 41% of Organizations Have a Formal AI Governance Framework",
+              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-12-14-gartner-survey-finds-only-41-percent-of-organizations-have-a-formal-ai-governance-framework",
+              "pubDate": "2026-12-14T00:00:00",
+              "description": "Gartner Survey Finds Only 41% of Organizations Have a Formal AI Governance Framework"
+            },
+            {
+              "title": "Gartner Predicts 25% of Customers Will Use Personal AI to Initiate Service Issues by 2028",
+              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-12-14-gartner-predicts-25-percent-of-customers-will-use-personal-ai-to-initiate-service-issues-by-2028",
+              "pubDate": "2026-12-14T00:00:00",
+              "description": "Gartner Predicts 25% of Customers Will Use Personal AI to Initiate Service Issues by 2028"
+            },
             {
               "title": "Gartner IT Infrastructure, Operations & Cloud Strategies Conference 2026 Las Vegas: Day 3 Highlights",
               "link": "https://www.gartner.com/en/newsroom/2026-12-10-gartner-it-infrastructure-operations-and-cloud-strategies-conference-2026-las-vegas-day-3-highlights",
@@ -558,60 +612,6 @@
               "link": "https://www.gartner.com/en/newsroom/press-releases/2026-12-09-gartner-says-cloud-erp-applications-will-automate-80-percent-of-transactional-finance-tasks-by-2030",
               "pubDate": "2026-12-09T00:00:00",
               "description": "Gartner Says Cloud ERP Applications Will Automate 80% of Transactional Finance Tasks by 2030"
-            },
-            {
-              "title": "Gartner Forecasts Smart Robotics Revenue to Total $54 Billion in 2027",
-              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-12-9-gartner-forecasts-smart-robotics-revenue-to-total-us-dollars-54-billion-in-2027",
-              "pubDate": "2026-12-09T00:00:00",
-              "description": "Gartner Forecasts Smart Robotics Revenue to Total $54 Billion in 2027"
-            },
-            {
-              "title": "Gartner Identifies Seven AI Themes Every Chief Sales Officer Must Navigate",
-              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-12-09-gartner-identifies-seven-ai-themes-every-chief-sales-officer-must-navigate",
-              "pubDate": "2026-12-09T00:00:00",
-              "description": "Gartner Identifies Seven AI Themes Every Chief Sales Officer Must Navigate"
-            },
-            {
-              "title": "Gartner Says 35% of Organizations Remain Locked in the AI Pilot Phase",
-              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-12-08-gartner-says-35-percent-of-organizations-remain-locked-in-the-ai-pilot-phase",
-              "pubDate": "2026-12-08T00:00:00",
-              "description": "Gartner Says 35% of Organizations Remain Locked in the AI Pilot Phase"
-            },
-            {
-              "title": "Gartner IT Infrastructure, Operations & Cloud Strategies Conference 2026 Las Vegas: Day 1 Highlights",
-              "link": "https://www.gartner.com/en/newsroom/2026-12-08-gartner-it-infrastructure-operations-and-cloud-strategies-conference-2026-las-vegas-day-1-highlights",
-              "pubDate": "2026-12-08T00:00:00",
-              "description": "Gartner IT Infrastructure, Operations & Cloud Strategies Conference 2026 Las Vegas: Day 1 Highlights"
-            },
-            {
-              "title": "Gartner Survey Finds 74% of Chief Sales Officers Say Buyers Receive Inconsistent Value Propositions Across Commercial Touchpoints",
-              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-12-03-gartner--survey-finds-74-percent-of-chief-sales-officers-say-buyers-receive-inconsistent-value-propositions-across-commercial-touchpoints",
-              "pubDate": "2026-12-03T00:00:00",
-              "description": "Gartner Survey Finds 74% of Chief Sales Officers Say Buyers Receive Inconsistent Value Propositions Across Commercial Touchpoints"
-            },
-            {
-              "title": "Gartner Survey Finds Cost Is Where AI Delivers the Least Value for Chief Procurement Officers",
-              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-12-01-gartner-survey-finds-cost-is-where-ai-delivers-the-least-value-for-chief-procurement-officers",
-              "pubDate": "2026-12-01T00:00:00",
-              "description": "Gartner Survey Finds Cost Is Where AI Delivers the Least Value for Chief Procurement Officers"
-            },
-            {
-              "title": "Gartner Marketing Survey Finds Millennials Have Surpassed Gen Z in Regular GenAI Usage",
-              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-12-01-gartner--marketing-survey-finds-millennials-have-surpassed-gen-z-in-regular-ai-usage",
-              "pubDate": "2026-12-01T00:00:00",
-              "description": "Gartner Marketing Survey Finds Millennials Have Surpassed Gen Z in Regular GenAI Usage"
-            },
-            {
-              "title": "Gartner Says Enterprises Risk Undermining AI Returns Through Early SG&A Cuts",
-              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-30-gartner-says-enterprises-risk-undermining",
-              "pubDate": "2026-11-30T00:00:00",
-              "description": "Gartner Says Enterprises Risk Undermining AI Returns Through Early SG&A Cuts"
-            },
-            {
-              "title": "Gartner HR Research Reveals Organizations Must Build Directional Career Paths, Not Step-by-Step Career Paths",
-              "link": "https://www.gartner.com/en/newsroom/press-releases/2026-11-30-gartner-hr-research-reveals-organizations-must-build-directional-career-paths-not-step-by-step-career-paths",
-              "pubDate": "2026-11-30T00:00:00",
-              "description": "Gartner HR Research Reveals Organizations Must Build Directional Career Paths, Not Step-by-Step Career Paths"
             }
           ]
         }
@@ -625,124 +625,124 @@
           "url": "https://www.cas.cn/rss1/rss_kyjz/rss.xml",
           "entries": [
             {
-              "title": "科研团队基于LAMOST重构银河系三维尘埃图景",
-              "link": "https://www.cas.cn/syky/202612/t20261211_5126308.shtml",
+              "title": "研究揭示光合能量溢出模块的结构与组装机制",
+              "link": "https://www.cas.cn/syky/202612/t20261217_5126640.shtml",
               "pubDate": null,
-              "description": "人们常认为横贯苍穹的银河是一条平缓舒展的星河，而弥漫其间的尘埃里，却藏着另一番波澜壮阔的景象。日前，中国科学院国家天文台联合北京师范大学、云南大学等单位，基于国家重大科技基础设施郭守敬望远镜（LAMOST）和欧空局盖亚空间望远镜（Gaia）巡天观测数据，重构了银河系高精度三维尘埃消光图，并在距太阳4kpc范围内识别出30个突破银盘的开放超泡。大质量恒星演化过程持续释放星风，并在生命末期发生超新星爆发，不断扰动、推挤星际气体和尘埃，吹出一座座连绵的超泡空腔结构。这些超泡形态多样，是银河系银盘与银晕之间物质交换与能量传输的重要通道。尘埃本身不发光，要看清隐匿于群星之间的星际尘埃并非易事。当遥..."
+              "description": "近日，中国科学院植物研究所与合作者成功解析了嗜热蓝藻、莱茵衣藻和挪威云杉三种代表性光合生物中光系统I-光系统II（PSI-PSII）超大复合体的结构，首次系统揭示了从原核蓝藻到真核绿藻及陆生植物中PSI-PSII的多样性组装机制，并阐明了两个光系统之间潜在的激发能溢出传递途径。在放氧光合生物的类囊体膜上，PSI和PSII是负责光能转化的核心色素蛋白复合体。为了适应复杂多变的光照环境，光合生物进化出了“能量溢出”这一重要的光适应机制。该机制通过形成PSI-PSII超大复合体，动态调节激发能分配，从而维持两个光系统之间的能量平衡。然而，PSI-PSII超大复合体的精细三维结构、不同物种间的组..."
             },
             {
-              "title": "科研人员开发出可用于睡眠呼吸暂停预筛查柔性呼吸监测平台",
-              "link": "https://www.cas.cn/syky/202612/t20261210_5126093.shtml",
+              "title": "超导单光子探测取得突破",
+              "link": "https://www.cas.cn/syky/202612/t20261217_5126638.shtml",
               "pubDate": null,
-              "description": "阻塞性睡眠呼吸暂停综合征是一种常见的睡眠呼吸障碍，若长期未得到有效识别和干预，可能增加心脑血管疾病等健康风险。目前，临床诊断主要依靠多导睡眠监测，该技术设备复杂、检测成本较高，且需要专业机构和人员支撑。因此，开发低成本、无创、便携的呼吸监测技术，是推进家庭长期监测与早期风险筛查的重要方向。近日，中国科学院大连化学物理研究所开发了一种兼具高拉伸性与超低应变检测限的生物杂化导电水凝胶，并将其与医用口罩、蓝牙无线传输模块集成，构建了柔性呼吸监测平台。该平台能够捕获呼吸引起的细微形变及鼾声相关振动，有望为资源有限场景下的家庭呼吸健康监测和睡眠呼吸异常初步风险筛查提供新的技术路径。针对导电水凝胶难..."
+              "description": "单光子探测器是量子通信、光量子计算、深空激光通信等前沿科技领域的核心器件，其探测效率、计数速率及时间精度是决定相关系统性能的关键指标。随着光量子信息技术向高速率、大规模和高复杂度方向发展，如何在保持高探测效率的同时，大幅提升单光子探测速率，已成为制约相关技术发展的重要瓶颈。超导纳米线单光子探测器具有探测效率高、时间精度高、噪声低等突出优势，是目前最具潜力的高性能单光子探测技术之一。然而，受光子响应后超导态恢复动力学的限制，单个超导纳米线探测器的计数能力存在物理瓶颈。近日，中国科学院上海微系统与信息技术研究所联合上海技术物理研究所等，在大规模高速超导单光子探测技术领域取得突破。研究团队通过..."
             },
             {
-              "title": "高性能二维p型晶体管研究取得进展",
-              "link": "https://www.cas.cn/syky/202612/t20261207_5125768.shtml",
+              "title": "二氧化碳加氢制多碳醇研究获进展",
+              "link": "https://www.cas.cn/syky/202612/t20261218_5126686.shtml",
               "pubDate": null,
-              "description": "二维半导体凭借表面无悬键、原子级厚度下能保持高载流子迁移率等特点，成为解决传统晶体管短沟道效应的重要候选材料。典型p型二维半导体普遍存在本征载流子浓度低的问题，限制了晶体管器件性能的提升。传统元素掺杂方法在三维半导体中得到广泛应用，但二维材料的原子级厚度限制了掺杂原子的引入空间，基于浮栅、电解质栅等方式的静电掺杂为提高二维半导体载流子浓度提供了新的途径。因此，如何有效提升二维p型半导体的空穴浓度，已成为发展高性能p型二维晶体管亟待解决的关键难题。近日，中国科学院金属研究所提出基于范德华异质结的半导体诱导带隙态掺杂策略，利用二维Bi2Se3/WSe2异质结的层间轨道杂化效应，实现了二维p型..."
+              "description": "多碳醇是绿色清洁燃料与高值化学品，也是制备可持续航空煤油的关键平台化合物。依托绿氢实现二氧化碳加氢资源化制备多碳醇，有助于降低化石资源依赖。然而，该反应网络高度复杂，涉及C–O键解离与非解离活化、含氧中间体向碳链插入、C–C偶联驱动碳链增长等基元过程，要求催化剂兼具C–O键解离与非解离活化能力，并在纳米尺度构筑高密度、强协同的双活性位界面。因此，高效催化剂的理性设计仍面临挑战。近日，中国科学院上海高等研究院科研团队提出在简单FeK体系中调控活性界面、解析催化机制新思路。以往认知中，FeK催化剂主要用于生成烃类。该研究首次证实，引入微量K助剂可明显提升铁基催化剂的多碳醇合成性能。多尺度表征..."
             },
             {
-              "title": "研究揭示浮游植物对二氧化碳升高响应及其对海洋碳封存的贡献",
-              "link": "https://www.cas.cn/syky/202612/t20261203_5125597.shtml",
+              "title": "研究揭示橡胶草天然橡胶高积累的调控基础",
+              "link": "https://www.cas.cn/syky/202612/t20261208_5125879.shtml",
               "pubDate": null,
-              "description": "浮游植物作为连接大气CO2与海洋生物碳循环的关键环节，通过光合作用吸收海水中的无机碳并转化为有机碳，在调控海洋碳循环与碳封存过程中发挥重要作用。浮游植物固定的有机碳去向并不单一，会被分配至不同碳库。这些有机碳组分具有不同的物理化学性质和微生物可利用性，可通过颗粒聚集沉降、微生物利用与转化等过程，分别参与生物碳泵和微生物碳泵驱动的海洋碳封存。近日，中国科学院华南植物园科研团队选取分属6大分类类群的12株代表性海洋浮游植物，开展不同CO2浓度下的无菌培养实验，系统探究了大气CO2升高对浮游植物碳分配策略及有机碳归趋的影响。结果表明，CO2升高促使多数浮游植物类群将更多固定碳分配至残余颗粒态有..."
+              "description": "菊科蒲公英属植物橡胶草（Taraxacum kok-saghyz）能够在根部积累天然橡胶，是一种具有开发潜力的温带产胶植物。近日，中国科学院遗传与发育生物学研究所等提出了高天然橡胶积累涉及发育、代谢及橡胶粒子相关功能模块协同调控的模型。研究团队构建了橡胶草高质量单倍型分辨率基因组，并整合254份材料群体重测序数据、不同组织转录组及染色质开放性数据，建立了连接遗传变异、基因调控与橡胶表型的研究体系。通过酵母双杂交和荧光素酶互补实验，研究团队检测到部分甲羟戊酸途径酶与橡胶粒子相关蛋白之间存在相互作用。研究将发育调控与橡胶合成相关基因的转录调控联系起来，为通过协调根系生长与橡胶积累、开展遗传改..."
             },
             {
-              "title": "病理生存模型研究取得进展",
-              "link": "https://www.cas.cn/syky/202612/t20261208_5125875.shtml",
+              "title": "混合整数规划求解研究获进展",
+              "link": "https://www.cas.cn/syky/202612/t20261215_5126523.shtml",
               "pubDate": null,
-              "description": "病理生存模型通过分析癌症患者的组织病理切片图像，预测生存风险与预后结局，为临床风险分层和个体化治疗决策提供重要依据。但是，现有基于多示例学习的病理生存模型通常假设组织形态学的预后价值不随随访时间变化，难以刻画驱动短期进展与长期生存的组织学证据差异。近日，中国科学院计算机网络信息中心依托“东方”超级计算系统，提出一面向全切片病理图像的时间感知动态令牌学习框架（SurvTime-Token）。该框架引入与临床随访区间相关的可学习时间查询令牌，通过交叉注意力机制动态检索各时间窗口对应的病理特征，并联合优化连续时间Cox风险排序、离散时间风险估计及肿瘤分期辅助预测任务。这项研究突破了传统弱监督生..."
+              "description": "近日，中国科学院软件研究所研究团队在混合整数规划（MIP）的并行求解和自动求解器设计方面取得进展。研究团队提出非对称协同搜索框架，将持续寻优与多样化探索相结合。该框架建立了统一的搜索进展评价机制，使不同搜索过程在共享信息的基础上形成互补。在此基础上，团队提出了基于求解进展的自适应引导策略，引导搜索向有潜力的区域深入，并在搜索进展放缓时加强全局探索，实现搜索深度与广度的动态平衡。团队在国际标准测试库MIPLIB 2017的298个困难算例上，将并行Local-MIP与四款主流求解器进行比较。以10秒内取得最好可行解的算例数为指标，并行Local-MIP在全部七种线程配置下均位居前两名，其中..."
             },
             {
-              "title": "磁鞘高速流驱动磁场重联的全粒子模拟研究获进展",
-              "link": "https://www.cas.cn/syky/202612/t20261210_5126083.shtml",
+              "title": "气候变暖驱动土壤有机碳组分重组机制研究取得进展",
+              "link": "https://www.cas.cn/syky/202612/t20261207_5125761.shtml",
               "pubDate": null,
-              "description": "近日，中国科学院国家空间科学中心联合中国科学技术大学等采用全粒子模拟方法，研究了平行激波下游高速流的形成及其驱动磁场重联的多尺度过程。无碰撞激波、磁重联和等离子体湍动是能量转换和粒子加速的三类重要物理过程。地球弓激波及其下游磁鞘是天然实验场。磁鞘高速流携带大量动量和能量，团队已发现高速流驱动磁场重联的证据，但从激波上游扰动到下游高速流形成、磁重联及电子增能的完整演化机理，仍缺乏直接证据。此次研究发现，前兆区超低频波与不断自重构的激波面相互作用，其中的高动压结构穿过激波形成高速流。高速流在前缘驱动弓形波，并通过持续压缩形成薄电流片、触发磁场重联。全粒子模拟揭示了从激波上游到下游的瞬态结构形..."
+              "description": "气候变暖究竟仅改变土壤有机碳库的总量，还是会进一步重塑其内部组分构成，是当前土壤碳循环研究亟待回答的重要科学问题。以往研究主要关注气候变暖引起的土壤有机碳总量变化，针对不同有机碳组分的响应差异及其调控机制，仍缺乏全球尺度的系统性认识。近日，中国科学院武汉植物园研究团队基于全球野外增温控制实验数据，系统评估了气候变暖对矿物结合态有机碳（MAOC）和颗粒态有机碳（POC）的影响，识别出驱动土壤有机碳组分变化的关键因素，并预测了不同增温情景下土壤有机碳组分的变化趋势。研究发现，实验增温对土壤有机碳总量的影响相对较小，但不同碳组分呈现出明显不同的响应，MAOC小幅上升，而POC则有所减少。进一步..."
             },
             {
-              "title": "科学家发现脂质介导的免疫杀伤新通路",
-              "link": "https://www.cas.cn/syky/202612/t20261210_5126094.shtml",
+              "title": "研究揭示辣椒疫霉菌抑制植物免疫策略",
+              "link": "https://www.cas.cn/syky/202612/t20261210_5126081.shtml",
               "pubDate": null,
-              "description": "近日，中国科学院分子细胞科学卓越创新中心与上海有机化学研究所合作揭示，磷脂酰乙醇胺（PE）是一类新型免疫杀伤因子，对肿瘤细胞和感染细胞具有广谱的杀伤能力。T细胞是机体抵御肿瘤与感染的主要力量，CD8+ T细胞主要负责免疫杀伤。已知的CD8+ T细胞杀伤通路均是通过蛋白分子介导。研究发现，在经典蛋白质杀伤因子缺失的条件下，CD8+ T细胞仍保留部分杀伤功能。脂质组学分析与功能实验显示，活化的CD8+ T细胞能够分泌具有杀伤活性的PE脂质。这类脂质对多种肿瘤细胞及病毒感染细胞均表现出杀伤作用。自然杀伤细胞也具有分泌PE脂质的能力，提示这一机制可能是杀伤性免疫细胞共有的作用方式。研究进一步表明..."
+              "description": "辣椒疫霉可侵染辣椒、番茄等多种作物。侵染过程中，疫霉菌向宿主细胞内分泌大量RXLR类效应子，干扰植物免疫系统，以促进侵染。以往研究主要聚焦效应子对病原相关分子模式触发免疫（PTI）的抑制作用，对效应子触发免疫（ETI）的关注相对不足。本氏烟草虽能识别辣椒疫霉的多种效应子，却仍是该病原菌感病宿主，说明宿主对效应子的识别并不必然带来有效抗性，提示存在其他病原菌效应子抑制ETI免疫反应的激活。近日，中国科学院微生物研究所等科研团队采用效应子组学筛选策略，鉴定出具有ETI免疫抑制活性的WY/LWY类效应子S224，为解析病原菌干扰植物ETI免疫提供了新视角。研究团队发现，辣椒疫霉RXLR效应子P..."
             },
             {
-              "title": "研究显示大模型能自发形成“情绪地图”",
-              "link": "https://www.cas.cn/syky/202612/t20261210_5126079.shtml",
+              "title": "科研人员研制出512阵元象限交错环阵光声断层成像系统",
+              "link": "https://www.cas.cn/syky/202612/t20261210_5126082.shtml",
               "pubDate": null,
-              "description": "面对一段视频时，AI能否像人类一样理解其中的情绪？近日，中国科学院自动化研究所等发现，多模态大语言模型无需任何情绪标签作监督，仅凭大规模相似性判断，就能自发形成一张“情绪地图”。这张地图既保留了人类熟悉的情绪类别，也呈现出情感强度的连续渐变，并与人脑观看同一批视频时的激活模式相似。以往研究多让大模型直接给视频打情绪标签或情感评分，容易使结果只局限在训练模型时出现过的标签。为探究大模型内在情绪表征规律，研究团队选取2180段可唤起不同情绪的短视频，让视觉语言多模态大模型观看视频，让纯语言大模型阅读视频对应的文字描述。实验中每轮呈现三段视频（或其文字描述），要求大模型选出引发情绪感受与另外两..."
+              "description": "近日，中国科学院苏州生物医学工程技术研究所研制出512阵元象限交错环阵光声断层成像系统（QIRA-PAT），提出声速自适应三维重建方法，并与合作者开展活体同系心脏移植成像研究，在同一平台上实现原位心脏与移植心脏的全身三维定位、血氧分布成像和搏动观测。该系统实现128至512个接收通道的灵活配置。实验表明，仅使用一组128阵元子阵，即可获得接近全阵列的三维成像质量，为降低系统通道需求提供了技术路径。团队开发的声速自适应三维重建方法，直接从光声数据中估计各截面的有效组织声速，并用于三维重建。仿体与活体实验表明，该方法可提高离焦区域沿扫描方向的分辨率，减少声学非均匀性引起的重建误差。该系统实现..."
             },
             {
-              "title": "中国空间站实现微重力环境生长高质量KBBF晶体",
-              "link": "https://www.cas.cn/syky/202612/t20261207_5125764.shtml",
+              "title": "抗生物被膜治疗研究取得进展",
+              "link": "https://www.cas.cn/syky/202612/t20261210_5126087.shtml",
               "pubDate": null,
-              "description": "近日，中国科学院理化技术研究所依托中国空间站，实现了深紫外非线性光学KBe2BO3F2（简称KBBF）晶体微重力环境助熔剂法生长，在短周期内成功获得高质量晶体。KBBF是一种深紫外非线性光学晶体，也是目前唯一实用化的深紫外非线性光学晶体，在深紫外光刻、光电子能谱等前沿领域不可或缺。受地面重力带来的溶液对流影响，该晶体存在极强c轴层状生长习性，易产生孪晶、位错等缺陷，尺寸与光学质量提升受限、地面生长周期长。此次空间站实验仅用140小时，就生长得到毫米级KBBF晶体，晶体ab面尺寸达7×7mm2，整体尺寸为地面匹配生长样品的2.5倍。样品表征证实，空间生长的晶体无孪晶、位错密度大幅降低，光学..."
+              "description": "细菌生物被膜是临床慢性与复发性感染的诱因，大部分难治性细菌感染与生物被膜形成相关，成为抗感染治疗失败的主要原因。学界多以“被动屏障”理论解释生物被膜耐药机制，而基于该理论开发的抗生物被膜策略面临深部穿透差、抗菌谱窄、临床转化效果有限等瓶颈。因此，亟需打破原有认知框架、发掘新型广谱治疗靶点。近期，中国科学院天津工业生物技术研究所等在细菌生物被膜耐药机制与治疗策略研究中取得进展。研究发现，大肠杆菌生物被膜可通过激活脂质生物合成核心代谢节点，启动两套能量依赖的主动空间防御程序抵御不同类别抗生素攻击。基于此，研究提出“代谢预适应”治疗策略，在小鼠伤口感染模型中实现约90%的细菌清除率，为革兰氏阴..."
             },
             {
-              "title": "研究开发出盐湖硅藻衍生储锂复合负极材料",
-              "link": "https://www.cas.cn/syky/202612/t20261208_5125881.shtml",
+              "title": "限域空间离子输运与界面效应研究获进展",
+              "link": "https://www.cas.cn/syky/202612/t20261215_5126525.shtml",
               "pubDate": null,
-              "description": "硅基负极材料被认为是下一代高能量密度锂离子电池的重要候选材料。然而，传统硅基材料在充放电过程中面临体积膨胀、界面失稳及电荷传输动力学受限等问题。盐湖硅藻天然具有的多级孔道结构，可为缓解材料体积变化、构建离子传输通道提供有利条件。近期，中国科学院青海盐湖研究所等研究团队以盐湖硅藻为原料，通过元素调控、热转化及界面工程相结合，在保留硅藻天然多级孔道结构的基础上，构筑了镁调控的多孔硅氧碳（Mg-SiOC）骨架，并在其表面原位生长平均粒径约为4.1nm的富氧空位氮掺杂二氧化锡纳米团簇，形成离子—电子协同传输异质网络，实现了盐湖硅藻由天然生物结构模板向兼具结构支撑、快速电荷传输与高效储锂功能的复合..."
+              "description": "电解液中固体表面通常会形成由界面电荷及其周围反离子构成的纳米尺度双电层。双电层的静电相互作用受到溶液中离子屏蔽效应限制，随距离增加呈指数衰减，在大于特征长度的尺度上变得微弱。但学界此前预言，当带电颗粒沿带电壁面平行运动时，流体运动诱导的离子分布变形，产生额外的法向排斥力，使颗粒受到指向远离壁面的长程升力，其作用范围远超特征长度。这种长程升力的物理机制尚未形成统一的理论描述，也缺乏直接的实验验证。近日，中国科学院福建物质结构研究所等在长程电黏性升力研究方面取得进展。研究通过原子力显微镜（AFM）实验，实现了长程电黏性升力的直接测量，并在此基础上发展了解析理论模型，揭示了非平衡态下带电粒子之..."
             },
             {
-              "title": "研究揭示宿主防御肽结合DNA调控免疫应答新机制",
-              "link": "https://www.cas.cn/syky/202611/t20261130_5125261.shtml",
+              "title": "研究揭示外周T细胞克隆选择的调控机制",
+              "link": "https://www.cas.cn/syky/202612/t20261211_5126324.shtml",
               "pubDate": null,
-              "description": "感染过程中，细菌受损或裂解释放的胞外DNA不仅是感染微环境中的重要组成部分，也是宿主感知病原体的重要信号。宿主防御肽作为先天免疫系统的重要效应分子，常富集于感染部位，并可与细菌来源的DNA发生相互作用。目前，学界对二者互作能否改变DNA的组织状态，进而影响局部免疫应答，仍缺乏系统性机制解析。近日，中国科学院烟台海岸带研究所等团队，以海蛇来源宿主防御肽Hc-CATH为模式分子，系统研究了该多肽结合细菌DNA后的结构变化及其免疫学效应。研究发现，宿主防御肽可重塑细菌DNA的物理组织状态，使原本游离分散的DNA组装为颗粒状聚集体，并延长相关信号在局部组织中的滞留时间。免疫学评估表明，该多肽-D..."
+              "description": "克隆选择理论是现代适应性免疫的核心理论基础。但在机体应对微生物感染等免疫应答过程中，外周T细胞克隆选择的调控机制尚不明晰，免疫应答多维度解析技术亟待突破。 近日，中国科学院生物物理研究所研发了可同步检测T细胞免疫识别与表观调控特征的新方法TAI-seq，实现了同一单细胞内转录组、染色质可及性与全长免疫受体库的同步检测。借助该方法对感染免疫应答全过程开展连续观测，研究团队揭示了染色质开放与基因转录表达的异步变化特征及T细胞受体（TCR）的选择规律，并结合TCR-pMHC力学特征分析，提出了感染免疫应答过程中外周T细胞克隆选择的调控机制与新模式。 研究团队将该技术应用于乙型肝炎病毒感染患者的..."
             },
             {
-              "title": "科研人员开发多刺激响应紫精超分子材料",
-              "link": "https://www.cas.cn/syky/202612/t20261208_5125884.shtml",
+              "title": "微量血浆肿瘤DNA多变异同步检测取得进展",
+              "link": "https://www.cas.cn/syky/202612/t20261207_5125766.shtml",
               "pubDate": null,
-              "description": "近期，中国科学院合肥物质科学研究院在多刺激响应光功能材料研究方面取得进展。研究人员通过取代基调控与主客体超分子限域相结合，构筑出兼具可逆变色与增强荧光的紫精复合材料，实现了可重写信息存储、多状态光学编码及机器辅助识别。研究合成五种具有不同外围取代基和反离子的紫精衍生物，筛选出对紫外光、热、氨气及pH变化均具有变色响应的紫精客体52+。研究进一步引入磺丁基醚-β-环糊精（SBE-β-CD）作为主体，构筑52+@SBE-β-CD超分子复合材料。研究显示，主客体限域能够调节紫精分子的堆积方式和激发态弛豫过程，抑制与聚集相关的非辐射衰减，在保留自由基相关变色活性的同时提高荧光效率。复合后，材料在..."
+              "description": "近日，中国科学院苏州生物医学工程技术研究所开发了AI解码多色荧光热力学编码平台（AI-MFTE），有望解决低丰度肿瘤DNA多类型变异同步检测的痛点。该技术基于自研实时数字核酸扩增平台，以多色荧光热动力学编码设计与AI辅助解码流程为核心，实现高灵敏的同步解析NSCLC相关多个基因中多个位点状态，并且该检测涵盖SNVs、indels、CNAs基因变异类型。实验显示，AI-MFTE可一次性覆盖EGFR、KRAS、BRAF、TP53、PIK3CA五大核心基因，实现25种位点状态同步检测。在非小细胞肺癌临床样本验证中，仅需0.5mL血浆，单次反应就能同步检出单核苷酸变异、插入缺失以及拷贝数变异，检..."
             },
             {
-              "title": "研究揭示新太古代海洋重钼之谜",
-              "link": "https://www.cas.cn/syky/202612/t20261203_5125595.shtml",
+              "title": "高性能双极性有机混合离子—电子混合导体研究取得进展",
+              "link": "https://www.cas.cn/syky/202612/t20261210_5126085.shtml",
               "pubDate": null,
-              "description": "地球早期海洋的氧化还原状态及其演化过程，是认识地球表层环境演变、生命起源与演化以及地球宜居性形成的重要科学问题。近日，中国科学院地质与地球物理研究所与合作者以华北克拉通新太古代多个条带状铁建造（BIF）为研究对象，开展了系统的岩相学、地球化学和钼同位素分析，利用新建的海洋钼循环质量平衡模型，探讨不同氧化还原环境下钼的源—汇过程及其同位素分馏效应。团队发现华北克拉通新太古代BIF具有明显变化的钼同位素组成。早期沉积成岩过程中形成的硫化物可能对钼的富集与同位素分馏产生影响。研究认为，新太古代海洋中广泛发生的BIF沉淀，可能是形成重钼同位素储库的重要机制。其中，厌氧微生物可能通过促进二价铁氧化..."
+              "description": "有机电化学晶体管因高跨导、低工作电压及较好的生物相容性而备受关注，以往研究多集中在p型材料，n型和双极性材料发展相对滞后。要实现高效的n型传输，需要深LUMO能级的缺电子共轭骨架，以支持电化学还原。但摄取和传输离子所必需的寡聚乙二醇（OEG）侧链具有给电子性质，会抵消骨架的电子缺乏特性，导致LUMO能级上移，破坏电子传输通道。因此，如何在保证离子摄取能力的同时维持足够的缺电子特性，是制约双极性有机离子—电子混合导体（OMIECs）发展的关键科学问题。近日，中国科学院化学研究所科研团队针对当前OMIECs缺乏高性能n型和均衡双极性材料的挑战，提出“三受体骨架”策略，用于构筑高性能双极性混合..."
             },
             {
-              "title": "上转换发光探针超灵敏检测HIV抗原研究获进展",
-              "link": "https://www.cas.cn/syky/202612/t20261204_5125649.shtml",
+              "title": "激光驱动软组织边界增强质子成像研究获进展",
+              "link": "https://www.cas.cn/syky/202612/t20261214_5126406.shtml",
               "pubDate": null,
-              "description": "获得性免疫缺陷综合征是人类免疫缺陷病毒（HIV）引起的传染性疾病。HIV感染的早期诊断对实现及时治疗干预以及开展二级预防具有重要意义。HIV-1 p24抗原作为HIV感染早期的关键生物标志物，其高灵敏度检测对突破血清学窗口期识别早期感染病例尤为关键。然而，感染初期血清中HIV-1 p24抗原的浓度低，传统免疫检测方法由于信号放大能力有限且易受背景荧光干扰，难以实现对痕量HIV-1 p24抗原的高灵敏度和高可靠性检测。近日，中国科学院福建物质结构研究所提出基于界面态扰动三重态能量传递（TET）的新型信号转导策略，构建TET敏化上转换发光（UCL）免疫分析平台（TET-ULISA）。基于此平..."
+              "description": "近日，中国科学院上海光学精密机械研究所等科研团队在激光驱动软组织边界增强质子成像研究方面取得进展。该研究利用相对论强度拉盖尔–高斯（LG）激光与纳米级碳氢薄膜靶相互作用，获得了具有环形空间分布的质子束，实现了生物样品软组织边界的高对比度成像。依托上海光机所拍瓦飞秒激光装置，团队在1拍瓦激光束线上开展实验，利用32阶相位板将高斯激光转换为LG模式，经离轴抛物面镜聚焦后，激光峰值强度达到约1.79×1020W/cm2。随后，团队利用该激光与不同厚度的纳米级碳氢薄膜靶相互作用产生质子束，并通过下游放射变色胶片堆栈记录质子束的空间分布及成像信息。团队进一步选取甲虫作为生物样品，开展激光驱动质子成..."
             },
             {
-              "title": "共价有机框架膜设计及膜法冶金研究取得进展",
-              "link": "https://www.cas.cn/syky/202612/t20261207_5125765.shtml",
+              "title": "研究实现绝热级二氧化硅纳米气凝胶低成本脆性—柔性转变",
+              "link": "https://www.cas.cn/syky/202612/t20261210_5126091.shtml",
               "pubDate": null,
-              "description": "稀有离子的高效分离与回收关乎金属资源循环利用。传统膜分离技术往往依赖多级集成工艺，流程长、能耗高、回收率低。目前，亟待发展膜法冶金新技术及新原理，支撑稀有离子的高效回收。共价有机框架（COF）膜具有结构可设计、孔道有序等优势。但如何进行纳米孔道结构与功能一体化的设计以及大面积制备COF膜仍存在挑战。近日，中国科学院宁波材料技术与工程研究所提出羟基协同调控界面聚合策略，制备兼具高结晶与特异吸附特性的共价有机框架膜，实现铯、锶、铀三元离子一步分离。研究通过系统调控醛基单体上的羟基取代数量，结合多尺度结构表征与密度泛函理论计算，揭示了羟基在COF膜“结晶—功能”构筑过程中的主导作用。羟基调控反..."
+              "description": "硅气凝胶是一类具有较高比表面积的纳米孔结构新材料，市场潜力大，应用场景广泛。由于硅系材料本身固有的脆性，实际应用中通常依靠有机硅系原料进行改性，面临成本高、推广难等问题。但改用生物质纤维、玻璃纤维或弹性聚合物增韧的替代尝试，又存在效果差、成本高的短板。近日，中国科学院广州能源研究所科研团队利用静电纺丝方法，成功构建出一维柔性纳米二氧化硅纤维，并进一步制备出二维至三维的柔性硅气凝胶材料。研究证实，聚氧化物合成助剂可通过氢键与硅酸盐衍生二氧化硅溶胶相互作用，形成可纺前驱体溶液；经静电纺丝，可制备出形貌均匀的增韧硅基气凝胶新材料。该材料导热系数为0.024W/(m・K)-1，与常规高成本硅气凝..."
             },
             {
-              "title": "喀斯特关键带地下水补给与极端干旱响应研究取得进展",
-              "link": "https://www.cas.cn/syky/202612/t20261204_5125650.shtml",
+              "title": "射频负离子源反向正离子研究获进展",
+              "link": "https://www.cas.cn/syky/202612/t20261215_5126521.shtml",
               "pubDate": null,
-              "description": "喀斯特地下水赋存隐蔽、空间异质性强，是区域生态基流维持和旱期水资源保障的重要水源。近日，中国科学院亚热带农业生态研究所以广西环江木连喀斯特小流域典型岩土结构坡地和洼地地下水为研究对象，探索了喀斯特地下水补给、储存与干旱恢复过程机制。团队发现，地下水补给不仅取决于降雨量，更取决于降雨的强度和时间分配。地下径流是快速排泄还是被储存，主要取决于地下岩土结构。极端干旱进一步放大了不同地质背景之间的差异。研究指出，基岩出露区应加强地下水位和水质的高频监测，并配置分散式雨水收集和储存设施；土层覆盖区则应重点保护植被、土壤和风化基岩层，以维持地下水储存和旱季供水能力。地下水干旱监测预警还应综合考虑降雨..."
+              "description": "近日，中国科学院合肥物质科学研究院在射频负离子源反向正离子（BSPI）的产生机制、空间分布及热效应研究方面取得进展。在负离子束引出和加速过程中，高能负离子与背景气体发生碰撞产生正离子，这些正离子在加速电场作用下反向加速进入离子源并轰击离子源扩展室背板，造成局部热负荷和材料溅射，是制约射频负离子源高功率、长脉冲稳定运行的重要因素之一。研究团队依托聚变堆主机关键系统综合研究设施（CRAFT）负离子源实验平台，采用水流量热诊断系统，结合理论建模与热流固耦合数值模拟，研究了BSPI功率份额随关键运行参数的变化规律。研究发现，该份额随源充气压力的升高呈单调递增趋势，随束能量的增加则呈现先升后降的非..."
             },
             {
-              "title": "研究发现C/D snoRNP底物装载多重机制",
-              "link": "https://www.cas.cn/syky/202612/t20261208_5125878.shtml",
+              "title": "二氧化碳加氢制低碳烯烃研究取得进展",
+              "link": "https://www.cas.cn/syky/202612/t20261211_5126325.shtml",
               "pubDate": null,
-              "description": "核糖体RNA含有大量2′-O-甲基化修饰，该修饰主要由C/D型小核仁核糖核蛋白复合物（snoRNP）催化形成。C/D snoRNP通过向导snoRNA与底物碱基互补配对识别修饰位点。尽管这一底物识别原理早已明确，但该复合物在细胞内如何有效装载底物尚不明晰。 近日，中国科学院生物物理研究所研究团队以出芽酵母为研究对象，通过定点突变snoRNA的向导序列，改变其与底物的配对长度，检测对rRNA甲基化修饰的影响。实验发现，人工延长原本较短的配对双链，会抑制大部分位点的甲基化修饰，这为两步底物装载模型提供了体内实验证据。同时，缩短部分位点天然存在的长配对双链，同样会降低甲基化水平，表明这类长配对..."
+              "description": "低碳烯烃是重要的基础化工原料，广泛应用于合成橡胶、塑料及精细化学品等领域。同时，低碳烯烃经齐聚、加氢可制备可持续航空燃料。借助绿色氢气将CO2转化为低碳烯烃，不仅有助于相关行业实现碳达峰，还将为实现碳中和目标提供有力支撑。但目前，CO2加氢高效合成低碳烯烃仍面临较大挑战。近日，中国科学院上海高等研究院等科研团队在ZnZrOx中引入一系列非贵金属助剂，系统探究了金属助剂对ZnZrOx/SAPO-34双功能催化剂CO2加氢制低碳烯烃性能的调控规律。研究表明，金属氧化物的甲醇合成活性与双功能催化剂的低碳烯烃收率之间并非简单正相关。Cu掺杂可构筑高活性加氢位点，促进甲酸盐向甲氧基转化，但过高的加..."
             },
             {
-              "title": "膳食纤维跨代调控小型哺乳动物肠道菌群研究获进展",
-              "link": "https://www.cas.cn/syky/202612/t20261207_5125762.shtml",
+              "title": "微纳尺度复杂流体研究获进展",
+              "link": "https://www.cas.cn/syky/202612/t20261204_5125646.shtml",
               "pubDate": null,
-              "description": "膳食纤维是草食性动物核心的能量与营养来源，其对宿主肠道微生态的短期调控作用已得到广泛关注。长期、跨世代的膳食纤维干预如何重塑小型哺乳动物的肠道微生物，尚缺乏系统性的多代实验验证。中国科学院西北高原生物研究所研究团队以根田鼠为模型，开展了连续五个世代（F0至F4）的对照饲粮（C组）与高纤维饲粮（H组）饲喂实验，结合16S rRNA扩增子测序，系统揭示了膳食纤维在代际更替中对小型哺乳动物肠道微生物群落的调控规律。研究发现，高纤维并未显著改变根田鼠肠道菌群的全局α多样性，但改变了β多样性。在干预初期至中期（F1至F3），高纤维促使厚壁菌门与毛螺菌科等类群富集，并维持较高的厚壁菌门与拟杆菌门比值..."
+              "description": "从喷墨打印的墨滴、微流控芯片里的乳液，到细胞内的无膜细胞器，微纳尺度下的复杂流体广泛存在于先进制造与生命系统之中。如何在微纳尺度实现单个凝聚体界面与体相力学响应的定量区分，是该领域亟待解决的关键科学问题。近期，中国科学院力学研究所发展了一种基于长针探针原子力显微镜（AFM）的单液滴力学分解表征方法。该方法将微米尺度玻璃纤维集成于AFM探针，通过对单个凝聚体进行接触与加载，能够从测量力中区分界面接触线作用、动态弯月面黏性耗散以及体相机械阻力，无需预设牛顿流体假设或特定流变本构模型，实现了对单个微小凝聚体多种力学贡献的直接测量。团队将该方法应用于聚电解质复合凝聚体和多种蛋白质凝聚体，发现两类..."
             },
             {
-              "title": "研究提出流域水质智能预测与精准溯源新方法",
-              "link": "https://www.cas.cn/syky/202612/t20261203_5125599.shtml",
+              "title": "手性探针材料用于脑疾病边界识别与调控研究取得进展",
+              "link": "https://www.cas.cn/syky/202612/t20261214_5126408.shtml",
               "pubDate": null,
-              "description": "流域是以水循环和物质迁移转化为纽带的人工—自然耦合系统。城市生活点源、农业面源与自然背景输入沿河网汇聚，水文连通性与生物地球化学过程共同调节物质输移，使断面水质呈现显著的时空异质性。在监测断面有限、采样频率偏低的条件下，源区输出与沿程转化对断面负荷的影响难以区分，过程参数辨识和来源贡献解析受到制约。近期，中国科学院重庆绿色智能技术研究院团队提出可微物理约束图神经网络（D-PhysGNN）。该研究将流域物理过程建模与图神经网络深度融合，实现了稀疏观测条件下流域溶解性有机碳（DOC）负荷重建与来源贡献动态解析，为流域水质智能预测与精准溯源提供了兼具物理约束和可解释性的新方法。研究以贵州盐津河..."
+              "description": "目前，开发能够精准识别脑部疾病病灶边界的高性能探针材料，探索其在神经—肿瘤—炎症交互边界的调控作用，对发展兼具靶向递送与微环境调控能力的新型脑疾病诊疗策略具有重要意义。近日，中国科学院宁波材料技术与工程研究所等在手性探针材料用于脑疾病边界识别与调控研究中取得进展。针对脑肿瘤边界成像识别中探针材料靶向性不足、易酶解失活及瘤内滞留时间过短等问题，研究团队开展手性—酶门控协同调控神经肽化学重编程及其用于脑胶质瘤边界光学成像识别的研究。研究构建手性神经肽探针材料，可介导跨血脑屏障并在肿瘤细胞内实现胞内原位可控组装。研究还发现，手性能够影响神经肽的组装路径，D型多肽可延长探针在瘤内的滞留时间。实验..."
             },
             {
-              "title": "科学家研制出金属级导电水凝胶",
-              "link": "https://www.cas.cn/syky/202612/t20261207_5125763.shtml",
+              "title": "研究揭示有颌脊椎动物进化树中内在不确定性来源",
+              "link": "https://www.cas.cn/syky/202612/t20261210_5126092.shtml",
               "pubDate": null,
-              "description": "可穿戴生物电子设备要同时做到高导电、低接触阻抗、柔软贴合且长期佩戴舒适，现有材料难以兼顾。近日，中国科学院苏州纳米技术与纳米仿生研究所等从人体角质层的超薄结构和含水状态获得启发，开发出金属角质层材料（MSC）。该材料将银纳米线网络与水凝胶相结合，实现电子与离子双重传导，并通过亚微米级厚度设计使材料贴合皮肤，而不明显干扰触觉、机械运动和水汽交换，在金属级导电与皮肤柔性贴合之间取得平衡。研究团队将MSC拓展至皮肤电生理监测，实现了连续12小时心电记录，并在日常活动中保持信号稳定；通过激光图案化构建多电极阵列，还可采集不同手势下的肌电信号并分析其空间分布，从不同时间尺度刻画肌肉活动的时空特征。..."
+              "description": "重建生物演化历史，需要厘清物种亲缘关系，并还原类群多样化的时间尺度。整合现生物种分子序列与古生物化石记录，是解析脊椎动物演化的重要途径。有颌脊椎动物多个类群的系统发育关系长期存有争议，学界通常将其归因于大灭绝事件之后的快速适应辐射。但对于造成演化树拓扑结构不确定、时间推断困难的驱动因素，仍缺少跨大类群的系统性对比研究。近日，中国科学院水生生物研究所等科研团队构建了540种有颌脊椎动物的系统发育树，涵盖有颌类全部主要目级类群与绝大多数科，系统解析了系统发育拓扑结构与分化时间的不确定性来源。研究发现，多个远缘的有颌脊椎动物类群在白垩纪—古近纪（K-Pg）大灭绝前后发生快速连续分化，基因组承载..."
             }
           ]
         },
@@ -750,6 +750,12 @@
           "name": "阿里研究院",
           "url": "https://wechat2rss.bestblogs.dev/feed/e2f1190c120f7f3d74b630bfcfe9e58296bd535c.xml",
           "entries": [
+            {
+              "title": "Apple 智能正式向中国用户推出，支持接入阿里巴巴千问",
+              "link": "https://mp.weixin.qq.com/s?__biz=MjM5NTg0NDE1Mw==&mid=2652628485&idx=1&sn=103d9fd65a744e7211268bbfb6c1d1ea",
+              "pubDate": "2026-12-16T02:12:00",
+              "description": "用户可通过 Siri 向千问提问，利用写作工具撰写和改写文本，并借助视觉智能解答有关眼前事物的问题。"
+            },
             {
               "title": "淘宝闪购“无声骑士”AI项目获选硅谷全球“创新图谱2026”",
               "link": "https://mp.weixin.qq.com/s?__biz=MjM5NTg0NDE1Mw==&mid=2652628481&idx=1&sn=1a306bfe3f30abf8494cbe83bdb38c38",
@@ -803,12 +809,6 @@
               "link": "https://mp.weixin.qq.com/s?__biz=MjM5NTg0NDE1Mw==&mid=2652628408&idx=1&sn=58e7b7e62d6bab9cc8f6ce340167ff05",
               "pubDate": "2026-11-06T02:34:00",
               "description": "下一代原生AI应用是什么样？"
-            },
-            {
-              "title": "蔡崇信乌镇谈开源价值：AI只有开源开放，才能普惠普及",
-              "link": "https://mp.weixin.qq.com/s?__biz=MjM5NTg0NDE1Mw==&mid=2652628405&idx=1&sn=98649567dd8019177d1988d422e4af77",
-              "pubDate": "2026-11-03T06:45:00",
-              "description": "今天，2026年世界互联网大会乌镇峰会开幕。阿里巴巴集团联合创始人、董事会主席蔡崇信在开幕式上发言。"
             }
           ]
         },
@@ -816,6 +816,24 @@
           "name": "北京大学国家发展研究院",
           "url": "rsshub://pku/nsd/gd",
           "entries": [
+            {
+              "title": "周其仁：锤子与钉子——中国下一步创新的关键命题",
+              "link": "https://mp.weixin.qq.com/s/PbrFpMNiipBSKLLYiC3G9w",
+              "pubDate": "2026-12-13T16:00:00",
+              "description": "题记：2026年11月14日，2026新华网思客年会在山西大同举行。本文根据北京大学博雅资深教授、国家发展研究院教授周其仁的主旨演讲整理，未经本人审阅。锤子与钉子：一组概念的由来我想分享创新活动中的一组概念：锤子与钉子。这组概念从何而来？从我访问众多初创企业、考察其所面临的问题与挑战的过程中提炼而来。杭州现在是新兴的初创企业集聚地，涌现出“六小龙”“新八骏”等一批企业。我们访问时看到十分可喜的现象：大量初创企业探索未来，探索以往未曾涉足的领域。同时，我们也会聊起他们遇到的问题。其中一家企业的发言令我印象深刻。这家企业的团队成员多为名校毕业的优秀人才，掌握先进的理论、模型与技术；企业也获得..."
+            },
+            {
+              "title": "卢锋：新一轮全球失衡，新在哪里？如何应对？",
+              "link": "https://mp.weixin.qq.com/s/3WCXEAgOrvmr_Ocw_PNCbw",
+              "pubDate": "2026-12-13T16:00:00",
+              "description": "题记：2026年9月29日，北京大学国家发展研究院（以下简称“北大国发院”）中国经济观察报告会第77期在北大国发院承泽园举行。本文根据北大国发院教授、校友学院发展基金讲席教授卢锋的主题演讲整理。全球失衡议题为何在2026年重回国际经济对话的中心？回看过去几年，这一轮失衡升温其实早已埋下伏笔，但欧美主要国家的态度经历了从隐忍到反弹的转变。从数据观察，以全球经常账户顺差占全球GDP比例衡量的失衡规模，在新冠疫情期间便出现明显跃升；叠加俄乌冲突对产业链的冲击，各国供给普遍承压，中国供给体系却保持了相对稳定，客观助推出口增加与顺差走高。不过有关变化起初并未引发西方强烈反应，疫情时价廉物美进口商品..."
+            },
+            {
+              "title": "马京晶：让对的人看见——消费行业的隐形冠军思维",
+              "link": "https://mp.weixin.qq.com/s/SoCXlZlhT6Xy2fFrmE1V6w",
+              "pubDate": "2026-12-13T16:00:00",
+              "description": "题记：2026年10月12日，北大国发院和《企业家》杂志社联合主办“2026隐形冠军国际交流会暨北大国发院商学共创日”，本文根据北大国发院管理学教授、公益慈善研究中心主任马京晶的演讲整理。从现有案例看，隐形冠军企业多是To B类型，问题是：To C类型的品牌和企业可不可以成为隐形冠军？学思维：让对的人看见按照赫尔曼·西蒙教授的定义，“隐形冠军”有三个标准：第一，在细分市场做到全球前三或本大洲第一；第二，营收在50亿欧元以下；第三，不为公众所知。消费品牌和企业做到前两条并非不可能，但第三条很难，如果消费者不知道，往往意味着产品卖不出去。尽管To C企业很难成为严格意义上的隐形冠军，但是可以..."
+            },
             {
               "title": "张维迎：企业家精神与消费升级",
               "link": "https://mp.weixin.qq.com/s/Qb4I0HCWgL-EBzy8ub2prQ",
@@ -917,24 +935,6 @@
               "link": "https://mp.weixin.qq.com/s/4o7otV0G3Vudg3Hxg-rJaA",
               "pubDate": "2026-09-28T16:00:00",
               "description": "总需求不足是当前经济运行面临的突出矛盾，必须大力实施扩大内需战略，把恢复和扩大消费摆在优先位置。当前我国居民消费占GDP的比重约为四成，与世界平均水平差距明显。内需不足有多重原因，如居民收入增长放缓、社会保障体系尚不完善，预期转弱使消费决策趋于保守。但从更深层次看，传统供给体系越来越难以适应新需求导致的供需结构性错配，是消费潜力难以释放的根本症结。2026年6月，商务部联合中央网信办、国家发展改革委等八部门发布《关于加快“人工智能+消费”发展的实施意见》，围绕智能商品、服务消费和消费场景创新提出5方面17条举措。这份文件为破解供需错配提供了政策牵引，但一个关键问题是，企业经营模式需要什么..."
-            },
-            {
-              "title": "卢锋 杨景翔：以优化公共资源配置破解“供强需弱”矛盾",
-              "link": "https://mp.weixin.qq.com/s/YgsfHACzNaCMIDvR_y3yLg",
-              "pubDate": "2026-09-17T16:00:00",
-              "description": "近年来，我国产业技术转型升级取得突破性进展，以人工智能、“新三样”等为代表的新质生产力加速壮大，科技产业综合水平与实力显著跃升。然而，与供给侧活跃走强相比，最终消费增长相对偏弱，内需不足成为制约经济增长的关键因素。“十五五”规划纲要明确指出，“有效需求不足，供强需弱矛盾突出，国内大循环存在卡点堵点”，要求“坚持扩大内需这个战略基点，坚持惠民生和促消费、投资于物和投资于人紧密结合”。如何立足现实经济环境特点，深入认识“供强需弱”这个特定发展阶段的矛盾现象，通过必要的政策调整，在巩固加强供给侧优势同时，着力补齐需求偏弱特别是消费短板，推动我国经济迈向供需同强，是落实“十五五”规划纲要的一个重..."
-            },
-            {
-              "title": "黄益平：AI对经济意味着什么？",
-              "link": "https://mp.weixin.qq.com/s/9dapQzGPUCJsOaBdTN460Q",
-              "pubDate": "2026-09-17T16:00:00",
-              "description": "题记：2026年9月9日，由北京大学数字金融研究中心、蚂蚁集团研究院联合主办，北京大学国家发展研究院提供学术支持的外滩大会见解论坛“AI经济增长新范式与社会价值重构”在上海黄浦世博园区举行。本文根据北京大学国家发展研究院院长、数字金融研究中心主任黄益平在论坛上的演讲整理。人工智能正在深刻改变我们的经济与社会。围绕这一议题，我分享一点思考。我们北大国发院始终关注人工智能这一议题。2025年，我们正式推出了“AI+学科创新”研究计划。我们深刻地感受到，AI正在对整个经济与社会产生普遍而深刻的影响。对于学者而言，无论是从事宏观经济学、微观经济学、环境经济学还是金融经济学研究，都能切实感受到AI..."
-            },
-            {
-              "title": "黄益平：中国经济再平衡的挑战与机会",
-              "link": "https://mp.weixin.qq.com/s/0nKgtSNQYaH3lQ8_-IsbDA",
-              "pubDate": "2026-09-07T16:00:00",
-              "description": "题记： 本文为北大国发院院长、南南合作与发展学院院长黄益平教授在近期举办的2026年鸿儒全球金融治理论坛上所做的主题演讲。过去约四分之一世纪，全球经济的网络中心性总体抬升：美国的金融中心性持续增强，中国的贸易中心性也得到显著提升，但这种中心性趋势可能出现拐点，转而走向多极化。美国金融中心性集中体现为储备货币与支付体系地位持续强化；但近年来美元工具被武器化，全球金融体系开始走向多样化。中国贸易中心性进一步提升的难度也在加大。“中国冲击”背后贸易摩擦内涵演变“中国冲击” 这一概念最早出自2013年几位学者的论文。该研究发现，中国劳动密集型产品给其他市场（尤其是美欧地区）造成了就业冲击。数年前..."
             }
           ]
         },
@@ -943,184 +943,142 @@
           "url": "rsshub://stdaily/digitalpaper",
           "entries": [
             {
-              "title": "今日要闻 - 中央经济工作会议在北京举行",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=85d3b3e1fdff4f93a47355ea23f03f11&currentVersionName=01%C2%B7%E7%AC%AC01%E7%89%88%EF%BC%9A%E4%BB%8A%E6%97%A5%E8%A6%81%E9%97%BB&currentVersion=1&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "习近平发表重要讲话 李强作总结讲话 赵乐际王沪宁蔡奇丁薛祥李希出席会议 12月9日至10日，中央经济工作会议在北京举行。中共中央总书记、国家主席、中央军委主席习近平出席会议并发表重要讲话。新华社记者 燕雁摄 ■ 做好明年经济工作，要以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，完整准确全面贯彻新发展理念，加快构建新发展格局，着力推动高质量发展，坚持稳中求进工作总基调，更好统筹国内国际两个大局，更好统筹发展和安全，把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策，主动适应引领新一轮科技革命和产业变革，增强发展动力，激发社会活力，畅通经..."
+              "title": "今日要闻 - 发布《中外联合军事训练条例》",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=c72f06950ab44f16a9707fa762c25ac5&currentVersionName=01%C2%B7%E7%AC%AC01%E7%89%88%EF%BC%9A%E4%BB%8A%E6%97%A5%E8%A6%81%E9%97%BB&currentVersion=1&timeValue=2026-12-19",
+              "pubDate": "2026-12-18T16:00:00",
+              "description": "新华社北京12月18日电 中央军委主席习近平日前签署命令，发布《中外联合军事训练条例》，自2027年1月1日起施行。 《条例》坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻习近平强军思想，深入贯彻习近平外交思想，深入贯彻新时代军事战略方针，着眼深化国际军事合作、提高军事训练实战化水平，对中外联合军事训练进行系统规范，是我军开展中外联合军事训练工作的重要依据。 《条例》共9章82条，适应紧贴实战、体系练兵的需要，重点围绕中外联合军事训练工作的筹划准备、组织实施、总结评估、成果转化等环节，进一步厘清职责权限，规范程序方法，加强全流程管理，优化运行支撑机制，构建系列制度性安排，为提升中..."
             },
             {
-              "title": "今日要闻 - 推动经济持续向新向优向好发展",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=babf51d6961340bea288eaf2252ff3bf&currentVersionName=01%C2%B7%E7%AC%AC01%E7%89%88%EF%BC%9A%E4%BB%8A%E6%97%A5%E8%A6%81%E9%97%BB&currentVersion=1&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "——论学习贯彻中央经济工作会议精神 ◎本报评论员 12月9日至10日，中央经济工作会议在北京举行。习近平总书记出席会议并发表重要讲话，总结2026年经济工作，分析当前经济形势，部署2027年经济工作，为做好明年经济工作指明了方向、提供了遵循。 读懂今天的中国经济，“新”是一把关键钥匙。对明年经济工作的部署，“新”字依然分量十足：对比往年，此次会议对明年经济工作的总体要求中新增“主动适应引领新一轮科技革命和产业变革”这一表述。“主动适应引领”的新提法，体现出党中央对经济规律的深刻把握、对抢占先机的历史主动，传递出推动经济持续向新向优向好发展的信心和决心。 近年来，中国经济发展面临多重挑战：..."
+              "title": "今日要闻 - 发布《军队卫生条例》",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=5ab96b7aa56e4ff8a52f963a3d04df75&currentVersionName=01%C2%B7%E7%AC%AC01%E7%89%88%EF%BC%9A%E4%BB%8A%E6%97%A5%E8%A6%81%E9%97%BB&currentVersion=1&timeValue=2026-12-19",
+              "pubDate": "2026-12-18T16:00:00",
+              "description": "新华社北京12月18日电 中央军委主席习近平日前签署命令，发布《军队卫生条例》，自2027年2月1日起施行。 《条例》坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻习近平强军思想，坚持服务部队、面向战场、预防为主、全员参与的原则，为军队人员提供全方位全周期健康维护和优质高效服务保障。 《条例》共9章67条，聚焦巩固和提高部队战斗力，明晰军队医疗卫生机构职责任务，明确医疗卫生服务范围和要求；着眼提升服务保障能力和专业技术水平，对医学教育和科学技术研究、卫生战备和训练、药材和卫生装备保障等作出规范，有利于进一步健全军队医疗卫生服务体系，促进军队人员健康，提升军队卫生工作质效。"
             },
             {
-              "title": "今日要闻 - 坚定信心凝聚共识 推动经济持续向新向优向好发展",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=df25ee1a051e4775a2feabbdcfdc973d&currentVersionName=01%C2%B7%E7%AC%AC01%E7%89%88%EF%BC%9A%E4%BB%8A%E6%97%A5%E8%A6%81%E9%97%BB&currentVersion=1&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "——与会同志谈贯彻落实中央经济工作会议精神 中央经济工作会议12月9日至10日在北京举行，习近平总书记出席会议并发表重要讲话。会议期间，部分与会同志接受新华社记者采访，畅谈对会议精神的学习认识和下一步工作打算。 大家一致表示，习近平总书记的重要讲话科学回答了对当前国内外经济形势怎么看、今后经济工作怎么干的重大理论和实践问题，为准确认识当前发展形势、扎实做好明年和今后一个时期经济工作提供了根本遵循。要进一步坚定发展信心、凝聚发展共识，脚踏实地、奋发有为，推动经济持续向新向优向好发展。 今年是“十五五”开局之年，面对复杂多变的国际形势和国内稳增长、防风险各种困难和压力，以习近平同志为核心的党..."
+              "title": "今日要闻 - 中央农村工作会议在京召开",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=863a0d57f9b442e7bc8166f0bf0d1a63&currentVersionName=01%C2%B7%E7%AC%AC01%E7%89%88%EF%BC%9A%E4%BB%8A%E6%97%A5%E8%A6%81%E9%97%BB&currentVersion=1&timeValue=2026-12-19",
+              "pubDate": "2026-12-18T16:00:00",
+              "description": "习近平对做好“三农”工作作出重要指示 <br>李强出席会议并讲话 新华社北京12月18日电 中央农村工作会议17日至18日在北京召开。会议以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，全面贯彻习近平总书记关于“三农”工作的重要论述和重要指示精神，落实中央经济工作会议精神，分析当前“三农”工作面临的形势，部署2027年“三农”工作。 党中央高度重视这次会议。会前，中央政治局常委会会议就开好这次会议、做好“三农”工作提出明确要求。 中共中央总书记、国家主席、中央军委主席习近平对做好“三农”工作作出重要指示。习近平指出，做好2027年“三农”工作，要以新时代..."
             },
             {
-              "title": "要 闻 - 坚定信心、奋发进取，不断续写“两大奇迹”新篇章",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=960a5be852d44007a6549dc85bf4ed7a&currentVersionName=02%C2%B7%E7%AC%AC02%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=2&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "【人民日报社论】 击鼓催征，奋楫扬帆。 12月9日至10日在北京举行的中央经济工作会议，谋发展大局、绘奋进蓝图、定大政方针，发出了以实际行动迎接党的二十一大胜利召开的号令。 习近平总书记出席会议并发表重要讲话，深入总结2026年经济工作，科学分析当前经济形势，全面部署2027年经济工作，深刻阐明了需要把握的几个重大问题，对于我们凝心聚力做好明年经济工作、扎实推进中国式现代化具有重大指导意义。 关键时期，开局之年。我国经济运行总体平稳、稳中有进，持续向新向优发展，经济社会发展主要目标将顺利完成，安全屏障持续筑牢，社会大局保持稳定，实现了“十五五”良好开局。 从经济数据看，今年前三季度我国经..."
+              "title": "今日要闻 - “一个践行人类命运共同体理念、同世界各国携手发展的中国”",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=96ecd96700d6456798bbbd194534e9b0&currentVersionName=01%C2%B7%E7%AC%AC01%E7%89%88%EF%BC%9A%E4%BB%8A%E6%97%A5%E8%A6%81%E9%97%BB&currentVersion=1&timeValue=2026-12-19",
+              "pubDate": "2026-12-18T16:00:00",
+              "description": "——习近平主席赴美国出席二十国集团领导人第二十一次峰会纪实 拉开历史的景深，在中国与世界关系的深刻变迁中，2026年无疑是具有标志性意义的一年。 这一年，百年变局加速演进，“世界之变”下的“中国之稳”、“世界之乱”下的“中国之治”愈显宝贵。 这一年，大国外交砥砺前行，洞察时与势，统筹内与外，在山海奔赴中、在四季往来间写下一个个友谊与合作的故事。 12月13日至16日，应美国总统特朗普邀请，习近平主席赴迈阿密出席二十国集团（G20）领导人第二十一次峰会。迈阿密3天时间，密集出席10余场重要双多边活动。“十五五”开局之年元首外交的收官之作，为国际社会观察中国与世界关系打开了一扇窗。 透过这扇..."
             },
             {
-              "title": "要 闻 - 为铸就中华文化新辉煌作出更大贡献",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=17e5bdcc8c8a40cdbad4f5ab5ed473c0&currentVersionName=02%C2%B7%E7%AC%AC02%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=2&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "——习近平总书记重要讲话激励广大文艺工作者勇担使命开新局 习近平总书记12月8日在中国文联十二大、中国作协十一大开幕式上发表重要讲话，强调“文艺战线和广大文艺工作者要适应新形势，更好担负职责和使命，以奋进姿态和扎实工作不断开创文艺事业繁荣发展新局面”。 习近平总书记的重要讲话在广大文艺工作者中持续引发热烈反响。大家表示，总书记重要讲话为新时代文艺事业标定方向、擘画蓝图，要牢记总书记嘱托，踔厉奋发，把艺术创造写在党和人民奋斗的壮阔征程上，为建设社会主义文化强国、铸就中华文化新辉煌作出新的更大贡献。 坚定文化自信 校准价值航向 习近平总书记强调：“文艺是时代前进的号角，是人民群众的精神食粮。..."
+              "title": "今日要闻 - 以科技之力夯实乡村全面振兴之基",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=fef3764da8b24b53a8cc24d91fc7b898&currentVersionName=01%C2%B7%E7%AC%AC01%E7%89%88%EF%BC%9A%E4%BB%8A%E6%97%A5%E8%A6%81%E9%97%BB&currentVersion=1&timeValue=2026-12-19",
+              "pubDate": "2026-12-18T16:00:00",
+              "description": "◎本报评论员 中央农村工作会议12月17日至18日在北京召开，习近平总书记作出重要指示，就如何扎实推进乡村全面振兴提出要求，为做好“三农”工作提供了重要遵循。 推进乡村全面振兴，是中国式现代化的必然要求。近年来，从中央到地方持续发力，乡村全面振兴取得扎实进展，农业基础更加稳固、农民生活持续改善。2026年前三季度，全国农村居民人均可支配收入达18809元，实际增长5.6%。国家统计局数据显示，2026年全国粮食产量14446.9亿斤，比上年增加149.4亿斤，连续三年稳定在1.4万亿斤以上。 需要看到，乡村全面振兴越是向纵深推进，面临的困难和挑战就越突出：耕地、水资源等约束依然偏紧，极端..."
             },
             {
-              "title": "要 闻 - 加入世贸组织25年，开放中国惠及全球",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=c915acadd6a54682a0d60ddd5260d808&currentVersionName=02%C2%B7%E7%AC%AC02%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=2&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "◎本报记者 杨 雪 12月10日，国新办举行新闻发布会介绍中国加入世贸组织25周年情况。25年来，中国经济总量增长11倍多，从世界第六上升到第二位；货物贸易增长11倍多，从世界第六上升到第一位；服务贸易增长13倍多，从世界第十一位上升到第二位；利用外资稳居发展中国家首位，对外直接投资连续9年保持世界前三；知识产权使用费进出口总额增长近29倍，市场创新活力不断激发。 中国坚持履约践诺，在深化改革开放中实现自身发展。中华人民共和国国际贸易谈判代表兼商务部副部长李成钢介绍，加入世贸组织之后，中国对照世贸组织规则开展了大规模的法律法规清理修订工作，明确将合规评估作为贸易政策出台的必要前置环节。关..."
+              "title": "今日要闻 - 我国科学家在原子尺度“看清”分子筛吸附过程",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=a6459325745f4b94b1578292e5edcd58&currentVersionName=01%C2%B7%E7%AC%AC01%E7%89%88%EF%BC%9A%E4%BB%8A%E6%97%A5%E8%A6%81%E9%97%BB&currentVersion=1&timeValue=2026-12-19",
+              "pubDate": "2026-12-18T16:00:00",
+              "description": "科技日报北京12月18日电 （记者陆成宽）海绵吸了多少水，称重就能知道；但水分子进了哪个孔、孔壁有没有被撑变形，却很难直接看清。中国科学院大连化学物理研究所闫娜娜副研究员、郭鹏研究员、刘中民院士团队发展了气体吸附晶体学方法，用三维电子衍射给纳米级分子筛拍“结构照片”，首次在原子尺度“看清”分子筛吸附气体的过程。相关研究成果18日在线发表于国际学术期刊《科学》。 分子筛广泛用于石油炼化、气体分离和碳捕集。仅国内炼油领域，分子筛催化剂占比就接近八成。化工分离中，精馏等过程耗能很大，全球10%至15%的能源花在这类环节。分子筛内部布满微小孔道，可依据不同气体分子进入孔道的难易、进入后被孔道“抓..."
             },
             {
-              "title": "要 闻 - 分层立体“用海”迈入新阶段",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=3cbf5d4b70e34b08831bd22a60a0a142&currentVersionName=02%C2%B7%E7%AC%AC02%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=2&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "科技日报讯 （记者操秀英）近日，自然资源部印发《自然资源部关于进一步推进海域分层立体利用的通知》（以下简称《通知》），系统提出分类推进海域分层立体设权、强化国土空间规划引领约束、做好海域使用论证、严格用海审批、规范海域使用金征收、做好不动产登记、加强用海监管等7方面管理要求。我国海域分层立体利用管理由此迈入规范化、常态化新阶段。 海域是包含水面、水体、海床和底土在内的立体空间。《通知》明确新设立和续期的跨海桥梁、海上风电、海上光伏、温（冷）排水、养殖、海底电缆管道、海底隧道等7类用海活动，原则上应该对项目用海设施所在海域进行分层立体设权；对其他用海活动，通过海域使用论证认定具备条件的，同..."
+              "title": "今日要闻 - 图片新闻",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=0343663740304c3da12ea91e4204a58b&currentVersionName=01%C2%B7%E7%AC%AC01%E7%89%88%EF%BC%9A%E4%BB%8A%E6%97%A5%E8%A6%81%E9%97%BB&currentVersion=1&timeValue=2026-12-19",
+              "pubDate": "2026-12-18T16:00:00",
+              "description": "近日，“信仰长歌——纪念中国工农红军长征胜利九十周年暨弘扬长征精神作品展”在中华世纪坛对公众开放。图为观众观看展览上的影视道具及场景陈列。本报记者 洪星摄"
             },
             {
-              "title": "要 闻 - 院士齐聚，共话AI时代算力与操作系统新赛道",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=9a658f31bfe54b2b90be2db0093605a5&currentVersionName=02%C2%B7%E7%AC%AC02%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=2&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "科技日报讯 （记者华凌）近日，2026计算机技术与应用大会在北京召开。大会主题为“AI展新界，数智铸基座”，由中国电子学会计算机分会主办，麒麟软件、北京师范大学、开放麒麟承办。 开幕式上，中国电子学会副理事长、中国工程院院士廖湘科直指行业竞争格局的深刻变化。他表示，当前，AI竞争不再是模型能力比拼，而是转向数据闭环、系统能力与可信应用；算力竞争告别单一核心部件峰值性能，追求其与整机、操作系统全栈协同；产业竞争的核心则是生态体系与标准话语权。在他看来，关键核心技术无法依靠单点突破，必须立足长期系统工程。 中国电子学会副秘书长王天虹希望学会立足学术本源，做好人才培育，完善治理机制，服务行业高..."
+              "title": "要 闻 - 以实干实绩筑牢根基 推动“三农”工作再上新台阶",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=65d11d0f6f1f4041ad7d82e20f8a8fb9&currentVersionName=02%C2%B7%E7%AC%AC02%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=2&timeValue=2026-12-19",
+              "pubDate": "2026-12-18T16:00:00",
+              "description": "——习近平总书记重要指示激励广大干部群众凝心聚力务实奋进 12月17日至18日，中央农村工作会议在北京召开。会议传达学习了习近平总书记对做好“三农”工作的重要指示。 习近平总书记的重要指示让广大干部群众倍感温暖和振奋。大家表示，要准确把握“三农”发展新机遇、应对新挑战，凝心聚力、务实奋进，以实干实绩为农业农村现代化建设贡献力量。 “习近平总书记提出‘持续筑牢农业农村发展基础，扎实推进乡村全面振兴’，为我们做好‘三农’工作指明了方向。”农业农村部发展规划司副司长何少平说，“十五五”开局之年，我国“三农”发展攻坚克难取得积极成效。复杂国内外形势下，做好明年“三农”工作任务重、挑战多，我们将坚..."
             },
             {
-              "title": "要 闻 - 图片新闻",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=6629c5024b1d4474b47c45f1b147cf0c&currentVersionName=02%C2%B7%E7%AC%AC02%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=2&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "近日，“瓷韵薪传——馆藏景德镇陶瓷展”在中国工艺美术馆开展。展品涵盖青花、釉里红、粉彩、斗彩等彩绘装饰技法，展现出景德镇当代陶瓷艺术的多样风貌。图为观众观看展览上的陶瓷艺术精品。本报记者 洪星摄"
+              "title": "要 闻 - 持续筑牢发展基础，推动农业农村现代化",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=4f463f3ea3b34b71acedb3393f851e3c&currentVersionName=02%C2%B7%E7%AC%AC02%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=2&timeValue=2026-12-19",
+              "pubDate": "2026-12-18T16:00:00",
+              "description": "【人民日报社论】 重农强农，夯基固本。 12月17日至18日在北京召开的中央农村工作会议，深入分析当前“三农”工作面临的形势，全面部署2027年“三农”工作。习近平总书记从党和国家事业发展全局的战略高度出发，对做好“三农”工作作出重要指示，对于我们做好明年“三农”工作、不断推动农业农村现代化迈出坚实步伐具有重大指导意义。 “三农”向好，全局主动。这一年很不平凡，外部冲击挑战接踵而至，国际地缘政治冲突对全球能源供应和产业链供应链造成重大冲击，我国经济顶住压力稳健前行、展现出强大韧性和活力，实现了“十五五”良好开局，一个极为重要的方面就在于持续守好农业基本盘、夯实“三农”压舱石。 粮食饭碗端..."
             },
             {
-              "title": "要 闻 - 坚定信心凝聚共识 推动经济持续向新向优向好发展",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=4ddccf6c0d4b4e169b092f6808b55646&currentVersionName=02%C2%B7%E7%AC%AC02%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=2&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "——与会同志谈贯彻落实中央经济工作会议精神 中央经济工作会议12月9日至10日在北京举行，习近平总书记出席会议并发表重要讲话。会议期间，部分与会同志接受新华社记者采访，畅谈对会议精神的学习认识和下一步工作打算。 大家一致表示，习近平总书记的重要讲话科学回答了对当前国内外经济形势怎么看、今后经济工作怎么干的重大理论和实践问题，为准确认识当前发展形势、扎实做好明年和今后一个时期经济工作提供了根本遵循。要进一步坚定发展信心、凝聚发展共识，脚踏实地、奋发有为，推动经济持续向新向优向好发展。 今年是“十五五”开局之年，面对复杂多变的国际形势和国内稳增长、防风险各种困难和压力，以习近平同志为核心的党..."
+              "title": "要 闻 - 入耳入心、见人见事、求实求效",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=b232b8afa4da4a0b8ee2cbb5824cdd8a&currentVersionName=02%C2%B7%E7%AC%AC02%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=2&timeValue=2026-12-19",
+              "pubDate": "2026-12-18T16:00:00",
+              "description": "——北京、安徽、四川、中央和国家机关组织开展多种形式宣讲活动 【学习贯彻党的二十届五中全会精神】 进机关、走乡镇、入企业……连日来，北京、安徽、四川、中央和国家机关等各地区各部门宣讲团结合自身实际，深入一线，以宣讲对象喜闻乐见的方式，开展分众化、多形式的宣讲活动，推动学习贯彻党的二十届五中全会精神走深走实。 AI数字宣讲员娓娓解读全会要点，科创青年分享一线创新故事……12月8日，北京市海淀区上地街道“上地青年新质说”主题宣讲活动现场气氛热烈。在场青年纷纷表示，将理论学习与科创实践深度融合，让宣讲更具青春活力、更富时代气息。 这是近期北京市开展党的二十届五中全会精神基层宣讲活动的生动缩影。..."
             },
             {
-              "title": "要 闻 - 34年前，钱学森写下新能源汽车“神预言”",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=8edf152db6bb4b8e92200803f51c27c6&currentVersionName=03%C2%B7%E7%AC%AC03%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=3&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "【弘扬科学家精神】◎本报记者 李 均 王 春 时下，上海交通大学钱学森图书馆三楼，十余封钱学森亲笔信被影印在玻璃展板上。其中一封，两页纸，抬头写着“邹家华副总理”，落款是“钱学森1992.8.22”。 展板这头是2026年的冬天，信件那头是34年前的夏天。 信里谈的不是航天，而是汽车：“我国汽车工业应跳过用汽油柴油阶段，直接进入减少环境污染的新能源阶段。” 这封信，今天仍值得重读。它写下的不只是一则科学判断，笔墨之间，还藏着一位大科学家的精神底色。 一次跨界的建言 这份建言，根植于特定的时代背景。上世纪90年代初，中国汽车工业尚在起步阶段，主流思路是“用市场换技术”。事后看来，这条路径并..."
+              "title": "要 闻 - 中国成为全球学术评审重要力量",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=81e8664004224862a4c0188e9dc8f96f&currentVersionName=02%C2%B7%E7%AC%AC02%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=2&timeValue=2026-12-19",
+              "pubDate": "2026-12-18T16:00:00",
+              "description": "◎本报记者 代小佩 12月17日，行业报告《2026全球同行评审中的中国》（以下简称“报告”）在北京发布。基于ScholarOne平台全球出版数据以及对125位学者的调研，报告首次系统量化中国学者在全球同行评审体系中的贡献与定位。 当前，全球学术出版普遍面临审稿承压的挑战。报告显示，2021—2025年全球投稿量增长31%，完成的审稿总量仅增长22%，单篇投稿对应的审稿供给减少约7%；2022—2025年每位编辑处理的稿件量上升约16%。与之形成鲜明对比的是，中国审稿队伍持续壮大。2021—2025年，中国审稿人从25万人增至40.9万人，增速接近全球平均水平的5倍。按当前增速推算，中国..."
             },
             {
-              "title": "要 闻 - 中国航展见证科技自立自强的铿锵脚步",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=5c8866032c974026a79971ef9efbbf86&currentVersionName=03%C2%B7%E7%AC%AC03%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=3&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "◎本报记者 龙跃梅 孙 瑜 叶 青 罗云鹏 12月7日至13日，第十六届中国国际航空航天博览会（中国航展）在广东珠海举办。 今年恰逢中国航展创办30周年。1996年，首届中国航展，25个国家和地区的400余家厂商、96架飞机齐聚一堂；30年后，超1100家参展商、13.5万平方米室内展馆、3000余件装备、超170架飞机让人耳目一新，歼-20A、歼-35A、运-20B接连亮相…… 一项项关键技术持续突破，一件件大国重器重磅登场，中国航展见证了科技自立自强的铿锵脚步。 大国重器，见证飞跃 1996年11月5日，首届中国航展在珠海开幕。那一年，航展上的明星是国外战机，当时代表中国航空工业最高..."
+              "title": "要 闻 - 《国家人形机器人产业标准体系建设指南（2026版）》印发",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=7fbffe9d0b704033a205ed9c084eaf39&currentVersionName=02%C2%B7%E7%AC%AC02%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=2&timeValue=2026-12-19",
+              "pubDate": "2026-12-18T16:00:00",
+              "description": "科技日报北京12月18日电 （记者崔爽 华凌）记者18日从工业和信息化部获悉，工业和信息化部、中央网信办、国家发展改革委等九部门联合印发《国家人形机器人产业标准体系建设指南（2026版）》（以下简称《指南》）。工业和信息化部人形机器人与具身智能标准化技术委员会副主任委员兼秘书长梁靓在当天的专题座谈会上表示，《指南》是当前和今后一个时期人形机器人标准化工作的总抓手，明确到2028年建成系统科学、协调配套的人形机器人产业标准体系，完成至少100项关键标准制定，开展标准宣贯和实施推广的企事业单位超过200家。 人形机器人是由人工智能驱动，具有类人形态与能力，可自主执行复杂任务的新一代智能终端，..."
             },
             {
-              "title": "要 闻 - 让老一辈科学家的精神品格代代相传",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=6be8e71931104c0a8ca387a8f7eed6e8&currentVersionName=03%C2%B7%E7%AC%AC03%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=3&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "——中国科学院力学所举办纪念钱学森诞辰115周年主题活动 ◎本报记者 陆成宽 12月10日早晨，北京降下小雪。雪花无声飘落，中国科学院力学所（以下简称“力学所”）1号楼前，钱学森塑像静静矗立，肩头积了薄薄一层雪。塑像前，几位白发苍苍的老科学家与一群青年科研人员并肩而立，鞠躬献花。 当天，力学所党委举办纪念钱学森诞辰115周年主题活动。钱学森之子、上海交通大学钱学森图书馆馆长钱永刚和中国工程院院士、神舟飞船首任总设计师戚发轫，与力学所科研人员一起，追忆亲手创建力学所的老所长钱学森。 活动现场，钱永刚追忆钱学森归国报国的人生历程，讲述老一辈科学家的赤诚家国情怀。他说：“人们对老一辈科学家的认..."
+              "title": "要 闻 - 首批支持民营企业参与的标志性重大应用场景发布",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=4f469124f471415b9d3ea0028cfe4983&currentVersionName=02%C2%B7%E7%AC%AC02%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=2&timeValue=2026-12-19",
+              "pubDate": "2026-12-18T16:00:00",
+              "description": "科技日报讯 （记者刘园园）为深入贯彻落实中央经济工作会议精神，进一步支持民营企业参与场景建设、促进民营经济高质量发展，日前，国家发展改革委召开支持民营企业参与场景建设对接会，发布首批支持民营企业参与的标志性重大应用场景项目。 首批场景项目包括新型储能安全高效可靠应用场景、新型电网平台服务分布式新能源与用户侧储能场景、数智平台交易大宗矿产品供应链优化场景、5G-A无源物联网赋能智慧供应链场景、全球医药健康全链融合创新场景、脑机接口全生态验证场景、城市化工园区具身智能与数字融合场景、高性能甲醇电动车船研制及绿色智慧货运协同场景、数字家庭全产业链培育和开放场景、雄安新区全域数字化社会治理场景等..."
             },
             {
-              "title": "要 闻 - 中国铜业新增两座国家级绿色矿山",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=870b69806e21451d8029f305fc8a88c2&currentVersionName=03%C2%B7%E7%AC%AC03%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=3&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "科技日报讯 （记者赵汉斌）记者近日从中国铜业有限公司（以下简称“中国铜业”）获悉，自然资源部、生态环境部、国家金融监督管理总局、国家林业和草原局日前联合发布新一批国家级绿色矿山名单，全国296家矿山经遴选入围。其中，中国铜业所属玉溪矿业有限公司大红山铜矿、云南迪庆有色金属有限责任公司普朗铜矿双双入选。 大红山铜矿于2023年进入云南省省级绿色矿山名录。该矿研发的“多层薄至中厚低品位矿体空场嗣后充填连续开采技术”，解决了多层矿体合采与分采难题，入选自然资源部《矿产资源节约和综合利用先进适用技术目录》，铜资源综合利用率提高到70%以上，铁资源回收率提高到50%以上。通过“机械化换人、自动化减..."
+              "title": "要 闻 - 为促进共同发展聚合力 为完善全球治理谋动力",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=d22de4c2549441ed9a190201fc532f94&currentVersionName=03%C2%B7%E7%AC%AC03%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=3&timeValue=2026-12-19",
+              "pubDate": "2026-12-18T16:00:00",
+              "description": "——国际社会高度评价习近平主席出席二十国集团领导人第二十一次峰会 12月13日至16日，国家主席习近平应邀赴美国出席二十国集团领导人第二十一次峰会。迈阿密3天时间里，习近平主席密集出席10余场重要多双边活动，围绕峰会主题“促进经济增长和繁荣”发表一系列重要讲话。 习近平主席此访牵动全球目光。多国人士在接受新华社记者采访时表示，在世界经济承压、国际分歧加剧之际，习近平主席引领中国始终践行真正的多边主义，坚持把发展议题置于优先位置，积极推动完善全球治理，以自身发展促进世界共同发展，成为应对全球性挑战、维护世界稳定繁荣的中坚力量。 让经济发展成果真正惠及各国 当前，世界经济复苏乏力，单边主义、..."
             },
             {
-              "title": "要 闻 - 大平台“架”起新通途 老基地“转”出新动能",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=f122b7ae879d4e459eef6cc67608674f&currentVersionName=03%C2%B7%E7%AC%AC03%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=3&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "——南航国际创新港探索校地融合发展之路 ◎本报记者 金 凤 初冬的南京市六合区，创新脉动愈发强劲。近日，工业和信息化部直属7所高校齐聚南京航空航天大学国际创新港（以下简称“创新港”），促合作、话未来。来自这7所高校的科技成果转移转化部门工作人员和10余位校友，带着项目与南京的企业“联姻”，推动新技术、新产品在南京落地生根。 在创新港，这样的“联姻”变得愈发频繁。5年前，南航与南京市、六合区共建创新港。这不是一次高校的地理扩容，而是双方携手同行的一次探路：高校以此为支点推动成果转化，服务高水平科技自立自强；城区借此补上科教短板，以创新驱动产业升级。 双方要回答的，是同一个问题：科技创新与产..."
+              "title": "要 闻 - “一个践行人类命运共同体理念、同世界各国携手发展的中国”",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=2e1010dbc35a44ef81b9c70914a799ff&currentVersionName=03%C2%B7%E7%AC%AC03%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=3&timeValue=2026-12-19",
+              "pubDate": "2026-12-18T16:00:00",
+              "description": "——习近平主席赴美国出席二十国集团领导人第二十一次峰会纪实 拉开历史的景深，在中国与世界关系的深刻变迁中，2026年无疑是具有标志性意义的一年。 这一年，百年变局加速演进，“世界之变”下的“中国之稳”、“世界之乱”下的“中国之治”愈显宝贵。 这一年，大国外交砥砺前行，洞察时与势，统筹内与外，在山海奔赴中、在四季往来间写下一个个友谊与合作的故事。 12月13日至16日，应美国总统特朗普邀请，习近平主席赴迈阿密出席二十国集团（G20）领导人第二十一次峰会。迈阿密3天时间，密集出席10余场重要双多边活动。“十五五”开局之年元首外交的收官之作，为国际社会观察中国与世界关系打开了一扇窗。 透过这扇..."
             },
             {
-              "title": "要 闻 - 特种设备质控数字化整体解决方案通过验收",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=2993361aee4347bba84dd3b4b3f892bf&currentVersionName=03%C2%B7%E7%AC%AC03%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=3&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "科技日报讯 （记者付丽丽）特种设备质量安全风险防控长期面临“数据可信弱、资源调度难、知识共享差”三大痛点，如今，这一局面被一项历时三年的系统性攻关打破。日前，由中国特种设备检测研究院牵头的“典型特种设备质控数字化关键技术研究与应用”项目在京通过专家验收。项目首次在特种设备领域构建起以区块链、大模型技术为基础的数字化整体解决方案，推动“智能检验+智慧监管”实现技术跃升。 “十四五”期间，市场监管总局组织国内优势科技力量，面向设计、制造、使用、检验、监管全链条多主体，突破去中心化、资源调度、辅助决策、远程诊断、智能装备五大关键技术，形成质控数字化整体解决方案。项目首创特种设备联盟区块链数据底..."
+              "title": "要 闻 - “听”雨林猿踪 “看”湿地鹭影",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=c4548302500f40e6ba57deb9065128fc&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=4&timeValue=2026-12-19",
+              "pubDate": "2026-12-18T16:00:00",
+              "description": "——琼粤两地生态保护一线观察【美丽中国行】 ◎本报记者 王祝华 从雨林深处到城市中央，生态之变清晰可见。连日来，记者跟随“美丽中国行”采访团走访海南热带雨林国家公园、广州海珠国家湿地公园、深圳福田红树林国家级自然保护区等地。科技正成为生态保护的关键支撑，让看不见的生态信息转化为数据，让难以管护的区域依托参数实现管控，让生态价值转化为实实在在的收益。 从循声追踪到数据回传 海南热带雨林国家公园霸王岭片区，是全球最濒危灵长类动物之一的海南长臂猿的唯一栖息地。上世纪80年代初，这个物种仅剩2群不到10只；到2025年底，种群恢复至7群44只，是全球20种长臂猿中唯一实现种群持续增长的物种。 原..."
             },
             {
-              "title": "要 闻 - 我科研团队在量子纠错领域达到关键里程碑",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=484905a1ffaa42bab66d17514e3d1910&currentVersionName=03%C2%B7%E7%AC%AC03%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=3&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "科技日报讯 （记者吴长锋 王姗姗）记者日前从中国科学技术大学获悉，该校潘建伟、朱晓波、彭承志、陈福升等联合清华大学陈建鑫课题组等，基于107比特超导量子处理器“祖冲之3.2号”，在码距为3的表面码逻辑比特上构建了一套可复用的容错逻辑操作原语，首次在超导体系上成套演示了表面码逻辑运算，为通用容错量子计算奠定了关键技术基础。相关成果发表在国际学术期刊《科学》上。 量子计算既要实现在噪声环境中“存得住”量子信息，也要让受保护的量子信息参与运算、完成计算任务，即“算得动”，这正是当前量子计算领域持续探索的重要问题。作为目前最成熟的量子纠错方案之一，表面码的一大缺陷是限制了可以直接横向实现的逻辑门..."
+              "title": "要 闻 - 从图纸到产线，济南职院打通成果转化“最后一百米”",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=0274ed4e4dd841da96b664c95b09daef&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=4&timeValue=2026-12-19",
+              "pubDate": "2026-12-18T16:00:00",
+              "description": "◎本报记者 王延斌 通讯员 张晓楠 一台保温板压合设备，从教师图纸上的构想，到车间里稳定运转的生产线，中间隔着样机试制、工艺验证、现场调试等一连串环节。这“最后一百米”，曾让不少中小企业对技改望而却步。但济南职业学院（以下简称“济职”）把这段路一步步蹚了出来。实验室出题，中试场验证，生产线落地，该校把技术服务直接写在了车间一线。 平台建在产业链上，选题从产线痛点中来 12月14日，山东喜力机床股份有限公司副总经理刘耀来到济职，他们将在该校进行样机测试和工艺验证。作为合作伙伴，该公司可以在济职找到智能制造实训基地和五轴机床等设备，样机测试不必自建产线；该校教师和实训技师能承担工艺参数调试、..."
             },
             {
-              "title": "国 际 - 让中国暂停发展AI，Anthropic哪来的底气",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=212c400299f8496e89f0cacd16c1c0d9&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E5%9B%BD%20%E9%99%85&currentVersion=4&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "【正听】 ◎张梦然 近日，美国人工智能（AI）企业Anthropic首席执行官称，出于风险考虑，AI的部署或需放缓，Anthropic及美国相关产业应考虑全球共同暂停发展AI，但不应单方面暂停研发，除非全球以可验证方式共同放缓，且中国参与其中。 此番言论瞬时在海外社交平台上引来质疑。有网友直言：“管好你自己的事，让别人做他们正在做的事吧。”还有网友写道：“好事从来不带着中国，坏事永远希望带上中国！”这些朴素的表达道出了部分网友的直观感受：当中国被反复设定为“前提”，外界自然会追问，这究竟是在谋求共同安全，还是在为自己找理由。而此前，美国科技媒体CNET曾援引批评者观点指出，有关AI灾难性..."
+              "title": "要 闻 - 星河动力圆满完成火箭垂直起降技术验证飞行试验",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=970f382075e1479cb8d394b4cd12122f&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=4&timeValue=2026-12-19",
+              "pubDate": "2026-12-18T16:00:00",
+              "description": "科技日报讯 （记者付毅飞）12月18日11时03分，星河动力自主研制的智神星一号火箭垂直起降回收技术验证箭“火鸟六号”，在智神星系列专用发射工位，圆满完成垂直起降回收飞行试验。 本次试验成功标志着该公司在可重复使用火箭关键技术验证上取得重要进展，为智神星一号后续开展入轨回收、复用奠定了坚实基础。 本次试验飞行时间约162.8秒，飞行高度5000米，“火鸟六号”验证箭按预定程序完成点火故障诊断后起飞（70%推力点火，103%推力起飞）、程序转弯、小推力减速（40%推力）、栅格舵展开、发动机关机、无动力滑行、发动机80%推力二次点火后连续变推、着陆腿展开、着陆前匀速下降、缓冲着陆等动作，精准..."
             },
             {
-              "title": "国 际 - 自由电子与光子首次实现量子纠缠",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=2e09a2f1dc664a76ac2d76082e243759&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E5%9B%BD%20%E9%99%85&currentVersion=4&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "开辟量子光学与新型电子显微成像研究新方向 科技日报北京12月10日电 （记者张佳欣）由德国马克斯·普朗克学会多学科科学研究所领衔的研究团队，首次在电子显微镜中实现自由电子与光子的量子纠缠，并重建了二者共享的量子态。这项成果填补了自由电子与光子纠缠的实验证据空白，为量子光学和新型电子显微成像研究开辟了新方向。相关研究发表于最新一期《自然·物理学》杂志。 光子是光的基本粒子，电子是构成物质的基本粒子之一。被束缚在原子或固体中的电子能够与光子形成量子纠缠，但对于在真空中自由运动的电子，这一现象此前一直未能得到实验证实。 量子纠缠的特殊之处可以用一双手套来打个比方：把一双手套分别装进两个盒子，打..."
+              "title": "要 闻 - 我国首个科考船专用口岸开放码头启用",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=383bd0b2da454778a00b1dc07500bf00&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=4&timeValue=2026-12-19",
+              "pubDate": "2026-12-18T16:00:00",
+              "description": "科技日报北京12月18日电 （记者操秀英）18日上午，完成大洋科考任务返航的“向阳红01”科考船靠泊青岛港鳌山湾港区“梦想”号北部码头，在此办理入境通关手续。这是该码头口岸开放后迎来的首艘入关船舶，标志着我国首个科考船专用口岸正式落地启用，科考船出入境拥有了“专属通道”。 “梦想”号北部码头由自然资源部中国地质调查局青岛海洋地质研究所建设，是“梦想”号大洋钻探船的配套码头。该码头对标世界一流高标准深水科考码头，可保障万吨级以上科考船靠泊运维，具备船舶调度管控、维保检修、物资补给等功能，致力于打造集深海装备研发试验、样品测试、成果转化、国际合作、科普宣传于一体的世界级深海钻探战略高地。 中..."
             },
             {
-              "title": "国 际 - 实验证据支持“蛋白质优先”生命起源假说",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=562b0f74acf04bd5bbfe7a07d9f86123&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E5%9B%BD%20%E9%99%85&currentVersion=4&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "科技日报北京12月10日电 （记者张佳欣）一个多世纪以来，科学家一直试图揭开地球生命起源之谜。尽管人类对太阳系的形成和生物进化过程已有了大量认识，但生命最初如何诞生，至今仍没有明确解释。包括美国石溪大学科学家在内的研究团队通过实验发现，早期地球上的简单化学分子可能通过折叠形成具有催化能力的微小结构，推动更长蛋白质链的生成。这一过程可能为生命的出现创造了条件，为“蛋白质优先”生命起源假说提供了实验支持。相关研究发表于最新一期《美国国家科学院院刊》。 目前，许多科学家认为，生命可能起源于核糖核酸（RNA）。RNA是一种单链核酸，存在于所有生物细胞中，参与蛋白质合成并调节细胞活动。这一假说认为..."
+              "title": "要 闻 - 英文国际学术期刊《Forage（饲草）》创刊",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=4200afd5d303473eae6854a901d27ffb&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=4&timeValue=2026-12-19",
+              "pubDate": "2026-12-18T16:00:00",
+              "description": "科技日报福州12月18日电 （记者谢开飞 通讯员张伟）18日，英文国际学术期刊《Forage（饲草）》创刊启动会在福建福州举行。该刊旨在搭建全球饲草科学高水平学术交流平台，推动基础研究、技术创新、产业应用与政策研究深度融合，为保障粮食安全、生态安全、促进农业可持续发展提供科技支撑。中国科学院院士种康、中国科学院植物研究所研究员景海春共同担任主编。 种康表示，我国饲草科学研究近年发展迅速，但仍存在学科分割、研究力量分散，以及基础研究、技术开发与政策应用之间衔接不足等问题。该期刊旨在以问题为导向，打破学科壁垒，为全球饲草科学搭建高水平交流平台，推动从分子机制、生态系统过程到田间应用与政策框架..."
             },
             {
-              "title": "国 际 - 新型生物降解材料有望替代部分塑料",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=2096032106294da9ae9b548e9fb82338&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E5%9B%BD%20%E9%99%85&currentVersion=4&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "科技日报北京12月10日电 （记者刘霞）据最新一期《先进科学》杂志发表的一项研究，英国伦敦大学学院科学家研制出一种可生物降解的混合材料，有望取代某些塑料，例如一次性纸杯中常见的塑料涂层。 塑料已成为21世纪最严峻的环境挑战之一。英国2024年产生了约216万吨塑料包装垃圾，其中仅53.5%被回收。这些数据凸显了研发创新且可持续的替代品的迫切性。 为应对这一挑战，团队利用纳米技术，将天然植物基物质与微小多孔结构（金属有机框架生物聚合物）相结合，创造出这种新型混合功能材料。 新材料为阻隔液体和气体渗透提供了更可持续的方案。研究发现，涂有这种材料的纸张，其液体储存能力优于传统的塑料涂层纸杯。涂..."
+              "title": "要 闻 - Ku波段全链路卫星通信技术实现规模化应用",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=5ae0e1ca89da40a1bc93de978033a74f&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=4&timeValue=2026-12-19",
+              "pubDate": "2026-12-18T16:00:00",
+              "description": "科技日报讯 （记者梁乐 通讯员李昱）记者从国网新疆电力获悉，近日，该公司实现Ku波段全链路卫星通信技术规模化应用，这在全国电力行业尚属首次。凭借这一先进技术，山区、戈壁无公网区域的输电监拍装置，可依托自主可控的大波束Ku卫星链路，实现设备状态信息及现场图像的稳定回传，为偏远输电线路提供天地一体化通信方案。 新疆地域广袤，部分输电线路横跨天山南北，线路覆冰、微气象等情况严重威胁电网安全稳定运行。随着冬季到来大雪封山，运维人员难以抵达现场开展巡视，输电线路监测面临通信难题。大波束Ku卫星物联网覆盖区域广，可为无信号杆塔提供可靠通信通道。利用这一特性，国网新疆电力组织技术团队，先后完成本地局域..."
             },
             {
-              "title": "国 际 - 马凭什么集“速度”和“耐力”于一身",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=4f910c21ba634bb2b35a9a8643375c2b&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E5%9B%BD%20%E9%99%85&currentVersion=4&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "图片由AI生成【科普园地】 ◎本报记者 张梦然 从波斯御道到蒙古驿站，从丝绸之路到横贯大陆的邮路，人类古代长途交通网的骨架，基本是马的蹄印铺成的。然而，马并不是唯一能成为交通工具的动物。骆驼能横穿撒哈拉，牦牛能在青藏高原的稀薄空气里负重跋涉，雪橇犬能在极地长距离奔袭，驴和骡子吃苦耐劳、几百公里驿道也不在话下，东南亚的亚洲象至今仍在林区搬运木材……若论“能当长途交通工具”，马只是这份名单上的一员。 但把条件收紧一些：既要驮人载货走远路，又要跑得足够快，还得能被人类大规模饲养、调教、在古代就编入全国性的道路与驿站网络——候选者就几乎只剩下马。那么问题来了：马凭什么集“速度”和“耐力”于一身？..."
+              "title": "要 闻 - 京港高铁九江至南昌段进入联调联试阶段",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=7d659708d7514abdb66cdb32259c7470&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=4&timeValue=2026-12-19",
+              "pubDate": "2026-12-18T16:00:00",
+              "description": "科技日报南昌12月18日电 （记者魏依晨 通讯员陆逸）记者从中国铁路南昌局集团有限公司获悉，18日13时30分，首趟检测列车从南昌东站开出，一路驶向庐山方向，京港高铁九江至南昌段正式进入联调联试阶段，为线路开通运营奠定坚实基础。 图为首趟联调联试检测列车行驶在京港高铁九江至南昌段。 史俊男摄"
             },
             {
-              "title": "国 际 - “毅力”号和“好奇”号创下火星运行新纪录",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=c5ba753871024a32b1f50e160bd96d95&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E5%9B%BD%20%E9%99%85&currentVersion=4&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "科技日报北京12月10日电 （记者刘霞）美国国家航空航天局的“毅力”号正式成为人类历史上在另一个天体表面行驶距离最远的探测器，而“好奇”号成功攀登夏普山超过一公里，预计将在新年前夕打破地外天体运行时间最长纪录。在8日于旧金山举行的美国地球物理联合会年会上，研究团队详细披露了这两项任务的最新进展。 今年10月11日，“毅力”号创下火星行进距离的新纪录。当时，该探测器“里程表”读数达到45.22公里，超越了“机遇”号在近15年间累计行驶的45.16公里。 在数千公里之外的盖尔陨石坑，“好奇”号于8月26日在夏普山达到了一公里的海拔高度。12月23日，“好奇”号将迎来运行5112个火星日，从而..."
-            },
-            {
-              "title": "国 际 - 中国科技发展“速度快、方向正确、创新导向鲜明”",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=40ec935dc6764a8b97abea3384376675&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E5%9B%BD%20%E9%99%85&currentVersion=4&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "福斯托·准奇利亚 本报记者 龙云摄【外国专家看中国】◎本报记者 龙 云 宋子嫣 “中国科技发展速度快、方向正确、创新导向鲜明。”回顾20年来的对华科研合作，意大利计算机科学家、中国科学院外籍院士福斯托·准奇利亚在接受科技日报记者采访时表示。 在第三届兰花奖颁奖典礼上，准奇利亚获得“友好使者奖”，成为兰花奖设立以来首位获此奖项的科学家。目前，他正与中国同行合作开展人工智能（AI）和古文字的交叉学科研究。 2006年，准奇利亚因参与一项欧亚联合科研项目首次到访中国，由此开启与中国高校的科研合作。中国团队的效率和执行力给他留下了深刻印象。“你们一旦做了决定就立刻去做，设定目标之后极为专注，而且..."
-            },
-            {
-              "title": "视 点 - 完善成果评价机制，赋能应用型人才成长",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=5d1a17f75ada4aa39d7e06d292f673a5&currentVersionName=05%C2%B7%E7%AC%AC05%E7%89%88%EF%BC%9A%E8%A7%86%20%E7%82%B9&currentVersion=5&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "【观点速递】 实践成果申请学位不是降低标准，而是提高标准——提高的是解决实际问题的标准、与产业需求对接的标准。 ——李英民 改革的导向很明确，就是要坚定推进专业学位多元评价，瞄准产业“真问题”，推进“做中学”，依靠评价改革，培养新时代卓越工程师。 ——宗影影 高校现有的育人逻辑与企业的产业逻辑之间存在深层结构性错位，需要校企协同、大胆改革，在学生毕业标准制定等核心环节倾听企业声音。 ——刘朝红 图为重庆大学2022级硕士研究生董震在企业调试自主研发的计算机系统。他是该校第一位以实践成果申请学位的工程硕士。受访者供图【专家沙龙】◎主持人：本报记者 张盖伦嘉 宾：李英民 重庆大学教授、重庆大..."
-            },
-            {
-              "title": "视 点 - 钟南山：AI医疗真正落地需先回答三个核心问题",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=3ccef2e24b3b4b709e8d3ed6c4cc8589&currentVersionName=05%C2%B7%E7%AC%AC05%E7%89%88%EF%BC%9A%E8%A7%86%20%E7%82%B9&currentVersion=5&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "【热点追踪】◎本报记者 叶 青 12月5日，在2026年大湾区（官洲）医学人工智能大会暨金域医学大数据与人工智能生态大会上，中国工程院院士钟南山表示，不认同“未来医生会失业”的说法。 “我不认为AI能代替医生。”钟南山说，“我们看的不只是病，是病人。患者有思想、情绪、顾虑、期待，这些人文层面的沟通、共情、解释工作，AI解决不了，它只能提供客观数据供我们参考评估。一个好的医生应学AI、懂AI、用AI，把它当作辅助工具，并结合患者实际情况综合判断诊断，同时要顾及患者感受，做好沟通。” 钟南山表示，AI医疗要真正落地，首先需回答三个核心问题：临床到底需不需要、相关人员愿不愿意学、成果能否经得起..."
-            },
-            {
-              "title": "视 点 - 中国经验可供全球公共卫生事业借鉴",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=f39de0de9bd3425b9d6bd39b9d9b89ad&currentVersionName=05%C2%B7%E7%AC%AC05%E7%89%88%EF%BC%9A%E8%A7%86%20%E7%82%B9&currentVersion=5&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "◎本报记者 宗诗涵 “我想做的是，通过健康议题向世界讲述中国故事。中国有很好的故事值得讲述，但世界，特别是西方世界，并不了解这个故事。”《柳叶刀》主编理查德·霍顿说。 近期，《柳叶刀中国健康扶贫委员会重大报告》《柳叶刀人群健康与气候变化倒计时中国报告》《中国慢性阻塞性肺疾病预防、诊断与管理的现状与未来》等报告集中发布，从健康扶贫、气候变化、慢性病防控等角度，呈现中国医疗卫生事业的进展与挑战，讨论技术变革带来的机遇和风险。 健康是经济社会发展的基石 “这些报告传递出一个共同认识——健康是所有国家社会和经济进步的关键决定性因素。”霍顿告诉记者。 《柳叶刀中国健康扶贫委员会重大报告》显示，作为..."
-            },
-            {
-              "title": "教 育 - 培养高端复合型装备“体检师”",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=0899f742d0ac46439b34962f8a5a19ce&currentVersionName=06%C2%B7%E7%AC%AC06%E7%89%88%EF%BC%9A%E6%95%99%20%E8%82%B2&currentVersion=6&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "“匠心杯”装备维修职业技能大赛现场，选手参加无损检测员超声波检测决赛。 新华社记者 沈伯韩摄【新技能新赛道】◎本报记者 刘 侠 无论是航空发动机、大型燃气轮机结构件，还是核电站设备、新能源装备和特种设备，一道细微裂纹或一个内部气孔都可能引发重大安全风险。而无损检测就像是给装备“做体检”，在不损伤装备的前提下探查隐患。作为保障国家战略与重大装备质量安全的刚性需求，无损检测是装备质量安全的最后一道防线，重要性不言而喻，然而近年来该领域却长期面临高层次专业人才不足的瓶颈，如何破局？ 在教育部今年发布的《职业教育专业目录》增补的27个专业中，由四川工程职业技术大学提请增补的“智能无损检测技术”成..."
-            },
-            {
-              "title": "教 育 - 科技成果转向产业，科研资源走向育人",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=956a8d9e912d4b7aa1dad8f6cd4c71ce&currentVersionName=06%C2%B7%E7%AC%AC06%E7%89%88%EF%BC%9A%E6%95%99%20%E8%82%B2&currentVersion=6&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "图为常州工程职院师生实训项目现场。受访单位供图◎实习记者 孙 金 本报记者 刘 恕 通讯员 汤 杰 王旭东 魏建军 职业院校如何立足科技管理与服务职能，搭建创新平台、优化团队结构、深化产教融合、加速成果转化？日前，记者从常州工程职业技术学院（以下简称“常州工程职院”）了解到，近年来，该校通过构建“平台+团队+机制+服务”四位一体的科技创新生态，形成“以科研促教学、以技术服务产业、以创新彰显办学实力”的高职科教融汇新样板。 常州工程职院党委副书记黄宝玲介绍，近五年来，学校聚焦新能源、生物医药等战略性新兴产业，深入对接常州及周边企业需求，累计签订“五技”合同1090项，技术合同金额达4.19..."
-            },
-            {
-              "title": "教 育 - 商业链路进学校，学生作品成“爆款”",
-              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=550f7cf32110454e859947fb826a0b99&currentVersionName=06%C2%B7%E7%AC%AC06%E7%89%88%EF%BC%9A%E6%95%99%20%E8%82%B2&currentVersion=6&timeValue=2026-12-11",
-              "pubDate": "2026-12-11T00:00:00",
-              "description": "在影视融媒专业群实训课堂，学生依托智能创作平台开展数字内容实战训练，以新技术赋能新媒体创作。 王延斌摄【职业教育】◎本报记者 王延斌 通讯员 方子晗 近日，山东城市服务职业学院（以下简称“山东城服学院”）中西面点教研室主任徐文建收到一个好消息：由该校学生设计的烘焙产品，在银座集团旗下长清大学城超市烘焙区销量同比增长79.17%。 产品的成功并非偶然。山东城服学院由山东省属国有企业鲁商集团主办，与银座集团“同根同源”。因此，双方的合作模式并非“签个协议、挂个牌子”的松散模式。学校将鲁商集团的生产线、真实岗位和产业导师一并“搬进”课堂，让学生在毕业之前就先入产业，探索出了一条国企办学、产教深..."
+              "title": "要 闻 - 两轮强降雪为何都在长江沿线",
+              "link": "https://epaper.stdaily.com/statics/technology-site/index.html#/home?isDetail=1&currentNewsId=d8efcc081f26424dbbf53ab2d2bb03a3&currentVersionName=04%C2%B7%E7%AC%AC04%E7%89%88%EF%BC%9A%E8%A6%81%20%E9%97%BB&currentVersion=4&timeValue=2026-12-19",
+              "pubDate": "2026-12-18T16:00:00",
+              "description": "◎本报记者 付丽丽 吴纯新 12月18日10时，中央气象台发布暴雪橙色预警。当天，中国气象局举行媒体通气会。中央气象台首席预报员方翀介绍，新一轮低温雨雪冰冻天气已开始影响我国西北地区和黄河以南大部地区。甘肃、陕西南部、河南西部和南部、湖北西北部等地出现小到中雪或雨夹雪，其他地区仍以降雨为主。 预计18日傍晚到夜间，江汉、江淮、江南北部逐渐转雨夹雪或雪，强度逐步加强。18日下午至19日，江汉、江淮、江南北部、贵州北部、重庆东部等地部分地区有大到暴雪；安徽南部、湖北南部、湖南东北部、江西西北部、浙江西部局地有大暴雪或特大暴雪。最强降雪时段预计为18日夜间至19日白天。 为何两轮强降雪都集中在..."
             }
           ]
         }
